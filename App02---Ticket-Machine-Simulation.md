@@ -57,4 +57,4 @@ Whenever you have a piece of data that only has a limited range of values, an en
         }
      }
 ~~~
-This concept is introduced in Chpater 6 of BlueJ
+This concept is introduced in Chapter 6 of BlueJ
