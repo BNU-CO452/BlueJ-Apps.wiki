@@ -11,10 +11,11 @@ The user requirements for each of the applications that must be completed each w
 4. Weeks 4 - 6 App04: Music Collection
 ## The Marking Wiki Pages
 Each application will be marked each week for:-
-1. Functionality (see )
-2. Testing (see )
-3. Code Quality (see all the Quality pages)
-4. Documentation (see )
+* Weekly Marking
+* [Functionality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/2.-Marking:-Function)
+* Testing (see )
+* Code Quality (see all the Quality pages)
+* Documentation (see )
 ## Edit MarkDown Pages
 All the wiki pages and the readme page are written in markdown see [Markdown Guide to Basic Syntax](https://www.markdownguide.org/basic-syntax/)
 
