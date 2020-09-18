@@ -15,7 +15,7 @@ Each application will be marked each week for:-
 * [Functionality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/2.-Marking:-Function)
 * [Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/3.-Marking:-Testing)
 * Code Quality (see all the Quality pages)
-* Documentation (see )
+* Documentation (not added yet)
 ## Edit MarkDown Pages
 All the wiki pages and the readme page are written in markdown see [Markdown Guide to Basic Syntax](https://www.markdownguide.org/basic-syntax/)
 
