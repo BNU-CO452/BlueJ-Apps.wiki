@@ -7,4 +7,11 @@ The user requirements for each of the applications that must be completed for as
 1. App01 Lab Class
 2. App02 Ticket Machine
 3. App03 
+## The Marking
+Each application will be marked for:-
+1. Functionality
+2. Testing
+3. Code Quality
+4. Documentation
+
 
