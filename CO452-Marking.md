@@ -17,7 +17,12 @@ This is how development is monitored in the workplace as almost all software dev
 IF THERE IS NO RECORD OF BIT-BY-BIT AND WEEK TO WEEK DEVELOPMENT THEN THERE WILL BE NO MARKS.  If you cannot complete the weeks assignments in the scheduled week for an acceptable reason (e.g. illness) you must email or contact your tutor and inform them.
 # Weekly Marking
 ## Functionality
-Each week students will be given 3 or 4 marks for each of the weekly applications.
+Each week students will be given 3 or 4 marks for each of the weekly applications. Marks will be awarded for
+1. Func: Functionality how well do the features work?
+2. Test: Testing, have well have they been tested?
+3. Code: The quality of the code written.
+4. Doc: Documentation, analysis, design and evaluation
+
 ![Marks Summary](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/CW1A-1.jpg)
 
 
