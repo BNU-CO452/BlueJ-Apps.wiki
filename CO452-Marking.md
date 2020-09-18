@@ -1,8 +1,16 @@
 # Overview
 ## Agile Principles
 The basic idea behind the marking is to simulate the principles of how software development is practiced in the workplace.  It will largely follow the principles of agile development ([The 12 Principles Behind Agile](https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/)) where a set of new features of value to the user are scheduled to be completed in a short time span.
-## Weekly Deadlines
+## Weekly Training
 The timespan for a [sprint](https://www.agilealliance.org/glossary/sprint-planning/) in the case of CO452 is one week.  Each week students must attend the training by:-
-1. Reading the appropriate chapter in the book
+1. Reading the appropriate chapter in the book (Objects First With Java v6)
 2. Watch the appropriate video on Blackboard
 3. Work through the class exercises
+Each week students must show their tutor evidence that they have completed the class exercises either face-to-face in the timetabled class or by arranging a short online session with their tutor.
+## Weekly Assignment Work
+Each week students will be assigned a set of features for an application that must be completed for the following week.  That work must be submitted part by part to a GitHub repository where the tutor can check and see the way in which the student has developed the application.  A suitable part would be:-
+1.  Adding an empty class
+2.  Adding a few attributes (fields)
+3.  Adding a method
+4.  Adding a block comment
+
