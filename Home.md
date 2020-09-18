@@ -10,7 +10,7 @@ The user requirements for each of the applications that must be completed each w
 * Weeks 3 - 4 App03: Unknown
 * Weeks 4 - 6 App04: Music Collection
 ## The Marking Wiki Pages
-Each application will be marked each week for:-
+The details of how each application will be marked each week are described in detail in the following wiki pages:-
 * [Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)
 * [Functionality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/2.-Marking:-Function)
 * [Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/3.-Marking:-Testing)
