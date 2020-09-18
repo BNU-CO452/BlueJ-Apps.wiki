@@ -2,14 +2,14 @@
 ## This repository
 This repository contains all the starting java projects for module CO452 as well as the requirements for each of the applications.
 Students need to take a copy of this repository by going to code and clicking on **Use this template**.  The new repository should be called something like **Myname-BlueJApps**.
-## The Applications
+## The Applications Wiki Pages
 The user requirements for each of the applications that must be completed each week for the assessment have a wiki page which can be used as a starting point to add any required application documentation.
 ### CW1 Part A (Due Week 7 09/Nov/2020)
 1. Weeks 1-2 [App01: Lab Class](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--Lab-Class)
 2. Weeks 2 -3 [App02: Ticket Machine](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App02:---Ticket-Machine)
 3. Weeks 3 - 4 App03: Unknown
 4. Weeks 4 - 6 App04: Music Collection
-## The Marking
+## The Marking Wiki Pages
 Each application will be marked each week for:-
 1. Functionality (see )
 2. Testing (see )
