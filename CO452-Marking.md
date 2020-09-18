@@ -16,13 +16,18 @@ Each week students will be assigned a set of features for an application that mu
 This is how development is monitored in the workplace as almost all software development is done in teams and all teams share their work in an online repository so that each member of the team can see how much work other team members have completed.  Git and GitHub are just one of several **Version Control Systems** in use.  Microsoft now own GitHub.
 IF THERE IS NO RECORD OF BIT-BY-BIT AND WEEK TO WEEK DEVELOPMENT THEN THERE WILL BE NO MARKS.  If you cannot complete the weeks assignments in the scheduled week for an acceptable reason (e.g. illness) you must email or contact your tutor and inform them.
 # Weekly Marking
-## Functionality
-Each week students will be given 3 or 4 marks for each of the weekly applications. Marks will be awarded for
+## Marking Criteria
+Each week students will be awarded by their tutor 3 or 4 marks for each of the weekly applications. Marks will be awarded for
 1. **Func:** Functionality how well do the features work?
-2. **Test:** Testing, have well have they been tested?
+2. **Test:** Testing, how well have they been tested?
 3. **Code:** The quality of the code written.
 4. **Doc:** Documentation, analysis, design and evaluation
 
-![Marks Summary](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/CW1A-1.jpg)
+![Marks Summary](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/CW1A-2.jpg)
+
+The mark for functionality is the most important in line with Agile Principles.  The software must work!  If only half of the features for that week work, then the maximum mark for that week will be limited to 50%.  Otherwise in week one the testing will be worth 60% and the Code quality worth 40%.
+As an example the fictitious student Abdol Diaz only got 50% of the features to work, made a couple of quality mistakes (the marking of quality starts generous but gets more rigorous later), and did well in testing.  The overall mark is 43%.
+Students must raise any issues over marking with their tutor during the weekly meeting.  Tutors can make mistakes, but usually the tutor will be able to explain why your marks are not as high as you would like.
+
 
 
