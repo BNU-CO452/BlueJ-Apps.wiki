@@ -5,7 +5,7 @@ Students need to take a copy of this repository by going to code and clicking on
 ## The Applications
 The user requirements for each of the applications that must be completed each week for the assessment have a wiki page which can be used as a starting point to add any required application documentation.
 1. [App01: Lab Class](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--Lab-Class)
-2. App02 Ticket Machine
+2. [App02: Ticket Machine](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App02:---Ticket-Machine)
 3. App03 Unknown
 4. Music Collection
 ## The Marking
