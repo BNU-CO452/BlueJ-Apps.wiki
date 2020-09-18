@@ -13,4 +13,10 @@ Each week students will be assigned a set of features for an application that mu
 2.  Adding a few attributes (fields)
 3.  Adding a method
 4.  Adding a block comment
+This is how development is monitored in the workplace as almost all software development is done in teams and all teams share their work in an online repository so that each member of the team can see how much work other team members have completed.  Git and GitHub are just one of several **Version Control Systems** in use.  Microsoft now own GitHub.
+IF THERE IS NO RECORD OF BIT-BY-BIT AND WEEK TO WEEK DEVELOPMENT THEN THERE WILL BE NO MARKS.  If you cannot complete the weeks assignments in the scheduled week for an acceptable reason (e.g. illness) you must email or contact your tutor and inform them.
+# Weekly Marking
+## Functionality
+Each week students will be given 3 or 4 marks for each of the weekly applications.
+
 
