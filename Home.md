@@ -3,15 +3,18 @@
 This repository contains all the starting java projects for module CO452 as well as the requirements for each of the applications.
 Students need to take a copy of this repository by going to code and clicking on **Use this template**.  The new repository should be called something like **Myname-BlueJApps**.
 ## The Applications
-The user requirements for each of the applications that must be completed for assessment have a wiki page which can be used to add any required application documentation.
+The user requirements for each of the applications that must be completed each week for the assessment have a wiki page which can be used as a starting point to add any required application documentation.
 1. App01 Lab Class
 2. App02 Ticket Machine
-3. App03 
+3. App03 Unknown
+4. Music Collection
 ## The Marking
-Each application will be marked for:-
-1. Functionality
-2. Testing
-3. Code Quality
-4. Documentation
+Each application will be marked each week for:-
+1. Functionality (see )
+2. Testing (see )
+3. Code Quality (see all the Quality pages)
+4. Documentation (see )
+## Edit MarkDown Pages
+All the wiki pages and the readme page are written in markdown see [Markdown Guide to Basic Syntax](https://www.markdownguide.org/basic-syntax/)
 
 
