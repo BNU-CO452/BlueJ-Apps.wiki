@@ -1,4 +1,10 @@
 # CO452 Template for Independent Study
+## This repository
 This repository contains all the starting java projects for module CO452 as well as the requirements for each of the applications.
-Students need to take a copy of this repository by clicking on **Use this template** and calling their copy something like **Myname-BlueJApps**.
+Students need to take a copy of this repository by going to code and clicking on **Use this template**.  The new repository should be called something like **Myname-BlueJApps**.
+## The Applications
+The user requirements for each of the applications that must be completed for assessment have a wiki page which can be used to add any required application documentation.
+1. App01 Lab Class
+2. App02 Ticket Machine
+3. App03 
 
