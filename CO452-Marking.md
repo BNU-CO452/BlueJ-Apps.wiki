@@ -18,5 +18,6 @@ IF THERE IS NO RECORD OF BIT-BY-BIT AND WEEK TO WEEK DEVELOPMENT THEN THERE WILL
 # Weekly Marking
 ## Functionality
 Each week students will be given 3 or 4 marks for each of the weekly applications.
+![Marks Summary](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/CW1A-1.jpg)
 
 
