@@ -13,7 +13,7 @@ The user requirements for each of the applications that must be completed each w
 Each application will be marked each week for:-
 * [Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)
 * [Functionality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/2.-Marking:-Function)
-* Testing (see )
+* [Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/3.-Marking:-Testing)
 * Code Quality (see all the Quality pages)
 * Documentation (see )
 ## Edit MarkDown Pages
