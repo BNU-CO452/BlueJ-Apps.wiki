@@ -7,8 +7,8 @@ The user requirements for each of the applications that must be completed each w
 ### CW1 Part A (Due Week 7 09/Nov/2020)
 * Weeks 1-2 [App01: Lab Class](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--Lab-Class)
 * Weeks 2 -3 [App02: Ticket Machine](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App02:---Ticket-Machine)
-* Weeks 3 - 4 App03: [App03: Lab Class v2](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App03:-LabClass2)
-* Weeks 4 - 6 App04: Music Collection
+* Weeks 3 - 4 [App03: Lab Class v2](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App03:-LabClass2)
+* Weeks 4 - 6 [App04: Music Collection](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-MusicCollection)
 ## The Marking Wiki Pages
 The details of how each application will be marked each week are described in detail in the following wiki pages:-
 * [Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)
