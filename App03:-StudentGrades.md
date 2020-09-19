@@ -10,15 +10,15 @@ The purpose of this application is to calculate the final grade for a student wh
 * Award a mark to a **Student** for a **Module**
 * Calculate a final mark for a **Student** completing the **Course** (the mean mark of four Modules)
 * Calculate a final grade for a **Student** completing the **Course** (Grades A,B,C,D and F)
-## Design
+
 | Grade | Min Mark |
 | :---: | :---: |
 | A | 70 |
 | B | 60 |
 | C | 50 |
 | D | 40 |
-| F ! 0 !
-
+| F | 0 |
+## Design
 A simple version of this application can be created without using an **ArrayList** and without using repetition or loops following the [Kiss Principle]() 
 These are the focus of Chapter 4.
 
