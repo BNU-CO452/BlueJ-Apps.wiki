@@ -2,7 +2,7 @@
 ## Description
 The purpose of this application is to calculate the final grade for a student who has completed four modules when enrolled on a particular course
 ## Features
-* Create **Student** with a name, id, and credits for completed modules
+* Create **Student** with a name, id, and credits for completed modules (each Module is 30 credits)
 * Create **Course** with a code, title and final mark
 * Create **Module** with a code, title and mark (a mark is an integer value between 0 and 100)
 * Enrol **Student** on a **Course**
