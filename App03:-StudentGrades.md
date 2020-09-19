@@ -26,6 +26,12 @@ These are the focus of Chapter 4.
 Careful thought is needed to establish which class should be responsible for which feature and how to communicate between the classes.
 
 See [Single Responsibility Principle](https://reflectoring.io/single-responsibility-principle/)
+### Additional Java Concepts
+YOU CAN GET A FIRST CLASS MARK (80%) FOR FUNCTIONALITY WITHOUT USING THE CONCEPTS BELOW IN App03.
+1. Using and ArrayList to store the four Modules
+2. Using an enumeration for grades
+3. Using loops to access the four modules
+
 ## Testing
 *To be completed by the student*
 ## Evaluation
