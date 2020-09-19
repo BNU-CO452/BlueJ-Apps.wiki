@@ -19,7 +19,8 @@ The purpose of this application is to calculate the final grade for a student wh
 | D | 40 |
 | F | 0 |
 ## Design
-A simple version of this application can be created without using an **ArrayList** and without using repetition or loops following the [Kiss Principle]() 
+A simple version of this application can be created without using an **ArrayList** and without using repetition or loops following the 
+[Kiss Principle](https://medium.com/@devisha.singh/the-kiss-principle-in-software-development-everything-you-need-to-know-dd8ea6e46bcd) 
 These are the focus of Chapter 4.
 
 Careful thought is needed to establish which class should be responsible for which feature and how to communicate between the classes.
