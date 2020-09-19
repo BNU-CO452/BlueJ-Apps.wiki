@@ -7,6 +7,7 @@ The purpose of this application is to calculate the final grade for a student wh
 * Create **Module** with a code, title and mark (a mark is an integer value between 0 and 100)
 * Enrol **Student** on a **Course**
 * Add four **Module**s to a **Course**
+* print the modules in a course
 * Award a mark to a **Student** for a **Module**
 * Calculate a final mark for a **Student** completing the **Course** (the mean mark of four Modules)
 * Calculate a final grade for a **Student** completing the **Course** (Grades A,B,C,D and F)
