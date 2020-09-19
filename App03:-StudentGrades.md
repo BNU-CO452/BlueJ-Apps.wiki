@@ -26,3 +26,8 @@ These are the focus of Chapter 4.
 Careful thought is needed to establish which class should be responsible for which feature and how to communicate between the classes.
 
 See [Single Responsibility Principle](https://reflectoring.io/single-responsibility-principle/)
+## Testing
+*To be completed by the student*
+## Evaluation
+*To be completed by the student*
+
