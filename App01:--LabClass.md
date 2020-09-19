@@ -8,3 +8,7 @@
 * Add a new field to the Student class for Course and a method to add a course to a student.
 * Modify the Student.print() method so that it prints out the student’s course.
 * Test that it works
+## Testing
+*To be completed by the student*
+## Evaluation
+*To be completed by the student*
