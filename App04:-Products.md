@@ -19,10 +19,10 @@ The features that the **StockManager** is responsible for are:-
 The **StockDemo** should show that 
 1. 10 new Products can be added to the StockManager with various quantities in stock between 0 and 10
 2. A full list of all products can be printed.
-3. A full list of all products whose stock levels are below a minimum level can be printed
 3. 5 different sales can be made of products that are in stock.
-4. Sales of products that are out of stock cannot be made
-5. All products that have less than a minimum level in stock can be re-stocked to that minimum level
+4. A full list of all products whose stock levels are below a minimum level can be printed
+5. Sales of products that are out of stock cannot be made
+6. All products that have less than a minimum level in stock can be re-stocked to that minimum level
 
 For simplicity you can assume that customer only ever purchase one instance of a product. 
 
@@ -32,5 +32,11 @@ For simplicity you can assume that customer only ever purchase one instance of a
 
 ## Testing
 *Details of testing will be added by the student*
+### Print All New Products
+### Demo of Product Sales
+### Print All Out of Stock Products
+### Demo of Out of Stock Sale
+### Demo of Re-Stocking Products
+
 ## Evaluation
 *The application will be evaluated by the student*
