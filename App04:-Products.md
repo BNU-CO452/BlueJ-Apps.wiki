@@ -28,3 +28,8 @@ The **StockDemo** should show that
 ## Design
 
 ![Class Diagram to be inserted by the student!]()
+
+## Testing
+*Details of testing will be added by the student*
+## Evaluation
+*The application will be evaluated by the student
