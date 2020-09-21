@@ -8,7 +8,7 @@ The user requirements for each of the applications that must be completed each w
 * Weeks 1-2 [App01: Lab Class](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--Lab-Class)
 * Weeks 2 -3 [App02: Ticket Machine](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App02:---Ticket-Machine)
 * Weeks 3 - 4 [App03: StudentGrades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App03:-StudentGrades)
-* Weeks 4 - 6 [App04: Music Collection](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-MusicCollection)
+* Weeks 4 - 6 [App04: Product Management](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-Products)
 ## The Marking Wiki Pages
 The details of how each application will be marked each week are described in detail in the following wiki pages:-
 * [Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)
