@@ -28,7 +28,7 @@ For simplicity you can assume that customer only ever purchase one instance of a
 
 ## Design
 
-![Class Diagram to be inserted by the student!]()
+![Class Diagram to be inserted by the student!](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/ProductClasses.jpg)
 
 ## Testing
 *Details of testing will be added by the student*
