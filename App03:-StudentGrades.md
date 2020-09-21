@@ -28,7 +28,8 @@ Careful thought is needed to establish which class should be responsible for whi
 
 See [Single Responsibility Principle](https://reflectoring.io/single-responsibility-principle/)
 
-![Class Diagram to be inserted by the student]()
+![*Class Diagram to be inserted by the student1*]()
+
 ### Additional Java Concepts
 YOU CAN GET A FIRST CLASS MARK (80%) FOR FUNCTIONALITY WITHOUT USING THE CONCEPTS BELOW IN App03.
 1. Using and ArrayList to store the four Modules
