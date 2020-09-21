@@ -23,7 +23,8 @@ The **StockDemo** should show that
 3. 5 different sales can be made of products that are in stock.
 4. Sales of products that are out of stock cannot be made
 5. All products that have less than a minimum level in stock can be re-stocked to that minimum level
-6. 
+
+For simplicity you can assume that customer only ever purchase one instance of a product. 
 
 ## Design
 
