@@ -26,7 +26,7 @@ The **StockDemo** class should demonstrate that the features of the other classe
 4. Selling or attempt to sell one item of each product (including an out of stock product).
 5. Printing a full list of all products whose stock levels are below a minimum level say 2 items
 6. Restocking all products that have less than the minimum level in stock to that minimum level.
-7. 
+7. Printing all products whose name contains a word or phrase
 
 For simplicity you can assume that customer only ever purchase one instance of a product. 
 
