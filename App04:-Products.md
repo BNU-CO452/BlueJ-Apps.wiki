@@ -4,6 +4,8 @@ This application models the way that organisations selling products have to keep
 ## Features
 You have been asked to create a class called StockDemo that will demonstrate the basic features of the StockManager.  Please keep in mind that the StockDemo class is simply a TEST CLASS and any useful methods should be in either the Product or StockManager classes.  The StockDemo class would be deleted when the application was complete and tested.
 
+SO PLEASE BE CAREFULL WHICH METHODS ARE IN WHICH CLASS.  THERE ARE SOME MISTAKES IN THE STARTING POINT CODE!
+
 The features that the **StockManager** class should be responsible for are:-
 
 1. Adding products.
