@@ -2,27 +2,31 @@
 ## Description
 This application models the way that organisations selling products have to keep track of the delivery of products to their warehouse, and the selling of those products to customers and the re-ordering of stock when levels become low.
 ## Features
-You have been asked to create a class called StockDemo that will demonstrate the basic features of the StockManager
+You have been asked to create a class called StockDemo that will demonstrate the basic features of the StockManager.  Please keep in mind that the StockDemo class is simply a TEST CLASS and any useful methods should be in either the Product or StockManager classes.  The StockDemo class would be deleted when the application was complete and tested.
 
-The features that the **StockManager** is responsible for are:-
+The features that the **StockManager** class should be responsible for are:-
 
 1. Adding products.
-2. Printing the full details of all the products.
-3. Print the full details of a product given its id.
-4. Printing a list of all products out of stock.
-5. Receive delivery of an amount of a particular product based on id.
-6. Selling a product.
-7. Removing a product that is to be discontinued.
-8. Renaming a product.
+2. Removing a products (that are to be discontinued).
+3. Renaming products.
+4. Selling products.
+5. Re-stocking products
+6. Finding a product
+7. Searching for products by name
+7. Print the full details of a product given its id.
+8. Printing the full details of all the products.
+9. Printing a list of all products with limited stock levels.
 
 
-The **StockDemo** should show that 
-1. 10 new Products can be added to the StockManager with various quantities in stock between 0 and 10
-2. A full list of all products can be printed.
-3. 5 different sales can be made of products that are in stock.
-4. A full list of all products whose stock levels are below a minimum level can be printed
-5. Sales of products that are out of stock cannot be made
-6. All products that have less than a minimum level in stock can be re-stocked to that minimum level
+The **StockDemo** class should demonstrate that the features of the other classes work by:-
+ 
+1. Adding 10 new Products to the StockManager with various quantities in stock between 0 and 8
+2. Removing one product and renaming another product
+3. Printing a full list of all products.
+4. Selling or attempt to sell one item of each product (including an out of stock product).
+5. Printing a full list of all products whose stock levels are below a minimum level say 2 items
+6. Restocking all products that have less than the minimum level in stock to that minimum level.
+7. 
 
 For simplicity you can assume that customer only ever purchase one instance of a product. 
 
