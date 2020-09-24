@@ -12,7 +12,7 @@
 [App08: ]()
 ## Marking
 [Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)
-[Functionality Marking]()
+[Functionality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/2.-Marking:-Function)
 [Testing Marking]()
 [Code Quality]()
 [Comments]()
