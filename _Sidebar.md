@@ -18,5 +18,5 @@
 [Comment Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Quality:-Comments)   
 [Naming Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Quality:-Naming-Issues)   
 [Layout Issues]()   
-[Structure Issues]()   
+[Structure Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Quality:-Structure-Issues)   
  
