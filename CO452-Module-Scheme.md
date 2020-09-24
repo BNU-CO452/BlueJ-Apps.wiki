@@ -15,6 +15,6 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 | 10 | 30 Nov | Chapter 8 Designing Classes |  App07: |
 | 11 | 07 Dec | Chapter 9 Well Behaved Objects |  App08: |
 | 12 | 14 Dec | Workshop |  App08: |
-| 13 - 15 | **CHRISTMAS VACATION** |
-| 16 | 11 Jan | Workshop |  CW1B |
-| 17 | 18 Jan | FINAL ASSESSMENT |  CW1B DEADLINE |
+| 3 Weeks | **CHRISTMAS VACATION** |
+| 13 | 11 Jan | Workshop |  CW1B |
+| 14 | 18 Jan | FINAL ASSESSMENT |  CW1B DEADLINE |
