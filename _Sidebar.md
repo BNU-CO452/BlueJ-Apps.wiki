@@ -14,7 +14,7 @@
 [Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)   
 [Functionality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/2.-Marking:-Function)   
 [Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/3.-Marking:-Testing)  
-[Code Quality]()   
+[Code Quality](https://github.com/BNU-CO452/BlueJ-Apps/wiki/4.-Marking:-Quality)   
 [Comment Issues]()   
 [Naming Issues]()   
 [Layout Issues]()   
