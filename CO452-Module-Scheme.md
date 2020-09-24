@@ -9,8 +9,8 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 | 04 | 19 Oct | Chapter 4: Grouping Objects Part 1 | App04: Product Manager |
 | 05 | 26 Oct | Chapter 4: Grouping Objects Part 2 | App04: Product Manager |
 | 06 | 02 Nov | Workshop | **CW1A DEADLINE** |
-| 07 | 09 Nov | Chapter 6 Sophisticated Behaviour |  App05: |
-| 08 | 16 Nov | Chapter 6 Sophisticated Behaviour |  App05: |
+| 07 | 09 Nov | Chapter 6 Sophisticated Behaviour |  App05: World-of-Zuul |
+| 08 | 16 Nov | Chapter 6 Sophisticated Behaviour |  App05: World-of-Zuul |
 | 09 | 23 Nov | Chapter 7 Arrays |  App06: |
 | 10 | 30 Nov | Chapter 8 Designing Classes |  App07: |
 | 11 | 07 Dec | Chapter 9 Well Behaved Objects |  App08: |
