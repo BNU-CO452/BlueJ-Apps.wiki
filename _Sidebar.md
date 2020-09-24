@@ -11,5 +11,10 @@
 [App07: ]()
 [App08: ]()
 ## Marking
-[Weekly]()
+[Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)
+[Functionality Marking]()
+[Testing Marking]()
+[Code Quality]()
+[Comments]()
+[
  
