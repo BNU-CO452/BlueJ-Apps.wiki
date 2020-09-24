@@ -11,9 +11,9 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 | 06 | 02 Nov | Workshop | **CW1A DEADLINE** |
 | 07 | 09 Nov | Chapter 6 Sophisticated Behaviour |  App05: World-of-Zuul |
 | 08 | 16 Nov | Chapter 6 Sophisticated Behaviour |  App05: World-of-Zuul |
-| 09 | 23 Nov | Chapter 7 Arrays |  App06: |
-| 10 | 30 Nov | Chapter 8 Designing Classes |  App07: |
-| 11 | 07 Dec | Chapter 9 Well Behaved Objects |  App08: |
+| 09 | 23 Nov | Chapter 7 Arrays |  App06: Sales Item|
+| 10 | 30 Nov | Chapter 8 Designing Classes |  App07: tba |
+| 11 | 07 Dec | Chapter 9 Well Behaved Objects |  App08: tba |
 | 12 | 14 Dec | Workshop |  App08: |
 | 3 Weeks | **CHRISTMAS VACATION** |
 | 13 | 11 Jan | Workshop |  CW1B |
