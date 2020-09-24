@@ -7,7 +7,7 @@
 [App04: Products](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-Products)   
 ## Apps Part B
 [App05: Zule Game]()  
-[App06: ](Sales Items)   
+[App06: Sales Items]()   
 [App07: ](tba)   
 [App08: ](tba)   
 ## Marking
