@@ -1,4 +1,3 @@
-# Code Layout
 ![Naming](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Layout.jpg)
 
 See [Best Practices for Writing Readable Code](https://code.tutsplus.com/tutorials/top-15-best-practices-for-writing-super-readable-code--net-8118)
