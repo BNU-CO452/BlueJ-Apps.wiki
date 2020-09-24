@@ -16,7 +16,7 @@
 [Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/3.-Marking:-Testing)  
 [Code Quality](https://github.com/BNU-CO452/BlueJ-Apps/wiki/4.-Marking:-Quality)   
 [Comment Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Quality:-Comments)   
-[Naming Issues]()   
+[Naming Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Quality:-Naming-Issues)   
 [Layout Issues]()   
 [Structure Issues]()   
  
