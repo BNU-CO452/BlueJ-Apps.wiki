@@ -10,8 +10,10 @@ Take a copy of the better-ticket-machine as a starting point and make it more re
 3. Select one of the Tickets to buy
 4. Add methods to the TicketMachine so that a user can insert 10p, 20, £1.00 and £2.00 coins.  
 5. After each coin is inserted the machine should display the amount entered and the current balance.
-### Testing
+### Required Testing
 Create a TicketMachine and use it to purchase all three tickets.  Make sure that your tests include trying to purchase a ticket with too little money inserted, and also with too much money inserted.  Show that excess money can be refunded.  Use the terminal window to record your tests.
+### Design
+![App02 Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App02-classes.jpg)
 ### Additional Java Concepts
 YOU CAN GET A FIRST CLASS MARK (80%) FOR FUNCTIONALITY WITHOUT USING THE CONCEPTS BELOW IN App02.  
 However the following concepts are a better way of implementing some of the TicketMachine's functionality, and if used will gain you a further 20%.
