@@ -40,12 +40,12 @@ For simplicity you can assume that customer only ever purchase one instance of a
 ## Testing
 *Details of testing will be added by the student under the following headings*
 
-### Print All New Products
-### Demonstrate Selling of Products
-### Demonstrate removing and renaming of Products
-### Print All limited quantity Stock Products
-### Demonstrate the Re-Stocking limited quantity stock Products
-### Demonstrate the searching of products by name
+#### Print All New Products
+#### Demonstrate Selling of Products
+#### Demonstrate removing and renaming of Products
+#### Print All limited quantity Stock Products
+#### Demonstrate the Re-Stocking limited quantity stock Products
+#### Demonstrate the searching of products by name
 
 ## Evaluation of Application
 *The application will be evaluated by the student*
