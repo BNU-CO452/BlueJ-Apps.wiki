@@ -1,7 +1,6 @@
 ## App01 LabClass
 ### Description
-The LabClass class represents an enrolment list for one lab class.   
-It stores the time, room and participants of the lab, as well as the instructor's name.
+The LabClass class represents an enrolment list for one lab class. It stores the time, room and participants of the lab, as well as the instructor's name.  Code already exists for most of the features. but the code has not been tested.
 ### Task 1: Testing
 * Test App01 the LabClass project by creating a new LabClass called co452Lab and enrolling three new Students.  This LabClass will be held on Tuesday 29th September 2020 in room G100 taken by instructor Nicholas Day.
 * Also test that the students can be updated with 20 credits,  and that a student name could be updated to correct a spelling mistake for example. 
