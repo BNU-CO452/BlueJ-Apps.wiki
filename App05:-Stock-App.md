@@ -28,11 +28,11 @@ The first feature that is required by the user is to be offered a menu of choice
 
 ## Program Design
 
-### Use Case Diagram
+### UML: Use Case Diagram
 
 ![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
 
-### Full Class Diagram
+### UML: Class Diagram
 
 ![UML: Class Diagram]()
 
