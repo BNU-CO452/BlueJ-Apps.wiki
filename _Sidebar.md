@@ -6,9 +6,9 @@
 [App03: Student Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App03:-StudentGrades)   
 [App04: Products](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-Products)   
 ## Apps Part B
-[App05: Zule Game]()  
+[App05: Stock App]()  
 [App06: Sales Items]()   
-[App07: ](tba)   
+[App07: Zule Game]()   
 [App08: ](tba)   
 ## Marking
 [Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)   
