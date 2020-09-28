@@ -9,8 +9,14 @@ The **InputReader** class is there to assist simple user input in the terminal w
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/appo5-classes.jpg)
 
 ## Requirements
+### Feature 1 User Menu
 The first feature that is required by the user is to be offered a menu of choices.  The user will enter their choice as a word, and in the first instance the menu can just offer the following choices:-
 1. Add Product to Stock
 2. Remove a product from stock
 3. Print all the products in stock
 4. Quit the application
+### Features 2, 3, 4 & 5
+1. When the user chooses "Add" the user can add a new product
+2. When the user chooses "Remove" the user can remove a product
+3. When the user chooses "Print" all the products in stock are printed
+4. When the user chooses "Quit" the application ends
