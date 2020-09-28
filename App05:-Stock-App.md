@@ -4,6 +4,8 @@ This is the first BlueJ application that will offer a user interface so that the
 
 This application uses the **StockManager** and **Product** classes from App04 and adds a user interface class **StockApp** and a **Program** class which can be used to run the application without having to create any objects first.
 
+The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
+
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/appo5-classes.jpg)
 
 ## Requirements
