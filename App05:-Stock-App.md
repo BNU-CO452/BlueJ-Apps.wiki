@@ -11,7 +11,7 @@ The **InputReader** class is there to assist simple user input in the terminal w
 ## Requirements
 ### Feature 1 Program Heading
 The program should print out a simple heading with the name of the application and the author name (you).  It should look something like what is shown below
-![Program Heading]()
+![Program Heading](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/ProgramHeading.jpg)
 ### Feature 1 User Menu
 The first feature that is required by the user is to be offered a menu of choices.  The user will enter their choice as a word, and in the first instance the menu can just offer the following choices:-
 1. Add Product to Stock
