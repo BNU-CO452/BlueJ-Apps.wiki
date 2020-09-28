@@ -36,3 +36,20 @@ The first feature that is required by the user is to be offered a menu of choice
 
 ![UML: Class Diagram]()
 
+## Testing
+
+### Black Box Testing
+
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Add Product | Code = 101, Name = "Product 1" | Product added |  | |
+| 02 | Add Product | Code = 102, Name = "Product 2" | Product added |  | |
+| 03 | Add Product | Code = 103, Name = "Product 3" | Product added |  | |
+
+## Evaluation
+*The student should write a simple evaluation*
+
+
+
+
+
