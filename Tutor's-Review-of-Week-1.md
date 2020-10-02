@@ -10,12 +10,14 @@ public void addCourse(Course course)
 ~~~
 You would not lose marks for calling the parameter **chosenCourse**
 # Code Reviews (Marking)
-![Code Review Process](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/CodeReview.jpg)
+![Code Review Process](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/CodeReview.jpg)   
 We will start the marking of your Java work in your sessions next week.  It will simulate 
 [Best Practices in Code Review. ](https://medium.com/palantir/code-review-best-practices-19e0278001)
 All programmers work in teams and from time to time carry out code reviews where one team members code is looked at in detail in a meeting with all team members present.  The purpose is to check that agreed coding standards have been followed, and there are no issues with the code, and that there are no better ways of coding those features.  Any member of the team can suggest improvements.
-
-Members of the teams then learn from each other, and help each other improve their coding (it has been referred to as egoless programming).  Your team in this case will be those students attending your particular session.  The tutor will open your GitHub Repository and will check  and mark your coding and testing.  He will encourage fellow students to spot how the coding and testing could be improved.  He will ensure that you know the reason If he is unable to award you the maximum mark available.  This way you will receive feedback on your work which you can use to improve next weeks work and the final mark.
+![Egoless Programming]()   
+Members of the teams then learn from each other, and help each other improve their coding, it has been referred to as 
+[egoless programming]().  
+Your team in this case will be those students attending your particular session.  The tutor will open your GitHub Repository and will check  and mark your coding and testing.  He will encourage fellow students to spot how the coding and testing could be improved.  He will ensure that you know the reason If he is unable to award you the maximum mark available.  This way you will receive feedback on your work which you can use to improve next weeks work and the final mark.
 
 Any student may challenge the tutor's decision in the review meeting.  We believe this will help you learn better coding much quicker than in previous years when you did not submit your code until week 7 and would not get the feedback on your work until week 9 at the earliest.
 
