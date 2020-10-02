@@ -2,17 +2,18 @@
 
 It is possible to use the same name for an attribute as for a parameter.  To distinguish between the two the attribute name is precede by "this." for example
 
+~~~java
 public void addCourse(Course course)
-
 {
-
     this.course = course;
-
 }
-
+~~~
+You would not lose marks for calling the parameter **chosenCourse**
 # Code Reviews (Marking)
-
-We will start the marking of your Java work in your sessions next week.  It will simulate Best Practices in Code Review. All programmers work in teams and from time to time carry out code reviews where one team members code is looked at in detail in a meeting with all team members present.  The purpose is to check that agreed coding standards have been followed, and there are no issues with the code, and that there are no better ways of coding those features.  Any member of the team can suggest improvements.
+[Code Review Process]()
+We will start the marking of your Java work in your sessions next week.  It will simulate 
+[Best Practices in Code Review. ](https://medium.com/palantir/code-review-best-practices-19e0278001)
+All programmers work in teams and from time to time carry out code reviews where one team members code is looked at in detail in a meeting with all team members present.  The purpose is to check that agreed coding standards have been followed, and there are no issues with the code, and that there are no better ways of coding those features.  Any member of the team can suggest improvements.
 
 Members of the teams then learn from each other, and help each other improve their coding (it has been referred to as egoless programming).  Your team in this case will be those students attending your particular session.  The tutor will open your GitHub Repository and will check  and mark your coding and testing.  He will encourage fellow students to spot how the coding and testing could be improved.  He will ensure that you know the reason If he is unable to award you the maximum mark available.  This way you will receive feedback on your work which you can use to improve next weeks work and the final mark.
 
