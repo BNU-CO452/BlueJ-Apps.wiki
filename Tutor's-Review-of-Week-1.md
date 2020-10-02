@@ -37,7 +37,7 @@ You would not lose marks for calling the parameter **chosenCourse**
 Choosing good names is a crucial part of programming.  I would go so far as to say it is the most crucial part.  How can you code be readable if you have chosen the wrong words.
 Most students have chosen good names for their email address and their GitHub ID and repository URL, but I was disappointed how many students caused me difficulties as I could not easily identify them.
 ## Email Addresses
-There is nothing wrong with having a fun email address such as **Superman007@gmail.com**.  I have an xbox gamer tag which turned into an email address which contains my favourite colour and the name of my favourite bird (I am a member of the RSPB).  I would not dream of using that email address for professional purposes.
+There is nothing wrong with having a fun email address such as **Superman007@gmail.com**.  I have an xbox gamer tag which turned into an email address which contains my favourite colour and the name of my favourite bird (I am a member of the RSPB).  I would not dream of using that email address for professional purposes.   
 Your are preparing to enter professional life and many will be computing professionals.  Please make sure that you have an straight forward email address which contains as much of your full name as possible.  If you have not, get another one to use professionally.
 I was lucky as I took out a yahoo email address over 20 years ago.  I made a mistake in that I think a gmail email address is more use now, but I cannot easily get one with derekpeacock in it.  I settled for DrDerekPeacock, but in the end stuck with yahoo.
 ## GitHub ID
