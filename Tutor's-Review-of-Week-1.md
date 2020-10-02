@@ -10,7 +10,7 @@ public void addCourse(Course course)
 ~~~
 You would not lose marks for calling the parameter **chosenCourse**
 # Code Reviews (Marking)
-[Code Review Process]()
+![Code Review Process](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/CodeReview.jpg)
 We will start the marking of your Java work in your sessions next week.  It will simulate 
 [Best Practices in Code Review. ](https://medium.com/palantir/code-review-best-practices-19e0278001)
 All programmers work in teams and from time to time carry out code reviews where one team members code is looked at in detail in a meeting with all team members present.  The purpose is to check that agreed coding standards have been followed, and there are no issues with the code, and that there are no better ways of coding those features.  Any member of the team can suggest improvements.
