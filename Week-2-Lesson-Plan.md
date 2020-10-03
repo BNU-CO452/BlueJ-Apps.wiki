@@ -4,4 +4,6 @@
 3. App01: Model Answer
 4. App01: Evaluation & Questions
 5. Kahoot Quiz on Chapter 2
-6. App02: Demonstration
+6. Questions on Chapter 2
+7. App02: Demonstration
+8. Explain App02 Requirements
