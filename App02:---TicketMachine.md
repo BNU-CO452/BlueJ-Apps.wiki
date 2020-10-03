@@ -1,6 +1,6 @@
 ## App02 TicketMachine
 ### Requirements
-Take a copy of the better-ticket-machine as a starting point and make it more realistic by offering tickets to three local stations
+Edit your copy of **App02-ticketmachine** as a starting point and make it more realistic by offering tickets to three local stations
 1. Aylesbury costing £2.20
 2. Amersham costing £3.00
 3. High Wycombe costing £3.30</br>
