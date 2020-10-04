@@ -1,5 +1,6 @@
 ## CO452 Weekly
-[Week by Week Module Scheme](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Module-Scheme)   
+[Week by Week Module Scheme](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Module-Scheme)  
+[Online Lessons]() 
 [Week 1 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Tutor's-Review-of-Week-1)   
 [Week 2 - Lesson Plan](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-2-Lesson-Plan)
 ## Apps Part A
