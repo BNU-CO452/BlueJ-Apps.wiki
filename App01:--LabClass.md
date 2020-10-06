@@ -13,7 +13,7 @@ The LabClass class represents an enrolment list for one lab class. It stores the
 ## BlueJ Design
 ![App01 Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App01-classes.jpg)
 ## UML Class Diagram
-[Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UML%20App01%20Lab%20Class.jpg)
+![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UML%20App01%20Lab%20Class.jpg)
 ## Testing
 *To be completed by the student*
 [Example of Testing](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/app01-lab-classes/app01-Testing.txt)
