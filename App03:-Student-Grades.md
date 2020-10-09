@@ -1,4 +1,4 @@
-# App03: Student Grades
+# App03: Student Grades (Due week 5)
 ## Description
 The purpose of this application is to calculate the final grade for a student who has completed four modules when enrolled on a particular course
 ## Features
