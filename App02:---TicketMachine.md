@@ -1,4 +1,4 @@
-## App02 TicketMachine
+## App02 TicketMachine (Due Week 4)
 ### Description
 This app is a simple simulation of a ticket machine where the user enter real money and is able to purchase a ticket
 ### Requirements
