@@ -3,10 +3,10 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 *Objects-first in BlueJ: A Practical Introduction to Java*, 6th ed. Pearson
 | Week No | Beginning | Subject | Application|
 | :---: | :---: | ---- | ---- |
-| 01 | 28 Sep | Chapter 1: Objects and Classes | Start App01: Lab Class |
+| 01 | 28 Sep | Chapter 1: Objects and Classes | Start App01 |
 | 02 | 05 Oct | Chapter 2: Understanding class definitions | Continue App01, Start App02|
-| 03 | 12 Oct | Workshop | **End App01**, Continue App02: TicketMachine |
-| 04 | 19 Oct | Chapter 3: Object Interaction | **End App02**, Start App03: Student Grades |
+| 03 | 12 Oct | Workshop | **End App01**, Continue App02, start App03 |
+| 04 | 19 Oct | Chapter 3: Object Interaction | **End App02**, continue App03 |
 | 05 | 26 Oct | Chapter 4: Grouping Objects Part 1 | App04: Product Manager |
 | 06 | 02 Nov | Chapter 4: Grouping Objects Part 2  | App04: Product Manager |
 | 07 | 09 Nov | Chapter 6 Sophisticated Behaviour |  **End App04**, App05: World-of-Zuul |
