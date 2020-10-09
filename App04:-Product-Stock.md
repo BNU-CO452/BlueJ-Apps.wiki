@@ -1,4 +1,4 @@
-# App04: Product Management
+# App04: Product Stock (due week 7)
 ## Description
 This application models the way that organisations selling products have to keep track of the delivery of products to their warehouse, and the selling of those products to customers and the re-ordering of stock when levels become low.
 ## Features
