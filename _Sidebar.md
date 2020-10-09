@@ -5,6 +5,7 @@
 [Week 2 - Lesson Plan](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-2-Lesson-Plan)   
 [Week 2 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-2---Review)   
 [Example Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Student-Home-Page)   
+[Coding Principals](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Programming-Principles)   
 ## Apps Part A
 [App01: Lab Class](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--LabClass)   
 [App02: Ticket Machine](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App02:---TicketMachine)   
