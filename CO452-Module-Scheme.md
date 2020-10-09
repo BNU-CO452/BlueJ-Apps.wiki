@@ -8,8 +8,8 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 | 03 | 12 Oct | Workshop | **End App01**, Continue App02: TicketMachine |
 | 04 | 19 Oct | Chapter 3: Object Interaction | **End App02**, Start App03: Student Grades |
 | 05 | 26 Oct | Chapter 4: Grouping Objects Part 1 | App04: Product Manager |
-| 06 | 02 Nov | Chapter 4: Grouping Objects Part 2  | |
-| 07 | 09 Nov | Chapter 6 Sophisticated Behaviour |  App05: World-of-Zuul |
+| 06 | 02 Nov | Chapter 4: Grouping Objects Part 2  | App04: Product Manager |
+| 07 | 09 Nov | Chapter 6 Sophisticated Behaviour |  **End App04**, App05: World-of-Zuul |
 | 08 | 16 Nov | Chapter 6 Sophisticated Behaviour |  App05: World-of-Zuul |
 | 09 | 23 Nov | Chapter 7 Arrays |  App06: Sales Item|
 | 10 | 30 Nov | Chapter 8 Designing Classes |  App07: tba |
