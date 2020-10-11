@@ -1,6 +1,6 @@
 # App04: Product Stock Control
 ## Description
-The applications is used to keep track of the quantity of a set of products that are bought and sold.
+The applications is used to keep track of the quantity of a set of products that are bought and sold.  Each product must contain a name, and id and the quantity currently in stock.
 ## Basic Requirements
 The application must have the following features
 1. Add products to a stock list
@@ -18,7 +18,7 @@ The application must add the following features
 3. Rename a product from the stock list
 4. Print out all products where the stock levels are low
 5. Automatically re-stock all products where the stock levels are low
-6. Search for based on their name
+6. Search for products based on part of their name
 ## Design
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App04-classes.jpg)
 ## Testing
