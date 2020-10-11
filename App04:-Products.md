@@ -7,6 +7,7 @@ The application must have the following features
 2. Accept delivery of products
 3. Sell products from stock
 4. Print a list of all products and their stock levels   
+
 The program must use an **ArrayList<Product>** so that there is no limit to how many products can be added to stock
 ## Advanced Requirements
 The application must add the following features
