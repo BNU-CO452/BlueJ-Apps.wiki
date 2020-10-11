@@ -9,7 +9,7 @@ The application must have the following features
 2. It can create a Course object.
 3. A student can be enrolled on a course.
 4. It can create a Module with a title, a module code and a percentage mark.
-5. AA percentage mark can be awarded to a module
+5. A percentage mark can be awarded to a module
 5. A course must contain four modules.
 6. Module details can be printed.
 7. Four modules can be added to a course.
