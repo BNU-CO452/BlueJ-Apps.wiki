@@ -16,3 +16,14 @@ The application must have the following features
 10. The final grade and the marks for the modules can be printed out for a student
 
 Marks are always whole numbers and they can be converted into grades using the following conversion table:-
+* Marks 0 - 39   = F
+* Marks 40 - 49  = D
+* Marks 50 - 59  = C
+* Marks 60 - 69  = B
+* Marks 70 - 100 = A
+## Design
+![Class Diagram]()
+## Testing
+<em>To be replaced by the student</em>
+## Evaluation
+<em>To be replaced by the student</em>
