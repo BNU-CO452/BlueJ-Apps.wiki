@@ -1,4 +1,4 @@
-# App03: Product Stock Control
+# App04: Product Stock Control
 ## Description
 The applications is used to keep track of the quantity of a set of products that are bought and sold.
 ## Basic Requirements
