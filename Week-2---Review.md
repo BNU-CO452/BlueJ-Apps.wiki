@@ -16,7 +16,7 @@ This means:-
 
 Work submitted late to GitHub will only receive half marks for Testing and Functionality.
 
-As App01 has so little coding in it, and as it greatly favors student's who have done some coding before we have reduced its weighting to 10% of the final mark for PartA  Each of the other three Apps will be weighted at 30% of PartA marks (i.e. 15% of the Module mark).
+As App01 has so little coding in it, and as it greatly favours student's who have done some coding before we have reduced its weighting to 10% of the final mark for PartA  Each of the other three Apps will be weighted at 30% of PartA marks (i.e. 15% of the Module mark).
 
 My advice is to follow the KISS principle.  Complete the App in the simplest possible way in order to get 100% marks for Functionality.  If you have spare time then refactor you code and improve its quality.  Please remember App02 quality will be marked for good naming as well as good comments.  You don't have to use the more advanced Java concepts, you can just stick to those concepts introduced in the appropriate Chapter/Video (chapters 1-4).
 
@@ -26,7 +26,13 @@ My advice is to follow the KISS principle.  Complete the App in the simplest pos
 
 If you have completed an App well before the appropriate lesson you may email your tutor and ask him to mark it.  That gives you a chance to make improvements before the deadline.
 
-## How to define plagiarism and what penalties?
+## Code Plagiarism?
+
+When a programmer does not know how to code some functionality, they will go looking for an example of that code from some other source.  When they find it, they will copy and adapt it for their own purpose.
+
+Therefore no student will be penalised for copying pieces of code from the internet, books or other students code.  You will be penalised for copying a whole class from another student.  So please write as much as you can yourself, and then go looking for examples of the code you are stuck trying to complete.
+
+Please remember to develop you code bit by bit.  e.g. 
 
 Can copy pieces of code but not more than one method at a time (evidence will be in github)
 Cant copy testing much use unique values unless given data
