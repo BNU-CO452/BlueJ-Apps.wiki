@@ -5,3 +5,5 @@
 3. Kahoot Quiz on Chapter 2
 4. App02: Assist TicketMachine
 5. App03: Requirements
+
+[Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
