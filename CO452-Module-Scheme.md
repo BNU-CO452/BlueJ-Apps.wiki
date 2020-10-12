@@ -4,8 +4,8 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 | Week No | Beginning | Subject | Application|
 | :---: | :---: | ---- | ---- |
 | 01 | 28 Sep | Chapter 1: Objects and Classes | Start App01 |
-| 02 | 05 Oct | Chapter 2: Understanding class definitions | Continue App01, Start App02|
-| 03 | 12 Oct | Workshop | **End App01**, Continue App02, start App03 |
+| 02 | 05 Oct | Chapter 2: Understanding class definitions | Continue App01|
+| 03 | 12 Oct | Workshop | **End App01**, Start App02 |
 | 04 | 19 Oct | Chapter 3: Object Interaction | **End App02**, continue App03 |
 | 05 | 26 Oct | Chapter 4: Grouping Objects Part 1 | App04: Product Manager |
 | 06 | 02 Nov | Chapter 4: Grouping Objects Part 2  | App04: Product Manager |
