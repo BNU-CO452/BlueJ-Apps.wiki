@@ -6,9 +6,9 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 | 01 | 28 Sep | Chapter 1: Objects and Classes | Start App01 |
 | 02 | 05 Oct | Chapter 2: Understanding class definitions | Continue App01|
 | 03 | 12 Oct | Workshop | **End App01**, Start App02 |
-| 04 | 19 Oct | Chapter 3: Object Interaction | **End App02**, continue App03 |
-| 05 | 26 Oct | Chapter 4: Grouping Objects Part 1 | App04: Product Manager |
-| 06 | 02 Nov | Chapter 4: Grouping Objects Part 2  | App04: Product Manager |
+| 04 | 19 Oct | Chapter 3: Object Interaction | **End App02**, Start App03 |
+| 05 | 26 Oct | Chapter 4: Grouping Objects Part 1 | **End App03** Start App04 |
+| 06 | 02 Nov | Chapter 4: Grouping Objects Part 2  | Continue App04: Product Manager |
 | 07 | 09 Nov | Chapter 6 Sophisticated Behaviour |  **End App04**, App05: World-of-Zuul |
 | 08 | 16 Nov | Chapter 6 Sophisticated Behaviour |  App05: World-of-Zuul |
 | 09 | 23 Nov | Chapter 7 Arrays |  App06: Sales Item|
