@@ -8,7 +8,11 @@ The user requirements for each of the applications that must be completed each w
 * Due Week 3 [App01: Lab Class](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--LabClass)
 * Due Week 4 [App02: Ticket Machine](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App02:---TicketMachine)
 * Due Week 5 [App03: StudentGrades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App03:-StudentGrades)
-* Due Week 7 [App04: Product Management](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-Products)
+* Due Week 7 [App04: Product Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-Products)
+### CW1 Part B (Due Week 14 Mon 18/Jan/2021 2pm)
+* Due Week 9 [App05: Product Stock UI]()
+* Due Week 11 [App06: Zuul Game]()
+* Due Week 14 [App07: tba]()
 ## The Marking Wiki Pages
 The details of how each application will be marked each week are described in detail in the following wiki pages:-
 * [Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)
