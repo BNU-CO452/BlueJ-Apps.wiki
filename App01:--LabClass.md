@@ -15,9 +15,11 @@ The LabClass class represents an enrolment list for one lab class. It stores the
 ## UML Class Diagram
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UML%20App01%20Lab%20Class%202.jpg)
 ## Testing
-*To be completed by the student*
-[Requirements Testing Part 1]()
-[Requirements Testing Part 2]()
+*To be completed by the student*   
+
+[Requirements Testing Part 1]()   
+[Requirements Testing Part 2]()   
+
 *These links should go the the testing files in the repository code*
 ## Evaluation
 *To be completed by the student*
