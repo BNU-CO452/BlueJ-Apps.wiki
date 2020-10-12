@@ -1,3 +1,4 @@
+[Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki)
 ## CO452 Weekly
 [Week by Week Module Scheme](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Module-Scheme)  
 [Online Lessons](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Online-Lessons)   
