@@ -10,12 +10,11 @@
 [App01: Lab Class](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--LabClass)   
 [App02: Ticket Machine](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App02:---TicketMachine)   
 [App03: Student Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App03:-StudentGrades)   
-[App04: Products](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-Products)   
+[App04: Product Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-Products)   
 ## Apps Part B
-[App05: Stock App](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App05:-Stock-App)  
-[App06: Sales Items]()   
-[App07: Zule Game]()   
-[App08: ](tba)   
+[App05: Product Stock App](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App05:-Stock-App)  
+[App06: Zuul Game]()  
+[App07: tba]() 
 ## Marking
 [Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)   
 [Functionality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/2.-Marking:-Function)   
