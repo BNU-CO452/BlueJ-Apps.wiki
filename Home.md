@@ -1,4 +1,5 @@
 # CO452 Template for Independent Study
+[Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## This repository
 This repository contains all the starting java projects for module CO452 as well as the requirements for each of the applications.
 Students need to take a copy of this repository by going to code and clicking on **Use this template**.  The new repository should be called something like **Myname-BlueJApps**.
