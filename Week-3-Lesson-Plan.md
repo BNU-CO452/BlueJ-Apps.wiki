@@ -1,5 +1,5 @@
 # Lesson Plan for CO452 Week 2 - App02: TicketMachine
-
+[Discuss Tutors Review Week 2]()
 1. Demonstrate API Documentation
 2. App01: Evaluation & Questions
 3. Kahoot Quiz on Chapter 2
