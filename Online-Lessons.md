@@ -18,6 +18,8 @@ Want a different online class as you missed your scheduled class
 Can't make the scheduled face-to-face session
 If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no issues.  I believe that all online students should have received a Teams meeting invitation, if you have not please email me.
 ## Recorded Lessons
-[Fri Oct 02 Online Lesson - very poor resolution](https://youtu.be/yDF5ZMVpmAg)
-[Fri Oct 09 Online Lesson - very poor resolution](https://youtu.be/yDF5ZMVpmAg)
-[Tue Oct 13 Online Lesson]()
+[Week 1: LabClass Fri Oct 02 Online Lesson - very poor resolution](https://youtu.be/yDF5ZMVpmAg)
+[Week 2: TicketMachine Fri Oct 09 Online Lesson - very poor resolution](https://youtu.be/yDF5ZMVpmAg)
+[Week 3: TicketMachine Tue Oct 13 Online Lesson](https://web.microsoftstream.com/video/55092343-1bc4-45f7-bad9-67aa8f2064f8)
+
+Microsoft Stream (Week 3) is much better quality
