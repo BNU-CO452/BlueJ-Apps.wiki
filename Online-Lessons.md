@@ -23,3 +23,6 @@ If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no is
 [Week 3: TicketMachine Tue Oct 13 Online Lesson](https://web.microsoftstream.com/video/55092343-1bc4-45f7-bad9-67aa8f2064f8)   
 
 Microsoft Stream (Week 3) is much better quality
+
+## Recorded Help (1:1)
+[Lab Class Help](https://web.microsoftstream.com/video/c633c646-9736-486b-b0d0-825aee929668)
