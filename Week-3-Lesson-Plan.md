@@ -1,4 +1,4 @@
-# Lesson Plan for CO452 Week 2 - App02: TicketMachine
+# Lesson Plan for CO452 Week 3 - App02: TicketMachine
 [Discuss Tutors Review Week 2](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-2---Review)
 1. Demonstrate API Documentation
 2. App01: Marking
