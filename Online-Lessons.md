@@ -20,7 +20,7 @@ If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no is
 ## Recorded Lessons
 [Week 1: LabClass Fri Oct 02 Online Lesson](https://youtu.be/yDF5ZMVpmAg) - very poor resolution   
 [Week 2: TicketMachine Fri Oct 09 Online Lesson](https://youtu.be/yDF5ZMVpmAg) - very poor resolution    
-[Week 3: Ticketmachine Tue Oct 12](https://web.microsoftstream.com/video/55092343-1bc4-45f7-bad9-67aa8f2064f8)     
+[Week 3: Ticketmachine Tue Oct 12 Online Lesson](https://web.microsoftstream.com/video/55092343-1bc4-45f7-bad9-67aa8f2064f8)     
 [Week 3: TicketMachine Wed Oct 13 Online Lesson](https://youtu.be/e_fLzk0G0g4)   
 
 ## Recorded Help (1:1)
