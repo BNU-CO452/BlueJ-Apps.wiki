@@ -15,8 +15,7 @@
 [App04: Product Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-Products)   
 ## Apps Part B
 [App05: Product Stock App](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App05:-Stock-App)  
-[App06: Zuul Game]()  
-[App07: tba]() 
+[App06: Zuul Game](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App06:-Zuul-Game)  
 ## Marking
 [Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)   
 [Functionality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/2.-Marking:-Function)   
