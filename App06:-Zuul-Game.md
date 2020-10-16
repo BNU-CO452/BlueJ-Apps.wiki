@@ -1,1 +1,7 @@
-# App06: Zuul Game
+# App06: Zuul Game Console Application
+## Description
+This game is based on the classic console based game  *Colossal Cave Adventure* see
+* [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
+* [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)   
+* [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)   
+
