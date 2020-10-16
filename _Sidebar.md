@@ -4,7 +4,8 @@
 [Online Lessons](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Online-Lessons)   
 [Week 1 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Tutor's-Review-of-Week-1)    
 [Week 2 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-2---Review)   
-[Week 3 - Lesson Plan](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-3-Lesson-Plan)   
+[Week 3 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-3---Review)   
+[Week 3 - Lesson Plan](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-3-Lesson-Plan)  
 [Example Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Student-Home-Page)   
 [Coding Principals](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Programming-Principles)   
 ## Apps Part A
