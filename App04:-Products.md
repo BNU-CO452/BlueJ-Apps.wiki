@@ -18,9 +18,9 @@ For testing purposes at add, deliver and sell least 10 products in the stock lis
 ## Testing
 You must create a StockManager object that can be called stock, or manager.  Then create a StockDemo object called demo and pass it the stock object as shown below
 ### Passing stock to the demo object
-![Passing stock to the demo]()
+![Passing stock to the demo](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/StockDemo.jpg)
 ### Printing all the stock
-![Printing All Projects]()
+![Printing All Projects](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/StockDemoTests.jpg)
 ## Design
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App04-classes.jpg)
 ## UML Design
