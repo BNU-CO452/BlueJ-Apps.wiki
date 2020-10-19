@@ -7,14 +7,14 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 | 02 | 05 Oct | Workshop | Continue App01 |
 | 03 | 12 Oct | Chapter 2: Class Definitions | **End App01** Start App02|
 | 04 | 19 Oct | Chapter 3: Object Interaction | **End App02**, Start App03 |
-| 05 | 26 Oct | Chapter 4: Grouping Objects Part 1 | **End App03** Start App04 |
-| 06 | 02 Nov | Chapter 4: Grouping Objects Part 2  | Continue App04: Product Stock |
-| 07 | 09 Nov |  |  **End App04**, Start App05 |
-| 08 | 16 Nov |  |  Continue App05  |
-| 09 | 23 Nov | Chapter 6 Sophisticated Behaviour | **End App05** |
-| 10 | 30 Nov | Chapter 6 Sophisticated Behaviour |App06: Zuul Game  |
-| 11 | 07 Dec | Chapter 7 Arrays |  |
-| 12 | 14 Dec | Workshop |  App08: |
+| 05 | 26 Oct | Chapter 4: Grouping Objects 1 | **End App03** Start App04 |
+| 06 | 02 Nov | Chapter 4: Grouping Objects 2  | Continue App04: Product Stock |
+| 07 | 09 Nov | Chapter 6 Sophisticated Behaviour 1 |  **End App04**, Start App05 |
+| 08 | 16 Nov | Chapter 6 Sophisticated Behaviour 2 |  Continue App05  |
+| 09 | 23 Nov | Chapter 7 Arrays | Continue App05 |
+| 10 | 30 Nov | Chapter 8 Designing Classes |**End App05** Start App06 |
+| 11 | 07 Dec | Workshop | Continue App06: Zuul Game|
+| 12 | 14 Dec | Workshop | Continue App06: Zuul Game |
 | 3 Weeks | **CHRISTMAS VACATION** |
 | 13 | 11 Jan | Workshop |  CW1B |
 | 14 | 18 Jan | FINAL ASSESSMENT |  CW1B DEADLINE |
