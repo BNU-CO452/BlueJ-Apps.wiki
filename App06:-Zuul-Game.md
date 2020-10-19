@@ -16,5 +16,5 @@ You have been tasked with creating a new small version of Zuul to use as proof o
 6. An increased set of recognised command words
 ## Design
 The design must be an extension of this basic design.
-![Basic Design]()
+![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
 
