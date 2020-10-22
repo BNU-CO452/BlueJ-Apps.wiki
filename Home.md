@@ -3,7 +3,7 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 *Objects-first in BlueJ: A Practical Introduction to Java*, 6th ed. Pearson
 | Week No | Beginning | Subject | Application|
 | :---: | :---: | ---- | ---- |
-| 01 | 28 Sep | [Chapter 1: Objects and Classes](https://www.youtube.com/watch?v=VXsKhXKbfcw&ab_channel=NicholasDay){:target="_blank"} | [Start App01](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--LabClass) |
+| 01 | 28 Sep | [Chapter 1: Objects and Classes](https://www.youtube.com/watch?v=VXsKhXKbfcw&ab_channel=NicholasDay{:target="_blank"}) | [Start App01](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--LabClass) |
 | 02 | 05 Oct | Workshop | Continue App01 |
 | 03 | 12 Oct | Chapter 2: Class Definitions | **End App01** Start App02|
 | 04 | 19 Oct | Chapter 3: Object Interaction | **End App02**, Start App03 |
