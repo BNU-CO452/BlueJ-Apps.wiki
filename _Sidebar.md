@@ -1,12 +1,6 @@
-[Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki)
-## CO452 Weekly
-[Week by Week Module Scheme](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Module-Scheme)  
-
+[Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki)   
+[Week by Week Module Scheme](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Module-Scheme)    
 [Online Lessons](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Online-Lessons)   
-[Week 1 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Tutor's-Review-of-Week-1)    
-[Week 2 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-2---Review)   
-[Week 3 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-3---Review)   
-[Week 4 - Review]() 
 [Example Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Student-Home-Page)   
 [Coding Principals](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Programming-Principles)   
 ## Apps Part A
@@ -25,5 +19,11 @@
 [Comment Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Quality:-Comments)   
 [Naming Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Quality:-Naming-Issues)   
 [Layout Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Quality:-Layout-Issues)   
-[Structure Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Quality:-Structure-Issues)   
+[Structure Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Quality:-Structure-Issues)  
+## CO452 Weekly
+[Week 1 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Tutor's-Review-of-Week-1)    
+[Week 2 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-2---Review)   
+[Week 3 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-3---Review)   
+[Week 4 - Review]() 
+ 
  
