@@ -1,5 +1,6 @@
+## CO452 Module Index
 [Module Scheme](https://github.com/BNU-CO452/BlueJ-Apps/wiki)   
-[Assessment Templates](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Module-Scheme)    
+[Assessment Templates](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Assessment-Templates)    
 [Online Lessons](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Online-Lessons)   
 [Example Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Student-Home-Page)   
 [Coding Principals](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Programming-Principles)   
