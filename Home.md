@@ -1,28 +1,20 @@
-# CO452 Template for Independent Study
-[Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
-## This repository
-This repository contains all the starting java projects for module CO452 as well as the requirements for each of the applications.
-Students need to take a copy of this repository by going to code and clicking on **Use this template**.  The new repository should be called something like **Myname-BlueJApps**.
-## The Applications Wiki Pages
-The user requirements for each of the applications that must be completed each week for the assessment have a wiki page which can be used as a starting point to add any required application documentation.
-Please see the video [Introduction to GitHub Wikis]() and create a wiki home pages based on this [Home Page Template]()
-### CW1 Part A (Due Week 7 Mon 09/Nov/2020 2pm)
-* Due Week 3 [App01: Lab Class](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--LabClass)
-* Due Week 4 [App02: Ticket Machine](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App02:---TicketMachine)
-* Due Week 5 [App03: Student Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App03:-StudentGrades)
-* Due Week 7 [App04: Product Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-Products)
-### CW1 Part B (Due Week 14 Mon 18/Jan/2021 2pm)
-* Due Week 9 [App05: Product Stock UI]()
-* Due Week 11 [App06: Zuul Game]()
-* Due Week 14 [App07: tba]()
-## The Marking Wiki Pages
-The details of how each application will be marked each week are described in detail in the following wiki pages:-
-* [Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)
-* [Functionality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/2.-Marking:-Function)
-* [Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/3.-Marking:-Testing)
-* Code Quality (see all the Quality pages)
-* Wiki Documentation (not added yet)
-## Edit MarkDown Pages
-All the wiki pages and the readme page are written in markdown see [Markdown Guide to Basic Syntax](https://www.markdownguide.org/basic-syntax/)
-
-
+# Week by Week Guide
+Each week is based on a chapter in the following text book - Barnes, D. and Kolling, M. (2017).   
+*Objects-first in BlueJ: A Practical Introduction to Java*, 6th ed. Pearson
+| Week No | Beginning | Subject | Application|
+| :---: | :---: | ---- | ---- |
+| 01 | 28 Sep | Chapter 1: Objects and Classes | Start App01 |
+| 02 | 05 Oct | Workshop | Continue App01 |
+| 03 | 12 Oct | Chapter 2: Class Definitions | **End App01** Start App02|
+| 04 | 19 Oct | Chapter 3: Object Interaction | **End App02**, Start App03 |
+| 05 | 26 Oct | Chapter 4: Grouping Objects 1 | **End App03** Start App04 |
+| 06 | 02 Nov | Chapter 4: Grouping Objects 2  | Continue App04: Product Stock |
+| 07 | 09 Nov | Chapter 6 Sophisticated Behaviour 1 |  **End App04**, Start App05 |
+| 08 | 16 Nov | Chapter 6 Sophisticated Behaviour 2 |  Continue App05  |
+| 09 | 23 Nov | Chapter 7 Arrays | Continue App05 |
+| 10 | 30 Nov | Workshop | **End App05** |
+| 11 | 07 Dec | Chapter 8 Designing Classes  | Start App06: Zuul Game|
+| 12 | 14 Dec | Workshop | Continue App06: Zuul Game |
+| 3 Weeks | **CHRISTMAS VACATION** |
+| 13 | 11 Jan | Workshop | Continue App06 |
+| 14 | 18 Jan | FINAL ASSESSMENT |  CW1B DEADLINE **End App06** |
