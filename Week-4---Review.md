@@ -1,5 +1,9 @@
 # Tutor's Review Week 4
-1. App02 21% currently Passed?
-2. No marks for good user output (UI)
-3. Limit of 8 on Quality Issues
-4. How to transfer marking to Blackboard
+1. App01 66/82 have marks 53% Pass 
+2. App02 25% currently Passed?
+3. No marks for good user output (UI)
+4. Limit of 8 on Quality Issues
+5. How to transfer marking to Blackboard
+6. Georgia Late Completion
+7. UML???
+8. BlueJ Extensions
