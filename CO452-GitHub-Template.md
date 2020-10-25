@@ -1,4 +1,4 @@
-# CO452 Assessment Templates
+# CO452 GitHub Assessment Template
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## This repository
 This repository contains all the starting java projects for module CO452 as well as the requirements for each of the applications.
