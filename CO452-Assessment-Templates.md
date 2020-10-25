@@ -14,7 +14,6 @@ Please see the video [Introduction to GitHub Wikis]() and create a wiki home pag
 ### CW1 Part B (Due Week 14 Mon 18/Jan/2021 2pm)
 * Due Week 9 [App05: Product Stock UI]()
 * Due Week 11 [App06: Zuul Game]()
-* Due Week 14 [App07: tba]()
 ## The Marking Wiki Pages
 The details of how each application will be marked each week are described in detail in the following wiki pages:-
 * [Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)
