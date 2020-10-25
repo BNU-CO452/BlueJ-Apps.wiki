@@ -5,4 +5,7 @@ You might like to install the following extensions to BlueJ by going to [BlueJ E
 3. Multi-Project Workspace Handler 
 4. Getter/Setter to automatically add get/set methods
 # Installing BlueJ Extensions
-![Installing BlueJ Extensions]()
+![Installing BlueJ Extensions](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/BlueJ-Ext2.jpg)
+# Multi-Project Extension
+![Workspace Extension]()
+
