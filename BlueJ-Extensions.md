@@ -8,4 +8,6 @@ You might like to install the following extensions to BlueJ by going to [BlueJ E
 ![Installing BlueJ Extensions](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/BlueJ-Ext2.jpg)
 # Multi-Project Extension
 ![Workspace Extension](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/BlueJ-Ext3.jpg)
+# UML Extension
+![UML Card]()
 
