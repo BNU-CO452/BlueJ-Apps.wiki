@@ -9,5 +9,5 @@ You might like to install the following extensions to BlueJ by going to [BlueJ E
 # Multi-Project Extension
 ![Workspace Extension](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/BlueJ-Ext3.jpg)
 # UML Extension
-![UML Card]()
+![UML Card](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/BlueJ-Ext4.jpg)
 
