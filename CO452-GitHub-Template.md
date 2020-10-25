@@ -12,8 +12,8 @@ Please see the video [Introduction to GitHub Wikis]() and create a wiki home pag
 * Due Week 5 [App03: Student Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App03:-StudentGrades)
 * Due Week 7 [App04: Product Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-Products)
 ### CW1 Part B (Due Week 14 Mon 18/Jan/2021 2pm)
-* Due Week 9 [App05: Product Stock UI]()
-* Due Week 11 [App06: Zuul Game]()
+* Due Week 10 [App05: Product Stock UI]()
+* Due Week 14 [App06: Zuul Game]()
 ## The Marking Wiki Pages
 The details of how each application will be marked each week are described in detail in the following wiki pages:-
 * [Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)
