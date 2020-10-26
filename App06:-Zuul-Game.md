@@ -14,6 +14,8 @@ You have been tasked with creating a new small version of Zuul to use as proof o
 4. A unique and coherent set of rooms
 5. A set of Items that the player can pick up and use
 6. An increased set of recognised command words
+## Example Zuul Rooms
+![Zuul Starting Rooms]()
 ## Design
 The design must be an extension of this basic design.
 
