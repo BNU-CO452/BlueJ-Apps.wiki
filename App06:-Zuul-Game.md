@@ -15,7 +15,7 @@ You have been tasked with creating a new small version of Zuul to use as proof o
 5. A set of Items that the player can pick up and use
 6. An increased set of recognised command words
 ## Example Zuul Rooms
-![Zuul Starting Rooms]()
+![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
 ## Design
 The design must be an extension of this basic design.
 
