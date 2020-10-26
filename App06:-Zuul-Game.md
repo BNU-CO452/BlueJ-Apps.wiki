@@ -23,6 +23,6 @@ The design must be an extension of this basic design.
 
 ## Testing
 *To test the game each member of the team must produce two example walkthroughs of playing the game.*
-
+![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 ## Evaluation
 *A an evaluation of the strengths and weakness of the game must be submitted by the team, together with a list of ways the game can be improved.*
