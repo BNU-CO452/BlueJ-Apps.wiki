@@ -7,7 +7,7 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 * [GitHub Repository](https://github.com/tvall43/open-adventure)   
 * [Play the Game](https://www.amc.com/shows/halt-and-catch-fire/exclusives/colossal-cave-adventure)
 ## Requirements
-You have been tasked with creating a new small version of Zuul to use as proof of concept.  For this purpose you game should not contain more than 16 rooms.  The game prototype must include the following new features:-
+You have been tasked with creating a new small version of Zuul to use as proof of concept.  For this purpose you game should contain between 12 and 16 rooms.  The game prototype must include the following new features:-
 1. A clear single objective.
 2. A scoring system that encourages players to play the game again.
 3. A player object so that in future the game could be made multi-player.
