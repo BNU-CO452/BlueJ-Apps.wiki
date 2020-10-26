@@ -48,7 +48,7 @@ The first feature that is required by the user is to be offered a menu of choice
 | 04 | Add Product | Code = 104, Name = "Product 4" | Product added |  | |
 | 05 | Add Product | Code = 105, Name = "Product 5" | Product added |  | |
 | 06 | Duplicate Product | Code = 103, Name = "Product 3" | Error Message |  | |
-| 07 | Blank Product Name | Code = 103, Name = "" | Error Message |  | |
+| 07 | Blank Product Name | Code = 106, Name = "" | Error Message |  | |
 | 08 | Remove Product | Code = 103| Product removed |  | |
 | 09 | Remove Product | Code = 203| Error Message |  | |
 | 10 | Print  | Print Chosen | 5 products listed |  | |
