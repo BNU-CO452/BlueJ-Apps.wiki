@@ -24,6 +24,7 @@ If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no is
 [Week 3: Ticketmachine Tue Oct 12 Online Lesson](https://web.microsoftstream.com/video/55092343-1bc4-45f7-bad9-67aa8f2064f8)     
 [Week 3: TicketMachine Wed Oct 13 Online Lesson](https://youtu.be/e_fLzk0G0g4)   
 [Week 4: Student Grades Tue Oct 19th Online Lesson](https://youtu.be/S3jisAd5iLI)   
-[Week 5: Product Stock Tue Oct 27th Online Lesson](https://youtu.be/RE381S-1Kl4)
+[Week 5: Product Stock Tue Oct 27th Online Lesson](https://youtu.be/RE381S-1Kl4)   
+[Week 5: Product Stock Wed Oct 28th Online Lesson (https://youtu.be/f1fGfFE9IWA)
 ## Recorded Help (1:1)
 [Lab Class Help](https://web.microsoftstream.com/video/c633c646-9736-486b-b0d0-825aee929668)
