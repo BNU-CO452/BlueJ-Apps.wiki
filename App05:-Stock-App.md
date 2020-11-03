@@ -14,20 +14,21 @@ The program should print out a simple heading with the name of the application a
 
 ![Program Heading](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/ProgramHeading.jpg)
 
-### Feature 2 User Menu
+### Features 2 User Menu
 The first feature that is required by the user is to be offered a menu of choices.  The user will enter their choice as a word, and in the first instance the menu can just offer the following choices:-
-1. Add Product to Stock
-2. Remove a product from stock
-3. Print all the products in stock
-4. Quit the application
-### Features 3, 4, 5 & 6
-1. When the user inputs "Add" the user can add a new product
-2. When the user inputs "Remove" the user can remove a product
-3. When the user inputs "Print" all the products in stock are printed
-4. When the user inputs "Quit" the application ends
+1. **Add** a new Product to stock list
+2. **Print** all the products in stock
+3. **Quit** the application
+### Features 3
 
 ## Program Design
-
+1. **Add** a new Product to stock list
+2. **Remove** a product from stock list
+3. **Deliver** of a product
+4. **Sell** a quantity of product by id
+5. **Print** all the products in stock
+6. **Quit** the application
+### Features 3
 ### UML: Use Case Diagram
 
 ![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
