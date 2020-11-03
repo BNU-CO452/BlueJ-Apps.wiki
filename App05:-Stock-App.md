@@ -22,13 +22,12 @@ The first feature that is required by the user is to be offered a menu of choice
 ### Features 3
 1. **Add** a new Product to stock list
 2. **Remove** a product from stock list
-3. **Deliver** of a product
-4. **Sell** a quantity of product by id
+3. **Deliver** a quantity of product
+4. **Sell** a quantity of product
 5. **Print** all the products in stock
 6. **Quit** the application
 ## Program Design
 ### UML: Use Case Diagram
-
 ![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
 
 ### UML: Class Diagram (10 marks)
@@ -41,16 +40,20 @@ The first feature that is required by the user is to be offered a menu of choice
 *The student complete the following black box tests*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | Code = 101, Name = "Product 1" | Product added |  | |
-| 02 | Add Product | Code = 102, Name = "Product 2" | Product added |  | |
-| 03 | Add Product | Code = 103, Name = "Product 3" | Product added |  | |
-| 04 | Add Product | Code = 104, Name = "Product 4" | Product added |  | |
-| 05 | Add Product | Code = 105, Name = "Product 5" | Product added |  | |
-| 06 | Duplicate Product | Code = 103, Name = "Product 3" | Error Message |  | |
-| 07 | Blank Product Name | Code = 106, Name = "" | Error Message |  | |
-| 08 | Remove Product | Code = 103| Product removed |  | |
-| 09 | Remove Product | Code = 203| Error Message |  | |
+| 01 | Add Product | id = 101, Name = "Product 1" | Product added |  | |
+| 02 | Add Product | id = 102, Name = "Product 2" | Product added |  | |
+| 03 | Add Product | id = 103, Name = "Product 3" | Product added |  | |
+| 04 | Add Product | id = 104, Name = "Product 4" | Product added |  | |
+| 05 | Add Product | id = 105, Name = "Product 5" | Product added |  | |
+| 06 | Duplicate Product | id = 103, name = "Product 3" | Error Message |  | |
+| 07 | Blank Product Name | id = 106, name = "" | Error Message |  | |
+| 08 | Remove Product | id = 103| Product removed |  | |
+| 09 | Remove Product | id = 203| Error Message |  | |
 | 10 | Print  | Print Chosen | 4 products listed |  | |
+| 11 | Deliver Product | id = 102, quantity = 4 | quantity + 4 |  | |
+| 12 | Deliver -ve quantity | id = 102, quantity = 4 | Error Message |  | |
+| 13 | Sell Product | id = 102, quantity = 2 | quantity = 2 |  | |
+| 14 | Sell -ve quantity | id = 102, quantity = -2 | Error Message |  | |
 
 ## Evaluation (10  Marks)
 *The student must write a simple evaluation*
