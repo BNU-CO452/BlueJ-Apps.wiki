@@ -32,14 +32,14 @@ The first feature that is required by the user is to be offered a menu of choice
 
 ![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
 
-### UML: Class Diagram
+### UML: Class Diagram (10 marks)
 
 ![UML: Class Diagram]()
-
+*The student must insert a full UML diagram here!*
 ## Testing
 
-### Black Box Testing
-
+### Black Box Testing (10 marks)
+*The student complete the following black box tests*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | Code = 101, Name = "Product 1" | Product added |  | |
@@ -51,10 +51,10 @@ The first feature that is required by the user is to be offered a menu of choice
 | 07 | Blank Product Name | Code = 106, Name = "" | Error Message |  | |
 | 08 | Remove Product | Code = 103| Product removed |  | |
 | 09 | Remove Product | Code = 203| Error Message |  | |
-| 10 | Print  | Print Chosen | 5 products listed |  | |
+| 10 | Print  | Print Chosen | 4 products listed |  | |
 
-## Evaluation
-*The student should write a simple evaluation*
+## Evaluation (10  Marks)
+*The student must write a simple evaluation*
 
 
 
