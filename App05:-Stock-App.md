@@ -56,7 +56,7 @@ The first feature that is required by the user is to be offered a menu of choice
 | 13 | Sell Product | id = 102, quantity = 2 | quantity = 2 |  | |
 | 14 | Sell -ve quantity | id = 102, quantity = -2 | Error Message |  | |
 
-*The student must provide a link to a recording of the testing in a terminal window*
+*The student must provide a link to a recording of the testing in a terminal window*   
 [Testing Stage 1]()   
 [Testing Stage 2]()   
 [Testing Stage 3]()   
