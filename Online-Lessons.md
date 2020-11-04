@@ -26,6 +26,7 @@ If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no is
 [Week 5: Product Stock Tue Oct 27th Online Lesson](https://youtu.be/RE381S-1Kl4)   
 [Week 5: Product Stock Wed Oct 28th Online Lesson](https://youtu.be/f1fGfFE9IWA)   
 [Week 5: Product Stock Fri Oct 30th Online Lesson](https://youtu.be/PFEd3PXtL_Q)
+[Week 6: Product Stock 2 Tue Nov 3rd Online Lesson](https://youtu.be/D6N6VgMhUok)
 ## Recorded Help (1:1)
 [App01 LabClass Help](https://web.microsoftstream.com/video/c633c646-9736-486b-b0d0-825aee929668)   
 [App02 TicketMachine and App03 Student Grades Help](https://youtu.be/89blzb9vvf4)
