@@ -53,8 +53,9 @@ The first feature that is required by the user is to be offered a menu of choice
 | 10 | Print  | Print Chosen | 4 products listed |  | |
 | 11 | Deliver Product | id = 102, quantity = 4 | quantity + 4 |  | |
 | 12 | Deliver -ve quantity | id = 102, quantity = 4 | Error Message |  | |
-| 13 | Sell Product | id = 102, quantity = 2 | quantity = 2 |  | |
-| 14 | Sell -ve quantity | id = 102, quantity = -2 | Error Message |  | |
+| 13 | Sell Product | id = 102, quantity = 2 | quantity = 2 |  | |   
+| 14 | Sell Product amount > stock | id = 102, quantity = 2 | quantity = 2 |  | |   
+| 15 | Sell -ve quantity | id = 102, quantity = -2 | Error Message |  | |   
 
 *The student must provide a link to a recording of the testing in a terminal window*   
 [Testing Stage 1]()   
