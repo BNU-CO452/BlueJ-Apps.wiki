@@ -9,7 +9,7 @@ The **InputReader** class is there to assist simple user input in the terminal w
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/appo5-classes.jpg)
 
 ## Requirements
-### Feature Stage 1 - User Output
+### Feature Stage 1 - User Output   
 The application should be a standard Java Application with a **Program** class and a main() method which can be used without creating a Program object.
 The main() method in the Program class should create a **StockApp** which can print out a simple heading with the name of the application and the author name (you).  It should look something like what is shown below   
 
