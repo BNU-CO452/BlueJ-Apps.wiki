@@ -50,7 +50,7 @@ The first feature that is required by the user is to be offered a menu of choice
 | 07 | Add Product<br/> blank name | id = 106,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 103| Product removed |  | |
 | 09 | Remove Product<br/>invalid ID | id = 203| Error Message |  | |
-| 10 | Print  | Print Chosen | 4 products listed |  | |
+| 10 | Print All Products | Print Chosen | 4 products listed |  | |
 | 11 | Deliver Product | id = 102,<br/> quantity = 8 | quantity + 8 |  | |
 | 12 | Deliver Product<br/> -ve quantity | id = 102,<br/> quantity = 4 | Error Message |  | |
 | 13 | Sell Product | id = 102,<br/> quantity = 2 | quantity = 6 |  | |   
