@@ -58,9 +58,11 @@ The first feature that is required by the user is to be offered a menu of choice
 | 15 | Sell Product<br/>(-ve quantity) | id = 102,<br/> quantity = -2 | Error Message |  | |   
 
 *The student must provide a link to a recording of the testing in a terminal window*   
+
 [Testing Stage 1]()   
 [Testing Stage 2]()   
 [Testing Stage 3]()   
+
 ## Evaluation (10  Marks)
 
 *The student must write a simple evaluation*
