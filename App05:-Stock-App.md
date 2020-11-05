@@ -51,10 +51,10 @@ The first feature that is required by the user is to be offered a menu of choice
 | 08 | Remove Product | id = 103| Product removed |  | |
 | 09 | Remove Product | id = 203| Error Message |  | |
 | 10 | Print  | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 102, quantity = 4 | quantity + 4 |  | |
+| 11 | Deliver Product | id = 102, quantity = 8 | quantity + 8 |  | |
 | 12 | Deliver -ve quantity | id = 102, quantity = 4 | Error Message |  | |
-| 13 | Sell Product | id = 102, quantity = 2 | quantity = 2 |  | |   
-| 14 | Sell Product amount > stock | id = 102, quantity = 2 | quantity = 2 |  | |   
+| 13 | Sell Product | id = 102, quantity = 2 | quantity = 6 |  | |   
+| 14 | Sell Product amount > stock | id = 102, quantity = 10 | quantity = 0 |  | |   
 | 15 | Sell -ve quantity | id = 102, quantity = -2 | Error Message |  | |   
 
 *The student must provide a link to a recording of the testing in a terminal window*   
