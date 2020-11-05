@@ -33,8 +33,8 @@ The first feature that is required by the user is to be offered a menu of choice
 
 ### UML: Class Diagram (10 marks)
 
-![UML: Class Diagram]()
-*The student must insert a full UML diagram here!*
+![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App05%20Class%20Diagram.jpg)   
+*The student must replace this UML diagram with their own class diagram!*
 ## Testing
 
 ### Black Box Testing (10 marks)
