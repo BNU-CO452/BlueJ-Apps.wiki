@@ -41,7 +41,7 @@ The first feature that is required by the user is to be offered a menu of choice
 *The student complete the following black box tests*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 101,</br> Name = "Product 1" | Product added |  | |
+| 01 | Add Product | id = 101, Name = "Product 1" | Product added |  | |
 | 02 | Add Product | id = 102, Name = "Product 2" | Product added |  | |
 | 03 | Add Product | id = 103, Name = "Product 3" | Product added |  | |
 | 04 | Add Product | id = 104, Name = "Product 4" | Product added |  | |
