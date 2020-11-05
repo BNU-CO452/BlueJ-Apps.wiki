@@ -41,21 +41,21 @@ The first feature that is required by the user is to be offered a menu of choice
 *The student complete the following black box tests*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 101, Name = "Product 1" | Product added |  | |
-| 02 | Add Product | id = 102, Name = "Product 2" | Product added |  | |
-| 03 | Add Product | id = 103, Name = "Product 3" | Product added |  | |
-| 04 | Add Product | id = 104, Name = "Product 4" | Product added |  | |
-| 05 | Add Product | id = 105, Name = "Product 5" | Product added |  | |
-| 06 | Duplicate Product | id = 103, name = "Product 3" | Error Message |  | |
-| 07 | Blank Product Name | id = 106, name = "" | Error Message |  | |
+| 01 | Add Product | id = 101,<br/> Name = "Product 1" | Product added |  | |
+| 02 | Add Product | id = 102,<br/> Name = "Product 2" | Product added |  | |
+| 03 | Add Product | id = 103,<br/> Name = "Product 3" | Product added |  | |
+| 04 | Add Product | id = 104,<br/> Name = "Product 4" | Product added |  | |
+| 05 | Add Product | id = 105,<br/> Name = "Product 5" | Product added |  | |
+| 06 | Duplicate Product | id = 103,<br/> name = "Product 3" | Error Message |  | |
+| 07 | Blank Product Name | id = 106,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 103| Product removed |  | |
 | 09 | Remove Product | id = 203| Error Message |  | |
 | 10 | Print  | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 102, quantity = 8 | quantity + 8 |  | |
-| 12 | Deliver -ve quantity | id = 102, quantity = 4 | Error Message |  | |
-| 13 | Sell Product | id = 102, quantity = 2 | quantity = 6 |  | |   
-| 14 | Sell Product > stock | id = 102, quantity = 10 | quantity = 0 |  | |   
-| 15 | Sell -ve quantity | id = 102, quantity = -2 | Error Message |  | |   
+| 11 | Deliver Product | id = 102,<br/> quantity = 8 | quantity + 8 |  | |
+| 12 | Deliver -ve quantity | id = 102,<br/> quantity = 4 | Error Message |  | |
+| 13 | Sell Product | id = 102,<br/> quantity = 2 | quantity = 6 |  | |   
+| 14 | Sell Product > stock | id = 102,<br/> quantity = 10 | quantity = 0 |  | |   
+| 15 | Sell -ve quantity | id = 102,<br/> quantity = -2 | Error Message |  | |   
 
 *The student must provide a link to a recording of the testing in a terminal window*   
 [Testing Stage 1]()   
