@@ -41,7 +41,7 @@ The first feature that is required by the user is to be offered a menu of choice
 *The student complete the following black box tests*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 101, Name = "Product 1" | Product added |  | |
+| 01 | Add Product | id = 101,</br> Name = "Product 1" | Product added |  | |
 | 02 | Add Product | id = 102, Name = "Product 2" | Product added |  | |
 | 03 | Add Product | id = 103, Name = "Product 3" | Product added |  | |
 | 04 | Add Product | id = 104, Name = "Product 4" | Product added |  | |
@@ -54,7 +54,7 @@ The first feature that is required by the user is to be offered a menu of choice
 | 11 | Deliver Product | id = 102, quantity = 8 | quantity + 8 |  | |
 | 12 | Deliver -ve quantity | id = 102, quantity = 4 | Error Message |  | |
 | 13 | Sell Product | id = 102, quantity = 2 | quantity = 6 |  | |   
-| 14 | Sell Product amount > stock | id = 102, quantity = 10 | quantity = 0 |  | |   
+| 14 | Sell Product > stock | id = 102, quantity = 10 | quantity = 0 |  | |   
 | 15 | Sell -ve quantity | id = 102, quantity = -2 | Error Message |  | |   
 
 *The student must provide a link to a recording of the testing in a terminal window*   
