@@ -6,7 +6,7 @@ This repository contains all the starting java projects for module CO452 as well
 The user requirements for each of the applications that must be completed for the assessment have a wiki page which must be used as a starting point to add required application documentation for App05 and App06.
 Please see the video [Introduction to GitHub Wikis]() and create a wiki home page based on this [Home Page Template]()
 ### CW1 Part B (Due Week 14 Mon 18/Jan/2021 2pm)
-* Due Week 10 [App05: Product Stock UI]()
+* Due Week 10 [App05: Product Stock UI](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App05:-Stock-App)
 * Due Week 14 [App06: Zuul Game]()
 ## The Marking Wiki Pages
 The details of how each application will be marked each week are described in detail in the following wiki pages:-
