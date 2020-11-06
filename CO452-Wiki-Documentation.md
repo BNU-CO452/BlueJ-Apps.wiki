@@ -11,7 +11,11 @@ Please see the video [Introduction to GitHub Wikis]() and create a wiki home pag
 ## The Marking Wiki Pages
 There will be three marks available for the documentation in the Wiki pages and together they will count for 30% of the final mark
 ### UML Design (10 marks)
-If for example a class diagram is required with 5 classes in it, then there will be 2 marks per class.  
+If for example a class diagram is required with 5 classes in it, then there will be 2 marks per class.  If one of the classes is missing several fields or methods then you might only get one mark for that class.
+### Black Box Testing
+There will be 2 marks per required test.
+### Evaluation
+You are expected to identify 5 limitations or improvements for the completed application, with 2 marks for each.
 ## Edit MarkDown Pages
 All the wiki pages and the readme page are written in markdown see [Markdown Guide to Basic Syntax](https://www.markdownguide.org/basic-syntax/)
 
