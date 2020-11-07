@@ -62,8 +62,6 @@ The first feature that is required by the user is to be offered a menu of choice
 | 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
 | 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
 
-*The student most add five chosen products and then the search must be a word that occurs somewhere in the products name*
-
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
 [Tests 1 to 7.txt]()   
