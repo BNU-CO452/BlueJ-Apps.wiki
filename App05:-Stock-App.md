@@ -43,11 +43,11 @@ The first feature that is required by the user is to be offered a menu of choice
 *The student complete the following black box tests*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 101,<br/> Name = "Product 1" | Product added |  | |
-| 02 | Add Product | id = 102,<br/> Name = "Product 2" | Product added |  | |
-| 03 | Add Product | id = 103,<br/> Name = "Product 3" | Product added |  | |
-| 04 | Add Product | id = 104,<br/> Name = "Product 4" | Product added |  | |
-| 05 | Add Product | id = 105,<br/> Name = "Product 5" | Product added |  | |
+| 01 | Add Product | id = 101,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
+| 02 | Add Product | id = 102,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
+| 03 | Add Product | id = 103,<br/> Name = "Apple iPhone 11" | Product added |  | |
+| 04 | Add Product | id = 104,<br/> Name = "Apple iPhone 12" | Product added |  | |
+| 05 | Add Product | id = 105,<br/> Name = "Motorola G9 Plus" | Product added |  | |
 | 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "Product 3" | Error Message |  | |
 | 07 | Add Product<br/>(blank name) | id = 106,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 103| Product removed |  | |
@@ -58,7 +58,7 @@ The first feature that is required by the user is to be offered a menu of choice
 | 13 | Sell Product | id = 102,<br/> amount = 2 | quantity = 6 |  | |   
 | 14 | Sell Product<br/>(> stock) | id = 102,<br/> amount = 10 | quantity = 0 |  | |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 102,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | x Products Listed |  | |
+| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
 | 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
 
 *The student most add five chosen products and then the search must be a word that occurs somewhere in the products name*
