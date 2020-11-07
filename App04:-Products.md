@@ -25,8 +25,8 @@ You must create a StockManager object that can be called stock, or manager.  The
 ## Design
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App04-classes.jpg)
 ## UML Design
-<em>Full class diagram To be added by the student</em>
+
 ## Testing
-<em>Links to the testing be added by the student</em>
+
 ## Evaluation
-<em>To be added by the student</em>
+>
