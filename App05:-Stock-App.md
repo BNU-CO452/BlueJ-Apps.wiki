@@ -63,15 +63,14 @@ The first feature that is required by the user is to be offered a menu of choice
 
 *The student most add five chosen products and then the search must be a word that occurs somewhere in the products name*
 
-*The student must provide a link to a recording of the testing in a terminal window*   
+*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Testing Stage 1]()   
-[Testing Stage 2]()   
-[Testing Stage 3]()   
+[Tests 1 to 7.txt]()   
+[Tests 8 to 17.txt]()   
 
 ## Evaluation (10  Marks)
 
-*The student must write a simple evaluation*
+*The student must write a simple evaluation which includes 5 suggested improvements*
 
 
 
