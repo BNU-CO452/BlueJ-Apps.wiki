@@ -48,7 +48,7 @@ The first feature that is required by the user is to be offered a menu of choice
 | 03 | Add Product | id = 103,<br/> Name = "Apple iPhone 11" | Product added |  | |
 | 04 | Add Product | id = 104,<br/> Name = "Apple iPhone 12" | Product added |  | |
 | 05 | Add Product | id = 105,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "Product 3" | Error Message |  | |
+| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "Google Pixel 5" | Error Message |  | |
 | 07 | Add Product<br/>(blank name) | id = 106,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 103| Product removed |  | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
