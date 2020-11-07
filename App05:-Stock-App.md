@@ -27,7 +27,7 @@ The first feature that is required by the user is to be offered a menu of choice
 4. **Sell** a quantity of product
 5. **Print** all the products in stock
 6. **Search** and print a list of products based on part of the product name
-7. **Low Stock" print a list of products whose stock levels are low
+7. **Low Stock** print a list of products whose stock levels are low
 6. **Quit** the application
 ## Program Design
 ### UML: Use Case Diagram
