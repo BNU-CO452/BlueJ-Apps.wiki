@@ -26,6 +26,8 @@ The first feature that is required by the user is to be offered a menu of choice
 3. **Deliver** a quantity of product
 4. **Sell** a quantity of product
 5. **Print** all the products in stock
+6. **Search** and print a list of products based on part of the product name
+7. **Low Stock" print a list of products whose stock levels are low
 6. **Quit** the application
 ## Program Design
 ### UML: Use Case Diagram
@@ -51,11 +53,15 @@ The first feature that is required by the user is to be offered a menu of choice
 | 08 | Remove Product | id = 103| Product removed |  | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
 | 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 102,<br/> quantity = 8 | quantity + 8 |  | |
-| 12 | Deliver Product<br/>(-ve quantity) | id = 102,<br/> quantity = 4 | Error Message |  | |
-| 13 | Sell Product | id = 102,<br/> quantity = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 102,<br/> quantity = 10 | quantity = 0 |  | |   
+| 11 | Deliver Product | id = 102,<br/> amount = 8 | quantity = 8 |  | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 102,<br/>amount = -4 | Error Message |  | |
+| 13 | Sell Product | id = 102,<br/> amount = 2 | quantity = 6 |  | |   
+| 14 | Sell Product<br/>(> stock) | id = 102,<br/> amount = 10 | quantity = 0 |  | |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 102,<br/> quantity = -2 | Error Message |  | |   
+| 16 | Search Product | name = "Samsung" | x Products Listed |  | |
+| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+
+*The student most add five chosen products and then the search must be a word that occurs somewhere in the products name*
 
 *The student must provide a link to a recording of the testing in a terminal window*   
 
