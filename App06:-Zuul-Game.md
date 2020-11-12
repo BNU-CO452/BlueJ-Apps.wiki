@@ -6,7 +6,7 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 * [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)  
 * [GitHub Repository](https://github.com/tvall43/open-adventure)   
 * [Play the Game](https://www.amc.com/shows/halt-and-catch-fire/exclusives/colossal-cave-adventure)
-## Requirements
+## User Requirements
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
 For this purpose you game should contain between 12 and 16 rooms.  
 The game prototype must include the following new features:-
@@ -17,7 +17,7 @@ The game prototype must include the following new features:-
 5. A clear single objective.
 ## Example Zuul Rooms
 ![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
-## Design
+## Software Design
 ### UML Use Case Diagram
 *The student should add a use case diagram summarising the functionality of the game*   
 ### UML Class Diagram
@@ -25,9 +25,9 @@ The design must be an extension of this basic design.
 
 ![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
 *The student should include a more detailed Class Diagram *
-## Testing
+## Application Testing
 *To test the game each member of the team must produce two example walkthroughs of playing the game such as the one shown below.*   
 
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
-## Evaluation
+## Application Evaluation
 *An evaluation of the strengths and weakness of the game must be submitted by the team, together with a list of at least 5 ways the game can be improved.*
