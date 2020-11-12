@@ -18,13 +18,13 @@ The game prototype must include the following new features:-
 ## Example Zuul Rooms
 ![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
 ## Design
-### Use Case Diagram
+### UML Use Case Diagram
 *The student should add a use case diagram summarising the functionality of the game*   
-
+### UML Class Diagram
 The design must be an extension of this basic design.   
 
 ![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
-* The student should include a more detailed Class Diagram *
+*The student should include a more detailed Class Diagram *
 ## Testing
 *To test the game each member of the team must produce two example walkthroughs of playing the game such as the one shown below.*   
 
