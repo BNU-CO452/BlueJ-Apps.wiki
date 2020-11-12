@@ -18,18 +18,25 @@ Want a different online class as you missed your scheduled class
 Can't make the scheduled face-to-face session
 If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no issues.  I believe that all online students should have received a Teams meeting invitation, if you have not please email me.
 ## Recorded Lessons
-[Week 1: LabClass Fri Oct 02 Online Lesson](https://youtu.be/yDF5ZMVpmAg) - very poor resolution   
-[Week 2: TicketMachine Fri Oct 09 Online Lesson](https://youtu.be/yDF5ZMVpmAg) - very poor resolution    
+[Week 1: LabClass Fri Oct 02 Online Lesson](https://youtu.be/yDF5ZMVpmAg) - very poor resolution 
+  
+[Week 2: TicketMachine Fri Oct 09 Online Lesson](https://youtu.be/yDF5ZMVpmAg) - very poor resolution  
+  
 [Week 3: Ticketmachine Tue Oct 12 Online Lesson](https://web.microsoftstream.com/video/55092343-1bc4-45f7-bad9-67aa8f2064f8)     
 [Week 3: TicketMachine Wed Oct 13 Online Lesson](https://youtu.be/e_fLzk0G0g4)   
-[Week 4: Student Grades Tue Oct 19th Online Lesson](https://youtu.be/S3jisAd5iLI)   
+
+[Week 4: Student Grades Tue Oct 19th Online Lesson](https://youtu.be/S3jisAd5iLI)
+   
 [Week 5: Product Stock Tue Oct 27th Online Lesson](https://youtu.be/RE381S-1Kl4)   
 [Week 5: Product Stock Wed Oct 28th Online Lesson](https://youtu.be/f1fGfFE9IWA)   
-[Week 5: Product Stock Fri Oct 30th Online Lesson](https://youtu.be/PFEd3PXtL_Q)   
+[Week 5: Product Stock Fri Oct 30th Online Lesson](https://youtu.be/PFEd3PXtL_Q)  
+ 
 [Week 6: Product Stock 2 Tue Nov 3rd Online Lesson](https://youtu.be/D6N6VgMhUok)  
-[Week 6: Product Stock 2 Fri Nov 6th Online Lesson](https://youtu.be/qiJjyZv4qks)    
-[Week 7: App05 Stock Interface The Nov 10th Online Lesson](https://youtu.be/_uZ5kcFCIEU)   
-  
+[Week 6: Product Stock 2 Fri Nov 6th Online Lesson](https://youtu.be/qiJjyZv4qks) 
+   
+[Week 7: App05 Stock Interface Nov 10th Online Lesson](https://youtu.be/_uZ5kcFCIEU)   
+[Week 7: App05 Stock Interface Nov 11th Online Lesson](https://youtu.be/Gq2Vu4fQHkg)  
+
 ## Recorded Help (1:1)
 [App01 LabClass Help](https://web.microsoftstream.com/video/c633c646-9736-486b-b0d0-825aee929668)   
 [App02 TicketMachine and App03 Student Grades Help](https://youtu.be/89blzb9vvf4)
