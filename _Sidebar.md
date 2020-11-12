@@ -26,6 +26,7 @@
 [Week 1 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Tutor's-Review-of-Week-1)    
 [Week 2 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-2---Review)   
 [Week 3 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-3---Review)   
-[Week 4 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-4---Review) 
+[Week 4 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-4---Review)    
+[Week 7 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Tutor-Review-Week-7)
  
  
