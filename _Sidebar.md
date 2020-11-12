@@ -1,10 +1,10 @@
 ### CO452 Module Index
 [Module Scheme](https://github.com/BNU-CO452/BlueJ-Apps/wiki)   
-[Wiki Documentation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Wiki-Documentation)    
 [Online Lessons](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Online-Lessons)   
-[Example Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Student-Home-Page)   
 [Coding Principals](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Programming-Principles)    
 [BlueJ Extensions](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Extensions)  
+[Wiki Documentation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Wiki-Documentation)    
+[Example Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Student-Home-Page)   
 ## Apps Part A
 [App01: Lab Class](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--LabClass)   
 [App02: Ticket Machine](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App02:---TicketMachine)   
