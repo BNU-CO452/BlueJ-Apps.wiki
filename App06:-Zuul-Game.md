@@ -7,22 +7,23 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 * [GitHub Repository](https://github.com/tvall43/open-adventure)   
 * [Play the Game](https://www.amc.com/shows/halt-and-catch-fire/exclusives/colossal-cave-adventure)
 ## Requirements
-You have been tasked with creating a new small version of Zuul to use as proof of concept.  For this purpose you game should contain between 12 and 16 rooms.  The game prototype must include the following new features:-
-1. A clear single objective.
-2. A scoring system that encourages players to play the game again.
-3. A player object so that in future the game could be made multi-player.
-4. A unique and coherent set of rooms
-5. A set of Items that the player can pick up and use
-6. An increased set of recognised command words
+You have been tasked with creating a new small version of Zuul to use as proof of concept.  
+For this purpose you game should contain between 12 and 16 rooms.  
+The game prototype must include the following new features:-
+1. Add a Player object with energy and a score.
+2. A set of Items that the player can pick up and use
+3. A Map object that contains a set of interconnected rooms
+4. An increased set of recognised command words
+5. A clear single objective.
 ## Example Zuul Rooms
 ![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
 ## Design
 The design must be an extension of this basic design.
-
+* The student should add a use case diagram summarising the functionality of the game *
 ![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
-
+* The student should include a more detailed Class Diagram *
 ## Testing
 *To test the game each member of the team must produce two example walkthroughs of playing the game.*   
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 ## Evaluation
-*A an evaluation of the strengths and weakness of the game must be submitted by the team, together with a list of ways the game can be improved.*
+*An evaluation of the strengths and weakness of the game must be submitted by the team, together with a list of at least 5 ways the game can be improved.*
