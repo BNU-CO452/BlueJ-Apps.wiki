@@ -41,7 +41,7 @@ There are three main professional IDEs (Integrated Development Environments) for
 2. Apache NetBeans 12.1
 3. Eclipse 
   
-They all support Git and GitHub.  [What Will Be The Best Java IDE’s in 2020?] (https://www.geeksforgeeks.org/what-will-be-the-best-java-ides-in-2020/)
+They all support Git and GitHub.  [What Will Be The Best Java IDE’s in 2020?](https://www.geeksforgeeks.org/what-will-be-the-best-java-ides-in-2020/)
 #### [JetBrains IntelliJ IDEA](https://www.jetbrains.com/idea/)
 IntelliJ can generate UML Class diagrams from Java code, but unfortunately the free community edition of IntelliJ does not contain that feature.  You can get an idea of that feature by watch this 3 minute video   
 [How to generate UML diagram in NetBeans 2020](https://www.youtube.com/watch?v=i-HFFxj3Klk&ab_channel=Dr.Rafeeq)
