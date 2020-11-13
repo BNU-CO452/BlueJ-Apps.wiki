@@ -4,3 +4,5 @@
 * App06 - Use Case and Class diagram
 * App06 - Individual or Team
 * Video on UML Diagrams
+* MCQ Test
+* Student Survey
