@@ -36,6 +36,13 @@ Once the basic menu is working then extend the menu to offer the following addit
 ![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
 
 ### UML: Class Diagram (10 marks)
+There are three main professional IDEs (Integrated Development Environments) for Java:-
+1. IntelliJ
+2. NetBeans
+3. Eclipse
+#### IntelliJ
+IntelliJ can generate UML Class diagrams from Java code, but unfortunately the free community editions of IntelliJ does not contain that feature.  You can get an idea of that features by watch this 3 minute video [How to generate UML diagram in NetBeans 2020](https://www.youtube.com/watch?v=i-HFFxj3Klk&ab_channel=Dr.Rafeeq)
+#### NetBeans
 
 ![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App05%20Class%20Diagram.jpg)   
 *The student must replace this UML diagram with their own class diagram!*
