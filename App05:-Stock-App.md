@@ -40,8 +40,9 @@ There are three main professional IDEs (Integrated Development Environments) for
 1. IntelliJ
 2. NetBeans
 3. Eclipse
-#### IntelliJ
-IntelliJ can generate UML Class diagrams from Java code, but unfortunately the free community editions of IntelliJ does not contain that feature.  You can get an idea of that features by watch this 3 minute video [How to generate UML diagram in NetBeans 2020](https://www.youtube.com/watch?v=i-HFFxj3Klk&ab_channel=Dr.Rafeeq)
+#### [JetBrains IntelliJ IDEA](https://www.jetbrains.com/idea/)
+IntelliJ can generate UML Class diagrams from Java code, but unfortunately the free community edition of IntelliJ does not contain that feature.  You can get an idea of that feature by watch this 3 minute video   
+[How to generate UML diagram in NetBeans 2020](https://www.youtube.com/watch?v=i-HFFxj3Klk&ab_channel=Dr.Rafeeq)
 #### NetBeans
 
 ![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App05%20Class%20Diagram.jpg)   
