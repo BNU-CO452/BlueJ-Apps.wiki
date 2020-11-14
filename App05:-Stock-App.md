@@ -54,10 +54,12 @@ Please watch this short video (10 mins) on how to extend BlueJ so that it can pr
 [Installing BlueJ Extensions Video](https://www.youtube.com/watch?v=x3p01Eh-kTY&feature=youtu.be&ab_channel=DerekPeacock)
 #### Visual Paradigm
 Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that can generate code from diagrams and diagrams from code.  Only the Standard Edition and above can create a class diagram from java code.  So you can use that by downloading and installing the 1 month free trial edition.   
+
 Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
 
-![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App05%20Class%20Diagram.jpg)   
 *The student must replace this UML diagram with their own class diagram!*
+
+![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App05%20Class%20Diagram.jpg)   
 ## Testing
 
 ### Black Box Testing (10 marks)
