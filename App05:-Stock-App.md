@@ -43,7 +43,8 @@ There are three main professional IDEs (Integrated Development Environments) for
   
 They all support Git and GitHub.  [What Will Be The Best Java IDE’s in 2020?](https://www.geeksforgeeks.org/what-will-be-the-best-java-ides-in-2020/)
 #### [JetBrains IntelliJ IDEA](https://www.jetbrains.com/idea/)
-IntelliJ can generate UML Class diagrams from Java code, but unfortunately the free community edition of IntelliJ does not contain that feature. 
+IntelliJ can generate UML Class diagrams from Java code, but unfortunately the free community edition of IntelliJ does not contain that feature. The video below is only 4 minutes and will give you a good idea how diffierent a professional IDE is compared to BlueJ.
+[Running IntelliJ IDEA for the first time](https://www.youtube.com/watch?v=c0efB_CKOYo&ab_channel=IntelliJIDEAbyJetBrains)    
 #### [Apache NetBeans 12.1](https://netbeans.org/features/index.html)
 Netbeans has a Visual Paradigm plugin for UML however you have to have a licence for Visual Paradigm Standard edition or higher.
 #### [Eclipse](https://www.eclipse.org/eclipseide/)
