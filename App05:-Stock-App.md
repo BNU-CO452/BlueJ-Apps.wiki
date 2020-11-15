@@ -50,6 +50,9 @@ Netbeans has a Visual Paradigm plugin for UML however you have to have a licence
 #### [Eclipse](https://www.eclipse.org/eclipseide/)
 Eclipse is free, and has a number of Git and UML plugins that are also free.  I have moved App05 to Eclipse and ran it successfully in Eclipse with only one change to the main method (it requires String [] args as a parameter to main()).  You might like to watch the video below to get a feel for using Eclipse as opposed to BlueJ.  It looks the best choice of IDE which includes reverse engineering of Java to UML.   
 [Creating Your First Java Eclipse Project](https://www.youtube.com/watch?v=S37y-BHzTBc&ab_channel=CraigPiercy)
+#### JDeveloper by Oracle
+This java IDE is freely avialable, and has a built in set of diagrams including Class Diagrams and Use Case diagrams    
+[UML and Java Modeling in JDeveloper](https://www.youtube.com/watch?v=cQ4a3L75eJM&ab_channel=ShayJDev)
 #### BlueJ Extensions
 Please watch this short video (10 mins) on how to extend BlueJ so that it can produce a more detailed Class diagram, however it is difficult to product and has no ability to show the relationships between the classes.  The multi-project workspace extension, is in my view worth installing and I use it all the time.  Similarly adding getter/setters automatically is worth using.    
 [Installing BlueJ Extensions Video](https://www.youtube.com/watch?v=x3p01Eh-kTY&feature=youtu.be&ab_channel=DerekPeacock)
