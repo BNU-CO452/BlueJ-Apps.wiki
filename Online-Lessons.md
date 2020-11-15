@@ -34,8 +34,9 @@ If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no is
 [Week 6: Product Stock 2 Tue Nov 3rd Online Lesson](https://youtu.be/D6N6VgMhUok)  
 [Week 6: Product Stock 2 Fri Nov 6th Online Lesson](https://youtu.be/qiJjyZv4qks) 
    
-[Week 7: App05 Stock Interface Nov 10th Online Lesson](https://youtu.be/_uZ5kcFCIEU)   
-[Week 7: App05 Stock Interface Nov 11th Online Lesson](https://youtu.be/Gq2Vu4fQHkg)  
+[Week 7: App05 Stock Interface Tue Nov 10th Online Lesson](https://youtu.be/_uZ5kcFCIEU)   
+[Week 7: App05 Stock Interface Wed Nov 11th Online Lesson](https://youtu.be/Gq2Vu4fQHkg)    
+[Week 7: App05 Stock Interface Fri Nov 13th Online Lesson](https://youtu.be/oIFUHBeqZUo)
 
 ## Recorded Help (1:1)
 [App01 LabClass Help](https://web.microsoftstream.com/video/c633c646-9736-486b-b0d0-825aee929668)   
