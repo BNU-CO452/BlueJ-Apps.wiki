@@ -63,19 +63,19 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must replace this UML diagram with their own class diagram!*
 
-![UML: Class Diagram]()   
+![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App052%20Classes.jpg)   
 ## Testing
 
 ### Black Box Testing (10 marks)
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
+| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | Product Added | |
 | 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
 | 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
 | 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
 | 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 113,<br/> name = "Google Pixel 5" | Error Message |  | |
+| 06 | Add Product<br/>(duplicate ID) | id = 113,<br/> name = "Google Pixel 5" | Error Message | Product Added | Duplicate Id not detected |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 113| Product removed |  | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
