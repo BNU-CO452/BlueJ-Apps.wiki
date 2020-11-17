@@ -36,26 +36,6 @@ Once the basic menu is working then extend the menu to offer the following addit
 ![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
 
 ### UML: Class Diagram (10 marks)
-There are three main professional IDEs (Integrated Development Environments) for Java:-
-1. IntelliJ IDEA
-2. Apache NetBeans 12.1
-3. Eclipse 
-  
-They all support Git and GitHub, see.  [What Will Be The Best Java IDE’s in 2020?](https://www.geeksforgeeks.org/what-will-be-the-best-java-ides-in-2020/) or [Best Java IDE 2020 | Most Popular Java IDE](https://hackr.io/blog/best-java-ide)
-#### [JetBrains IntelliJ IDEA](https://www.jetbrains.com/idea/) or 
-IntelliJ can generate UML Class diagrams from Java code, but unfortunately the free community edition of IntelliJ does not contain that feature. The video below is only 4 minutes and will give you a good idea how diffierent a professional IDE is compared to BlueJ.
-[Running IntelliJ IDEA for the first time](https://www.youtube.com/watch?v=c0efB_CKOYo&ab_channel=IntelliJIDEAbyJetBrains)    
-#### [Apache NetBeans 12.1](https://netbeans.org/features/index.html)
-Netbeans has a Visual Paradigm plugin for UML however you have to have a licence for Visual Paradigm Standard edition or higher.
-#### [Eclipse](https://www.eclipse.org/eclipseide/)
-Eclipse is free, and has a number of Git and UML plugins that are also free.  I have moved App05 to Eclipse and ran it successfully in Eclipse with only one change to the main method (it requires String [] args as a parameter to main()).  You might like to watch the video below to get a feel for using Eclipse as opposed to BlueJ.  It looks the best choice of IDE which includes reverse engineering of Java to UML.   
-[Creating Your First Java Eclipse Project](https://www.youtube.com/watch?v=S37y-BHzTBc&ab_channel=CraigPiercy)
-#### JDeveloper by Oracle
-This java IDE is freely avialable, and has a built in set of diagrams including Class Diagrams and Use Case diagrams    
-[UML and Java Modeling in JDeveloper](https://www.youtube.com/watch?v=cQ4a3L75eJM&ab_channel=ShayJDev)
-#### BlueJ Extensions
-Please watch this short video (10 mins) on how to extend BlueJ so that it can produce a more detailed Class diagram, however it is difficult to product and has no ability to show the relationships between the classes.  The multi-project workspace extension, is in my view worth installing and I use it all the time.  Similarly adding getter/setters automatically is worth using.    
-[Installing BlueJ Extensions Video](https://www.youtube.com/watch?v=x3p01Eh-kTY&feature=youtu.be&ab_channel=DerekPeacock)
 #### Visual Paradigm
 Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that can generate code from diagrams and diagrams from code.  Only the Standard Edition and above can create a class diagram from java code.  So you can use that by downloading and installing the 1 month free trial edition.   
 
@@ -75,7 +55,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
 | 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
 | 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 113,<br/> name = "Google Pixel 5" | Error Message | Product Added | Duplicate Id not detected |
+| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "Google Pixel 5" | Error Message | Product Added | Duplicate Id not detected |
+| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "Google Pixel 5" | Product Added id = 111 |  |  |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 113| Product removed |  | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
