@@ -1,7 +1,7 @@
 ### CO452 Module Index
 [Module Scheme](https://github.com/BNU-CO452/BlueJ-Apps/wiki)   
 [Online Lessons](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Online-Lessons)   
-[Java IDEs](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Java-IDEs)
+[Java IDEs](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Java-IDEs)    
 [Coding Principals](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Programming-Principles)    
 [BlueJ Extensions](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Extensions)  
 [Wiki Documentation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Wiki-Documentation)    
