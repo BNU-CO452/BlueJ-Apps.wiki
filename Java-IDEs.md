@@ -12,6 +12,7 @@ They all support Git and GitHub, see.  [What Will Be The Best Java IDE’s in 20
 IntelliJ can generate UML Class diagrams from Java code, but unfortunately the free community edition of IntelliJ does not contain that feature. 
 Students and teachers using their university email addresses can create an account and download the full Ultimate edition which can create classes diagrams as shown below.   
 ![UML Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App05-classesIJ.jpg)
+
 The video below is only 4 minutes and will give you a good idea how different a professional IDE is compared to BlueJ.
 [Running IntelliJ IDEA for the first time](https://www.youtube.com/watch?v=c0efB_CKOYo&ab_channel=IntelliJIDEAbyJetBrains) 
 #### JDeveloper by Oracle
