@@ -12,7 +12,7 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 | 07 | 09 Nov | [Chapter 6 Sophisticated Behaviour 1](https://www.youtube.com/watch?v=NY33-ErTvjw&ab_channel=NicholasDay) |  **End App04**, Start App05 |
 | 08 | 16 Nov | [Chapter 6 Sophisticated Behaviour 2](https://www.youtube.com/watch?v=NY33-ErTvjw&ab_channel=NicholasDay) |  Continue App05  |
 | 09 | 23 Nov | Chapter 7 Arrays | Continue App05 |
-| 10 | 30 Nov | Working in Teams | **End App05** Start App06: Zuul Game |
+| 10 | 30 Nov | Marking App05, App06 Teams | **End App05** Start App06: Zuul Game |
 | 11 | 07 Dec | Chapter 8 Designing Classes | Continue App06: Zuul Game|
 | 12 | 14 Dec | Workshop | Continue App06: Zuul Game |
 | 3 Weeks | **CHRISTMAS VACATION** |
