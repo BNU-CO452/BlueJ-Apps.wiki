@@ -18,7 +18,7 @@ Want a different online class as you missed your scheduled class
 Can't make the scheduled face-to-face session
 If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no issues.  I believe that all online students should have received a Teams meeting invitation, if you have not please email me.
 ## Short Videos
-[Installing BlueJ Extensions](https://www.youtube.com/watch?v=x3p01Eh-kTY&ab_channel=DerekPeacock)
+[Installing BlueJ Extensions](https://www.youtube.com/watch?v=x3p01Eh-kTY&ab_channel=DerekPeacock)    
 [Creating UML Diagrams Using Visual-Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&ab_channel=DerekPeacock)
 ## Recorded Lessons
 [Week 1: LabClass Fri Oct 02 Online Lesson](https://youtu.be/yDF5ZMVpmAg) - very poor resolution 
