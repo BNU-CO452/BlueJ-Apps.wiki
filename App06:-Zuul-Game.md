@@ -1,4 +1,5 @@
 # App06: Zuul Game Console Application
+*[Start by creating a GitHub repository by Using This Template](https://github.com/BNU-CO452/App06-Zuul)*
 ## Description
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
