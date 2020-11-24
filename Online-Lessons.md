@@ -44,6 +44,7 @@ If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no is
 [Week 8: App05 UML Doc Tue 17th Nov Online Lesson](https://youtu.be/CMnC4_StuMc)    
 [Week 8: App05 UML Menu Fri 20th Nov Online Lesson](https://youtu.be/SyEk0aG2tkE)   
 
+[Week 9: App05 Menu Tue 24th Nov Online Lesson](https://youtu.be/GnlCzF-lroc)    
 ## Recorded Help (1:1)
 [App01 LabClass Help](https://web.microsoftstream.com/video/c633c646-9736-486b-b0d0-825aee929668)   
 [App02 TicketMachine and App03 Student Grades Help](https://youtu.be/89blzb9vvf4)
