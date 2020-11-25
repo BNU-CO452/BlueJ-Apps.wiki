@@ -1,6 +1,6 @@
 # App06: Zuul Game Console Application
 *[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    
-*[Start by creating a GitHub repository by Using This IntelliJ IDEA Template]()*
+*[Start by creating a GitHub repository by Using This IntelliJ IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 ## Description
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
@@ -13,7 +13,7 @@ You have been tasked with creating a new small version of Zuul to use as proof o
 For this purpose you game should contain a minimum of 8 rooms for individual programmers,  12 rooms for a team of two and 16 rooms for a team of 3.  
 The game prototype must include the following new features:-
 1. Add a Player object with energy and a score.
-2. A set of Items that the player can pick up and use (minimum of 3 individually, 5 teams o 2, 7 teams of 3)
+2. A set of Items that the player can pick up and use (minimum of 3 individually, 5 teams of 2, 7 teams of 3)
 3. A Map object that contains a set of interconnected rooms
 4. An increased set of recognised command words (minimum of 4 individually, 6 teams of 2, 8 teams of 3)
 5. A clear single objective.
