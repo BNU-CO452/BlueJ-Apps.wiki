@@ -32,6 +32,11 @@ The design must be an extension of this basic design.
 *The student should include a more detailed Class Diagram *
 ## Black Box Testing (40 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|    
+| 01 |  | "Go South" from valley | Enter Slit |  | |    
+| 02 |  | "Go West" from valley | No exit message |  | |    
+| 03 |  | "Go Home" from valley | Go where? message |  | |    
 ## Game Walkthroughs
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
