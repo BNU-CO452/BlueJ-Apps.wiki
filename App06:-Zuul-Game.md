@@ -47,4 +47,4 @@ These walkthroughs should include*
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation of the strengths and weakness of the game must be submitted by the team, together with a list of at least 5 ways the game can be improved.*
+*An evaluation with list of at least 5 ways the game can be improved or extended.*
