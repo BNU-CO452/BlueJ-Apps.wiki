@@ -30,8 +30,11 @@ The game prototype must include the following new features:-
 The design must be an extension of this basic design.   
 ![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
 *The student should include a more detailed Class Diagram *
-## Application Testing (40 marks for 20 Black Box Tests)
-*To test the game each member of the team must produce two example walkthroughs of playing the game such as the one shown below.*   
+## Black Box Testing (40 marks for 20 Black Box Tests)
+*Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
+## Game Walkthroughs
+*To test the game each member of the team must produce one example walkthroughs of playing the game such as the one shown below.
+These walkthroughs should demonstrate going into each of the rooms, an example of winning the game and an example of loosing the game*   
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
