@@ -1,7 +1,8 @@
 # App06: Zuul Game Console Application
 *[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    
 *[Start by creating a GitHub repository by Using This IntelliJ IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
-## Description
+## Description (10 Marks)
+*The student should replace this description with a full description of the completed game*    
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
 * [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)   
@@ -20,17 +21,18 @@ The game prototype must include the following new features:-
 ## Example Zuul Rooms
 ![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
 ## Software Design
-### UML Use Case Diagram
+### UML Use Case Diagram (20 Marks for 10 use cases)
 *The student should add a use case diagram summarising the functionality of the game* 
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Example%20Class%20Diagram.jpg)  
-### UML Class Diagram
+### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a class diagram of their completed game* 
 The design must be an extension of this basic design.   
 ![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
 *The student should include a more detailed Class Diagram *
-## Application Testing
+## Application Testing (40 marks for 20 Black Box Tests)
 *To test the game each member of the team must produce two example walkthroughs of playing the game such as the one shown below.*   
-
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
-## Application Evaluation
+## Programming Issues (20 marks for 10 issues)
+*Each member of the team must have posted at least 3 issues and a total of 10 issues*
+## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation of the strengths and weakness of the game must be submitted by the team, together with a list of at least 5 ways the game can be improved.*
