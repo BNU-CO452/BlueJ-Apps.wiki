@@ -33,8 +33,16 @@ The design must be an extension of this basic design.
 ## Black Box Testing (40 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 ## Game Walkthroughs
-*To test the game each member of the team must produce one example walkthroughs of playing the game such as the one shown below.
-These walkthroughs should demonstrate going into each of the rooms, an example of winning the game and an example of loosing the game*   
+*To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
+These walkthroughs should include
+1. Going into each of the rooms
+2. Winning the game
+3. Loosing the game
+4. Picking up each item
+5. Using each item
+6. Using each command word
+7. Updating the player status and score
+*   
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
