@@ -37,7 +37,7 @@ The design must be an extension of this basic design.
 | 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 02 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-## Game Walkthroughs
+## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
 1. Going into each of the rooms
