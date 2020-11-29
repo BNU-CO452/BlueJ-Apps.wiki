@@ -23,3 +23,7 @@ This video demonstrates the safer way of merging changes from different collabor
 * Team members only **push up** those commits once they compile and they have been tested.
 * Alternatively create a new **branch**, push and create a **pull request**.
 ## App06 Zuul Teams
+| Team No | Project Lead | Member 1 | Member 2 | Master Repo | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Andrei  | Warren | | | |
+| 02 | Kate G | Sarah | Lacey | | |
