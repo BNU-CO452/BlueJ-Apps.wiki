@@ -17,4 +17,4 @@ This video demonstrates the safer way of merging changes from different collabor
 * Every team member can make many local commits
 * Add an **issue** whenever you spot something you think is wrong, or something that can be done better
 * Team members only **push up** those commits once they compile and they have been tested.
-* Alternatively create a new branch, push and create a pull request.
+* Alternatively create a new **branch**, push and create a **pull request**.
