@@ -13,4 +13,5 @@ Something that was not explained is that version control system can only work wi
 * The collaborators will **clone** this repository
 * Every time you start to code, **pull down** any changes made by other team members
 * Every team member can make many local commits
+* Add an **issue** whenever you spot something you think is wrong, or something that can be done better
 * Team members only **push up** those commits once they compile and they have been tested.
