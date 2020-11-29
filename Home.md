@@ -17,4 +17,4 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 | 12 | 14 Dec | Workshop | Continue App06: Zuul Game |
 | 3 Weeks | **CHRISTMAS VACATION** |
 | 13 | 11 Jan | Workshop | Continue App06 |
-| 14 | 18 Jan | FINAL ASSESSMENT |  CW1B DEADLINE **End App06** |
+| 14 | 18 Jan | Game Demonstration |  CW1B DEADLINE **End App06** |
