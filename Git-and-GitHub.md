@@ -11,6 +11,7 @@ Something that was not explained is that version control system can only work wi
 ## Collaborating on GitHub (pull-requests)
 This video demonstrates the safer way of merging changes from different collaborators    
 [Git & GitHub Tutorial for Beginners #11 - Collaborating on GitHub](https://www.youtube.com/watch?v=MnUd31TvBoU&ab_channel=TheNetNinja)
+
 ## How to work as a Team in GitHub
 * One team member (project leader) sets up a GitHub repository by Using the App06 template.
 * The project leader then adds the other team members as **collaborators**.
