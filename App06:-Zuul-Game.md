@@ -1,6 +1,6 @@
 # App06: Zuul Game Console Application
 *[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    
-*[Start by creating a GitHub repository by Using This IntelliJ IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
+*[Start by creating a GitHub repository by Using This IntelliJ Ultimate IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 ## Description (10 Marks)
 *The student should replace this description with a full description of the completed game* 
    
