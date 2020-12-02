@@ -29,3 +29,4 @@ This video demonstrates the safer way of merging changes from different collabor
 | 02 | Kate G | Sarah | Lacey | | |
 | 03 | Haroon | | | | |
 | 04 | Abu | Zammar| | | |
+| 05 | Mauro | Haroon | Hassan | | |
