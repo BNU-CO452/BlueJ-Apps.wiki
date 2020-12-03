@@ -11,7 +11,7 @@ You all have different timetables based on your course choice.  So we have divid
     - App06 Zuul Wed 1 Repo
 * [Wed 15:30 - 17:00 Online Lesson with Derek (Room G3.03)](https://teams.microsoft.com/l/meetup-join/19%3ab604933c921a47f88951b233f5947dd5%40thread.tacv2/1601825894468?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d)  
     - [BlueJ Wed Repo 2](https://github.com/BNU-CO452/BlueJ-Wed15)
-    - [App06 Zuul Wed 2 Repo](https://github.com/BNU-CO452/Wed15-App06) |  
+    - [App06 Zuul Wed 2 Repo](https://github.com/BNU-CO452/Wed15-App06)   
 * [Fri 10:30 - 12:00 Online Lesson with Derek (Room G3.03)](https://teams.microsoft.com/l/meetup-join/19%3a45be6b8271a74386ae1d76c5ae0dda68%40thread.tacv2/1601556540076?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d)    
     - [BlueJ App01 to App0 Fri Repo](https://github.com/BNU-CO452/BlueJ-Fri)    
     - [App06 Zuul Fri Repo ]()
