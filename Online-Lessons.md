@@ -47,7 +47,9 @@ If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no is
 [Week 9: App05 Menu Tue 24th Nov Online Lesson](https://youtu.be/GnlCzF-lroc)    
 [Week 9: App05 Friday Lesson](https://youtu.be/NTRAf4c7oUQ)     
 
+[Week 10: App05/App06 Wed 13:45 Lesson](https://youtu.be/3-utUOTXPTs)     
 [Week 10: App05/App06 Wed 15:30 Lesson](https://youtu.be/CJe2XZ7UAcc)     
+
 ## Recorded Help (1:1)
 [App01 LabClass Help](https://web.microsoftstream.com/video/c633c646-9736-486b-b0d0-825aee929668)   
 [App02 TicketMachine and App03 Student Grades Help](https://youtu.be/89blzb9vvf4)
