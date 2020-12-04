@@ -57,6 +57,7 @@ If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no is
 
 [Week 10: App05/App06 Wed 13:45 Lesson](https://youtu.be/3-utUOTXPTs)     
 [Week 10: App05/App06 Wed 15:30 Lesson](https://youtu.be/CJe2XZ7UAcc)     
+[Week 10: App05/App06 Fri Lesson](https://youtu.be/cz0FXWMYR5Q)
 
 ## Recorded Help (1:1)
 [App01 LabClass Help](https://web.microsoftstream.com/video/c633c646-9736-486b-b0d0-825aee929668)   
