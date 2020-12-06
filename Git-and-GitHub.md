@@ -26,7 +26,7 @@ This video demonstrates the safer way of merging changes from different collabor
 | Team No | Project Lead | Member 1 | Member 2 | Master Repo | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Andrei  | Warren | | | |
-| 02 | Kate G | Sarah | Lacey | | |
+| 02 | Kate G | Sarah |  | | |
 | 03 | Berzin | Marta | Jamie | | |
 | 04 | Abu | Zammar| | | |
 | 05 | Mauro | Haroon | Hassan | | |
