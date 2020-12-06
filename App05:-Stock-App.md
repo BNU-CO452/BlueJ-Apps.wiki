@@ -31,6 +31,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 6. **Low Stock** print a list of products whose stock levels are low
 7. **Re-Stock** Re-stock all the low stock items up to a set minimum level
 8. **Quit** the application     
+
 *Rename should have been added!*
 ## Program Design
 ### UML: Use Case Diagram
