@@ -30,7 +30,8 @@ Once the basic menu is working then extend the menu to offer the following addit
 5. **Search** and print a list of products based on part of the product name
 6. **Low Stock** print a list of products whose stock levels are low
 7. **Re-Stock** Re-stock all the low stock items up to a set minimum level
-8. **Quit** the application
+8. **Quit** the application     
+*Rename should have been added!*
 ## Program Design
 ### UML: Use Case Diagram
 ![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
