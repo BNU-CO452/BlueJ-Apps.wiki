@@ -78,7 +78,13 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 [Tests 8 to 17.txt]()   
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
+*Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add*
+* Feature 1
+* Feature 2
+* Feature 3
+* Feature 4
+* Feature 5
+
 
 
 
