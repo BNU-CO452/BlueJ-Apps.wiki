@@ -27,7 +27,7 @@ This video demonstrates the safer way of merging changes from different collabor
 |:---:|-----|------|------|------|------|
 | 01 | Andrei  | Warren | | | |
 | 02 | Kate G | Sarah |  | | |
-| 03 | Berzin | Marta | Jamie | | |
+| 03 | Berzin | Marta |  | | |
 | 04 | Abu | Zammar| | | |
 | 05 | Mauro | Haroon | Hassan | | |
 | 06 | Edrick | Galamir| | | |
