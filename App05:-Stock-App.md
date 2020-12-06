@@ -24,12 +24,12 @@ The first feature that is required by the user is to be offered a menu of choice
 ### Features Stage 3 - Additional Features
 Once the basic menu is working then extend the menu to offer the following additional features.  You may want to use the **StockDemo** class to add more products to the stock to make testing easier.
 1. **Remove** a product from stock list
-2. **Deliver** a quantity of product
-3. **Sell** a quantity of product
+2. **Deliver** a quantity of product (between 1 and 100)
+3. **Sell** a quantity of product (between 1 and 100)
 4. **Print** all the products in stock
 5. **Search** and print a list of products based on part of the product name
-6. **Low Stock** print a list of products whose stock levels are low
-7. **Re-Stock** Re-stock all the low stock items up to a set minimum level
+6. **Low Stock** print a list of products whose stock levels are low (between 1 and 5)
+7. **Re-Stock** Re-stock all the low stock items up to a set minimum level (between 1 and 10)
 8. **Quit** the application     
 
 *Rename should have been added!*
