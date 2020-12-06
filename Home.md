@@ -2,8 +2,8 @@
 Each week is based on a chapter in the following text book - Barnes, D. and Kolling, M. (2017).   
 *Objects-first in BlueJ: A Practical Introduction to Java*, 6th ed. Pearson    
 
-[SurveyMonkey: What do you think about this module so far?](https://www.surveymonkey.co.uk/r/FXTYFLQ)
-[Google Forms: What do you think about this module so far?](https://forms.gle/j4u35oCbALCsky8L6)
+[SurveyMonkey: What do you think about this module so far?](https://www.surveymonkey.co.uk/r/FXTYFLQ)     
+[Google Forms: What do you think about this module so far?]()
 
 | Week No | Beginning | Subject | Application|
 | :---: | :---: | ---- | ---- |
