@@ -1,9 +1,7 @@
 # CO452 Module Scheme
-Each week is based on a chapter in the following text book - Barnes, D. and Kolling, M. (2017).   
-*Objects-first in BlueJ: A Practical Introduction to Java*, 6th ed. Pearson    
-![Book Cover](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/BlueJ-Book-Cover.jpg)
-[SurveyMonkey: What do you think about this module so far?](https://www.surveymonkey.co.uk/r/FXTYFLQ)     
-[Google Forms: What do you think about this module so far?]()
+
+Each week is based on a chapter in the following text book - Barnes, D. and Kolling, M. (2017).    
+*Objects-first in BlueJ: A Practical Introduction to Java*, 6th ed. Pearson
 
 | Week No | Beginning | Subject | Application|
 | :---: | :---: | ---- | ---- |
@@ -17,7 +15,7 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 | 08 | 16 Nov | [Chapter 6 Sophisticated Behaviour 2](https://www.youtube.com/watch?v=NY33-ErTvjw&ab_channel=NicholasDay) |  Continue App05  |
 | 09 | 23 Nov | [Chapter 7 Arrays](https://youtu.be/xs9HnwBAg14) | Continue App05 |
 | 10 | 30 Nov | Marking App05, App06 Teams | **End App05** [Start App06: Zuul Game](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App06:-Zuul-Game) |
-| 11 | 07 Dec | Chapter 8 Designing Classes | Continue App06: Zuul Game|
+| 11 | 07 Dec | [Chapter 8 Designing Classes](https://www.youtube.com/watch?v=TO79Bm1sEbw&ab_channel=NicholasDay) | Continue App06: Zuul Game|
 | 12 | 14 Dec | Workshop | Continue App06: Zuul Game |
 | 3 Weeks | **CHRISTMAS VACATION** |
 | 13 | 11 Jan | Workshop | Continue App06 |
