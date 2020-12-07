@@ -1,7 +1,7 @@
 # CO452 Module Scheme
 Each week is based on a chapter in the following text book - Barnes, D. and Kolling, M. (2017).   
 *Objects-first in BlueJ: A Practical Introduction to Java*, 6th ed. Pearson    
-
+![Book Cover](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/BlueJ-Book-Cover.jpg)
 [SurveyMonkey: What do you think about this module so far?](https://www.surveymonkey.co.uk/r/FXTYFLQ)     
 [Google Forms: What do you think about this module so far?]()
 
