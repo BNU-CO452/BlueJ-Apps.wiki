@@ -1,7 +1,8 @@
 # CO452 Module Scheme
 
 Each week is based on a chapter in the following text book - Barnes, D. and Kolling, M. (2017).    
-*Objects-first in BlueJ: A Practical Introduction to Java*, 6th ed. Pearson
+*Objects-first in BlueJ: A Practical Introduction to Java*, 6th ed. Pearson     
+[*Please complete this survey on the use of BlueJ to teach Object-Oriented Programming in Java*](https://docs.google.com/forms/d/e/1FAIpQLScHe6ue0dtVdwEc4JS2G3cH0wGlnBnGFUkpigPoS_nI5qLWWQ/viewform?usp=sf_link)
 
 | Week No | Beginning | Subject | Application|
 | :---: | :---: | ---- | ---- |
