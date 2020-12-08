@@ -21,6 +21,12 @@ The game prototype must include the following new features:-
 5. A clear single objective.
 ## Example Zuul Rooms
 ![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
+## Example of Game Requirements
+Out game will consist of 12 rooms based on the classic Calossal Cave Adventure and the objective is to find the hidden treasure which is in a room that is difficult to find.  Some of the rooms have items that must be used in order to progress.
+### Item List
+1. Tennis racquet
+2. Ball can't be picked up without having a tennis racquet.
+
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
 *The student should add a use case diagram summarising the functionality of the game* 
