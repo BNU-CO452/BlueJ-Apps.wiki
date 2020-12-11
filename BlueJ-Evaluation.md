@@ -35,7 +35,15 @@ The student comments were many and some quite detailed, and Nick and I really ap
 2. **Starting Code:** needs to be refactored to remove any examples of bad practice to make them easier for beginners.
 3. **Lesson Demos:** For each weekly lesson another example App will be worked through and demonstrated in class.
 4. **TCA:** If possible a multi-choice set of questions on the fundamental concepts of coding and object-orientation would form part of the assessment.  The TCA can be taken as many times as necessary to reach a pass mark of 80% comprehension.
+5. **App Deadlines:** should be adjusted to give more time at the beginning and maybe less time for App06.
 ### Marking
-1. **Marking:** The objective marking scheme should continue to be used.
-2. 
+1. **Marking:** the objective marking scheme should continue to be used.
+2. **Inconsistencies:** there were a few places where the marking did not quite match the requirements and these need correcting.
+3. **Documentation:** only App06 required full documentation.  Next year each App (with the possible exception of App01) should have a required design element Use Case Diagram and Class Diagram and an evaluation.
+4. **Late Work:** Reducing marks by half for late submission is very harsh in terms of marks.  Maybe the marks should be just capped at say 50%
+5. **Feedback:** there needs to be a way of providing detailed feedback of the marks to students, and I can't see how that can be achieved using a spreadsheet.  I will try to use a Web App instead.
+6. **In Class:** marking did not occur as often as we wanted.  It may be feasible in a 3 hour class session, but did not work well this year.  An automated system would be so much better.
+### Teams
+1. **App06:** is the only App where students were allowed to work in teams.  As teams in industry are the norm, we will trial working in pairs using the Xtreme Programming approach in CO453.  We will assign the pairs which will change each App.
+
 
