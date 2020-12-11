@@ -11,7 +11,7 @@ This page summarises student and staff opinion on the relative success of the mo
 6. **Marking** 70% agree that the marking was easy to understand and fair, only 3% disagreed.
 7. **Tutor Support:** 85% found individual tutor support helpful with only 3% disagreeing.
 8. **BlueJ Object Bench:** 70% found BlueJ's object bench and class diagram helped visualisation of the code. No one disagreed.
-9. **BlueJ IDE: No one strongly agreed that BlueJ tool is excellent for program development although 35% agreed that it was.  30% disagreed!
+9. **BlueJ IDE:** No one strongly agreed that BlueJ tool is excellent for program development although 35% agreed that it was.  30% disagreed!
 10. **Git & GitHub:** 85% thought Git & GitHub an excellent tool for program development.
 11. **BlueJ Overall:** 43% of students thought it was a good way for first year student to learn programming, but 22% disagreed.
 ## Student Comments
@@ -30,5 +30,12 @@ The student comments were many and some quite detailed, and Nick and I really ap
 ### Git & GitHub
 1. **Git & GitHub:** will continue to be used for CO452 and CO453.  Other coding modules will be encouraged to switch to its use.
 2. **GitHub Classroom:** will be explored to be used in CO453 and CO452 to automate the testing and marking of code, and for the ability to add comments into students committed program code.
-
+### Assessments
+1. **App01 to App06:** will continue to be used.
+2. **Starting Code:** needs to be refactored to remove any examples of bad practice to make them easier for beginners.
+3. **Lesson Demos:** For each weekly lesson another example App will be worked through and demonstrated in class.
+4. **TCA:** If possible a multi-choice set of questions on the fundamental concepts of coding and object-orientation would form part of the assessment.  The TCA can be taken as many times as necessary to reach a pass mark of 80% comprehension.
+### Marking
+1. **Marking:** The objective marking scheme should continue to be used.
+2. 
 
