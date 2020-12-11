@@ -1,6 +1,6 @@
 ### CO452 Module Index
 [Module Scheme](https://github.com/BNU-CO452/BlueJ-Apps/wiki)   
-[BlueJ Evaluation]()      
+[BlueJ Evaluation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Evaluation)      
 [Git and GitHub](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Git-and-GitHub)    
 [Online Lessons](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Online-Lessons)   
 [Java IDEs](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Java-IDEs)    
