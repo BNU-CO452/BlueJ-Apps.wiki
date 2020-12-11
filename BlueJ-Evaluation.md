@@ -3,3 +3,32 @@
 ## Introduction
 This year for the first time the content of CO452 Programming Concepts has been based entirely on the book *Objects First with Java* and was delivered using the BlueJ Java development tool, Git & GitHub and Visual Paradigm as the main practical tools.    
 This page summarises student and staff opinion on the relative success of the module and identifies crucial recommended changes for the future.
+## Main Survey results
+1. **The Book:** Whilst nobody strongly agreed that the book helped understanding, 31% agreed that it did and 30% disagreed
+2. **BlueJ Videos:** 42% strongly agreed that the videos helped understanding with 19% disagreeing.
+3. **The Apps:**  Most students found all the Apps very helpful or helpful with only a few students not finding them helpful.
+4. **Preferred Format:** Mixture 42%, Face-to-Face 27% and Online only 20%
+6. **Marking** 70% agree that the marking was easy to understand and fair, only 3% disagreed.
+7. **Tutor Support:** 85% found individual tutor support helpful with only 3% disagreeing.
+8. **BlueJ Object Bench:** 70% found BlueJ's object bench and class diagram helped visualisation of the code. No one disagreed.
+9. **BlueJ IDE: No one strongly agreed that BlueJ tool is excellent for program development although 35% agreed that it was.  30% disagreed!
+10. **Git & GitHub:** 85% thought Git & GitHub an excellent tool for program development.
+11. **BlueJ Overall:** 43% of students thought it was a good way for first year student to learn programming, but 22% disagreed.
+## Student Comments
+The student comments were many and some quite detailed, and Nick and I really appreciate students taking the time to explain their opinions is good detail.  We can not do them justice in a summary, but there are well worth reading in their entirety.  I hope that they will appreciate that they helped form the recommendations outlined below.
+## Recommendations
+### BlueJ Book & Videos
+1. **Continue Using BlueJ:** The BlueJ book has been successful enough as the major content source for CO452.
+2. **Reduce Concepts:** The videos will be shortened by around 50% for next year by focussing on the basic coding concepts.
+3. **Add Coding Demos:** The book concepts removed will be replaced by short coding demonstrations.
+4. **Full Length Videos:** The full length videos will also be available for students more experienced in coding.
+### BlueJ Development Tool
+1. **Continue to use BlueJ Tool:** The BlueJ development tool will be used in future only for App01 to App04.
+2. **Alternative IDEs:** including IntelliJ and NetBeans could be offered as alternatives to more experienced students.
+3. **IntelliJ:** will be used for App05 and App06
+4. **BlueJ Issues:** A wiki page will be added explaining BlueJ's issues and work arounds
+### Git & GitHub
+1. **Git & GitHub:** will continue to be used for CO452 and CO453.  Other coding modules will be encouraged to switch to its use.
+2. **GitHub Classroom:** will be explored to be used in CO453 and CO452 to automate the testing and marking of code, and for the ability to add comments into students committed program code.
+
+
