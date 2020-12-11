@@ -30,7 +30,7 @@ This video demonstrates the safer way of merging changes from different collabor
 | 03 | Berzin | Marta |  | | |
 | 04 | Abu | Zammar| | | |
 | 05 | Mauro | Haroon | Hassan | | |
-| 06 | Edrick | Galamir| | | |
+| 06 | Edrick | Galamir| Max | | |
 | 07 | Kate T | Albert | Tanatswa | | |
 | 08 | Ronan | Will | James | | |
 | 09 | Abdul | Yousef | | |
