@@ -6,5 +6,5 @@
 5. **User Input:** when using the Scanner.nextLine() it sometimes does not wait for input and returns a blank string.
 6. **Window Arrangement:** it requires careful arrangement in order to be able to easily switch between the four available windows, (main, editor, terminal and debugger, see below).
 7. **BlueJ & Git:** it was not possible even after making a valid connection to GitHub to use the built in Git version control.
-8. **Unnecessary Git Updates:** when a bluej project is re-opened the package file has changes when no change to the project has been made.
+8. **Unnecessary Git Updates:** when a bluej project is re-opened the package file has changes (bluej.pkg, package.bluej) when no change to the project has been made.
 
