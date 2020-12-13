@@ -8,6 +8,7 @@
 7. **BlueJ & Git:** it was not possible even after making a valid connection to GitHub to use the built in Git version control.
 8. **Unnecessary Git Updates:** when a bluej project is re-opened the package file has changes (bluej.pkg, package.bluej) when no change to the project has been made.
 9. **Refactor:** there is no refactor operations available.
+10. **Compilation Errors:** messages can be very misleading.
 ## Best Window Arrangement
 ![BlueJ Windows](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/BlueJ%20Windows.jpg)
 
