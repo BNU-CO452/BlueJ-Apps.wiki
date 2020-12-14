@@ -26,7 +26,7 @@ The student comments were many and some quite detailed, and Nick and I really ap
 1. **Continue to use BlueJ Tool:** The BlueJ development tool will be used in future only for App01 to App04.
 2. **Alternative IDEs:** including IntelliJ and NetBeans could be offered as alternatives to more experienced students.
 3. **IntelliJ:** will be used for App05 and App06
-4. **BlueJ Issues:** A wiki page will be added explaining BlueJ's issues and work arounds
+4. **BlueJ Issues:** [A wiki page lists BlueJ's issues and work arounds](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Issues)
 ### Git & GitHub
 1. **Git & GitHub:** will continue to be used for CO452 and CO453.  Other coding modules will be encouraged to switch to its use.
 2. **GitHub Classroom:** will be explored to be used in CO453 and CO452 to automate the testing and marking of code, and for the ability to add comments into students committed program code.
