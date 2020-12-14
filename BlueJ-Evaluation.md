@@ -5,15 +5,15 @@ This year for the first time the content of CO452 Programming Concepts has been 
 This page summarises student and staff opinion on the relative success of the module and identifies crucial recommended changes for the future.
 ## Main Survey results
 1. **The Book:** Whilst nobody strongly agreed that the book helped understanding, 31% agreed that it did and 30% disagreed
-2. **BlueJ Videos:** 42% strongly agreed that the videos helped understanding with 19% disagreeing.
+2. **BlueJ Videos:** 41% strongly agreed that the videos helped understanding with 22% disagreeing.
 3. **The Apps:**  Most students found all the Apps very helpful or helpful with only a few students not finding them helpful.
-4. **Preferred Format:** Mixture 42%, Face-to-Face 27% and Online only 20%
-6. **Marking** 70% agree that the marking was easy to understand and fair, only 3% disagreed.
+4. **Preferred Format:** Mixture 44%, Face-to-Face 28% and Online only 19%
+6. **Marking** 75% agree that the marking was easy to understand and fair, only 3% disagreed.
 7. **Tutor Support:** 85% found individual tutor support helpful with only 3% disagreeing.
-8. **BlueJ Object Bench:** 70% found BlueJ's object bench and class diagram helped visualisation of the code. No one disagreed.
-9. **BlueJ IDE:** No one strongly agreed that BlueJ tool is excellent for program development although 35% agreed that it was.  30% disagreed!
-10. **Git & GitHub:** 85% thought Git & GitHub an excellent tool for program development.
-11. **BlueJ Overall:** 43% of students thought it was a good way for first year student to learn programming, but 22% disagreed.
+8. **BlueJ Object Bench:** 75% found BlueJ's object bench and class diagram helped visualisation of the code. 6% disagreed.
+9. **BlueJ IDE:** Only 3% strongly agreed that BlueJ tool is excellent for program development although 35% agreed that it was.  31% disagreed!
+10. **Git & GitHub:** 78% thought Git & GitHub an excellent tool for program development.
+11. **BlueJ Overall:** 47% of students thought it was a good way for first year student to learn programming, but 25% disagreed.
 ## Student Comments
 The student comments were many and some quite detailed, and Nick and I really appreciate students taking the time to explain their opinions is good detail.  We can not do them justice in a summary, but there are well worth reading in their entirety.  I hope that they will appreciate that they helped form the recommendations outlined below.
 ## Recommendations
