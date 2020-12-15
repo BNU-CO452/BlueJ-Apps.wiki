@@ -34,6 +34,6 @@ This video demonstrates the safer way of merging changes from different collabor
 | 07 | Kate T | Albert | Tanatswa | | |
 | 08 | Ronan | Will | James | | |
 | 09 | Abdul | Yousef | | |
-| 10 | Kian | Alex | Hitesh | | |
+| 10 | Kian | Alex | Atish | | |
 
 
