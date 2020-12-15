@@ -46,6 +46,6 @@ The student comments were many and some quite detailed, and Nick and I really ap
 5. **Feedback:** there needs to be a way of providing detailed feedback of the marks to students, and I can't see how that can be achieved using a spreadsheet.  I will try to use a Web App instead.
 6. **In Class:** marking did not occur as often as we wanted.  It may be feasible in a 3 hour class session, but did not work well this year.  An automated system would be so much better.
 ### Teams
-1. **App06:** is the only App where students were allowed to work in teams.  As teams in industry are the norm, we will trial working in pairs using the Xtreme Programming approach in CO453.  We will assign the pairs which will change each App.
+1. **App06:** is the only App where students were allowed to work in teams.  As teams in industry are the norm, we will trial [Pair Programming](https://www.agilealliance.org/glossary/pairing/) using the Xtreme Programming approach in CO453.  We will assign the pairs which will change each App.
 
 
