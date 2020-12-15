@@ -6,16 +6,16 @@
 This year for the first time the content of CO452 Programming Concepts has been based entirely on the book *Objects First with Java* and was delivered using the BlueJ Java development tool, Git & GitHub and Visual Paradigm as the main practical tools.    
 This page summarises student and staff opinion on the relative success of the module and identifies crucial recommended changes for the future.
 ## Main Survey results
-1. **The Book:** Whilst nobody strongly agreed that the book helped understanding, 31% agreed that it did and 30% disagreed
-2. **BlueJ Videos:** 41% strongly agreed that the videos helped understanding with 22% disagreeing.
+1. **The Book:** Whilst nobody strongly agreed that the book helped understanding, 36% agreed that it did and 30% disagreed
+2. **BlueJ Videos:** 61% agreed/strongly agreed that the videos helped understanding with 19% disagreeing.
 3. **The Apps:**  Most students found all the Apps very helpful or helpful with only a few students not finding them helpful.
 4. **Preferred Format:** Mixture 44%, Face-to-Face 28% and Online only 19%
 6. **Marking** 75% agree that the marking was easy to understand and fair, only 3% disagreed.
-7. **Tutor Support:** 85% found individual tutor support helpful with only 3% disagreeing.
-8. **BlueJ Object Bench:** 75% found BlueJ's object bench and class diagram helped visualisation of the code. 6% disagreed.
-9. **BlueJ IDE:** Only 3% strongly agreed that BlueJ tool is excellent for program development although 35% agreed that it was.  31% disagreed!
-10. **Git & GitHub:** 78% thought Git & GitHub an excellent tool for program development.
-11. **BlueJ Overall:** 47% of students thought it was a good way for first year student to learn programming, but 25% disagreed.
+7. **Tutor Support:** 87% found individual tutor support helpful with only 3% disagreeing.
+8. **BlueJ Object Bench:** 67% found BlueJ's object bench and class diagram helped visualisation of the code. 6% disagreed.
+9. **BlueJ IDE:** Only 8% strongly agreed that BlueJ tool is excellent for program development although 40% agreed that it was.  30% disagreed!
+10. **Git & GitHub:** 81% thought Git & GitHub an excellent tool for program development.
+11. **BlueJ Overall:** 50% of students thought it was a good way for first year student to learn programming, but 22% disagreed.
 ## Student Comments
 The student comments were many and some quite detailed, and Nick and I really appreciate students taking the time to explain their opinions is good detail.  We can not do them justice in a summary, but there are well worth reading in their entirety.  I hope that they will appreciate that they helped form the recommendations outlined below.
 ## Recommendations
