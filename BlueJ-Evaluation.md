@@ -1,6 +1,6 @@
 # Evaluation of using BlueJ to deliver CO452
 [CO452 BlueJ Survey Questions](https://forms.gle/yTkQCwXyrFgSk7Z69) (32 Responses)     
-[CO452 BlueJ Survey Responses](https://docs.google.com/forms/d/1-Zkoc8958J0L9p49mZuLnITFz2YIRoA9tpjaGwo_7U0/edit#responses)
+[CO452 BlueJ Survey Responses](https://docs.google.com/forms/d/1-Zkoc8958J0L9p49mZuLnITFz2YIRoA9tpjaGwo_7U0/viewanalytics)
 ## Introduction
 This year for the first time the content of CO452 Programming Concepts has been based entirely on the book *Objects First with Java* and was delivered using the BlueJ Java development tool, Git & GitHub and Visual Paradigm as the main practical tools.    
 This page summarises student and staff opinion on the relative success of the module and identifies crucial recommended changes for the future.
