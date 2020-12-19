@@ -11,7 +11,7 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 | 04 | 19 Oct | [Chapter 3: Object Interaction](https://www.youtube.com/watch?v=H4z88Z2P1z0&t=2769s&ab_channel=NicholasDay) | App03: StudentGrades | **App02: TicketMachine** |
 | 05 | 26 Oct | [Chapter 4: Grouping Objects 1](https://www.youtube.com/watch?v=XkJD80HmpdI&ab_channel=NicholasDay) | App04: StockManager | **App03: StudentGrades** 
 | 06 | 02 Nov | [Chapter 4: Grouping Objects 2](https://www.youtube.com/watch?v=XkJD80HmpdI&ab_channel=NicholasDay)  | App04: StockManager | |
-| 07 | 09 Nov | [Chapter 6 Sophisticated Behaviour 1](https://www.youtube.com/watch?v=NY33-ErTvjw&ab_channel=NicholasDay) |[App05: StockApp | **App04: StockManager** |
+| 07 | 09 Nov | [Chapter 6 Sophisticated Behaviour 1](https://www.youtube.com/watch?v=NY33-ErTvjw&ab_channel=NicholasDay) | App05: StockApp | **App04: StockManager** |
 | 08 | 16 Nov | [Chapter 6 Sophisticated Behaviour 2](https://www.youtube.com/watch?v=NY33-ErTvjw&ab_channel=NicholasDay) | App05: Stock App  | |
 | 09 | 23 Nov | [Chapter 7 Arrays](https://youtu.be/xs9HnwBAg14) | App05: StockApp |
 | 10 | 30 Nov | [Marking App05, App06 Teams](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Git-and-GitHub) |App06: ZuulGame |  **App05: StockApp** |
