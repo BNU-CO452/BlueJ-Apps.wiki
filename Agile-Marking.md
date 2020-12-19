@@ -20,7 +20,7 @@ This is how development is monitored in the workplace as almost all software dev
      
 IF THERE IS NO RECORD OF BIT-BY-BIT AND WEEK TO WEEK DEVELOPMENT THEN THERE WILL BE NO MARKS.  
 
-If you cannot complete the weeks assignments in the scheduled week for an acceptable reason (e.g. illness) you must email or contact your tutor and inform them.
+If you cannot complete the weeks assignments in the scheduled week for an acceptable reason (e.g. illness) you must email or contact your tutor and inform them and ask for an extension.
 # App Marking
 ## Marking Criteria
 For each of the Apps students will be awarded by their tutor marks for each of the following developmental areas
