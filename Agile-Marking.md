@@ -16,8 +16,10 @@ For each App students will be required to implement and test a set of features f
 3.  Added a method
 4.  Added a block comment
 
-This is how development is monitored in the workplace as almost all software development is done in teams and all teams share their work in an online repository so that each member of the team can see how much work other team members have completed.  Git and GitHub are just one of several **Version Control Systems** in use.  Microsoft now own GitHub.     
+This is how development is monitored in the workplace as almost all software development is done in teams and all teams share their work in an online repository so that each member of the team can see how much work other team members have completed.  Git and GitHub are just one of several **Version Control Systems** in use.  Microsoft now own GitHub.
+     
 IF THERE IS NO RECORD OF BIT-BY-BIT AND WEEK TO WEEK DEVELOPMENT THEN THERE WILL BE NO MARKS.  
+
 If you cannot complete the weeks assignments in the scheduled week for an acceptable reason (e.g. illness) you must email or contact your tutor and inform them.
 # App Marking
 ## Marking Criteria
