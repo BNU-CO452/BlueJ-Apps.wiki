@@ -3,7 +3,7 @@
 Each week is based on a chapter in the following text book - Barnes, D. and Kolling, M. (2017).    
 *Objects-first in BlueJ: A Practical Introduction to Java*, 6th ed. Pearson 
 
-| Week No | Beginning | Subject | Start | Deadline |
+| Week | Begin | Subject | App Start | Deadline |
 | :---: | :---: | ---- | ---- | ---- |
 | 01 | 28 Sep | <a href="https://www.youtube.com/watch?v=VXsKhXKbfcw&ab_channel=NicholasDay" target="_blank">Chapter 1: Objects and Classes<a/> | App01: LabClass | |
 | 02 | 05 Oct | Workshop | App01: LabClass | |
