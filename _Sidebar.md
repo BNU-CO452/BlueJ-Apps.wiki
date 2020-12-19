@@ -16,8 +16,8 @@
 [App04: Product Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-Products)   
 [App05: Product Stock App](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App05:-Stock-App)  
 [App06: Zuul Game](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App06:-Zuul-Game)  
-## Marking
-[Weekly Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)   
+## Module Marking
+[Agile Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)   
 [Functionality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/2.-Marking:-Function)   
 [Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/3.-Marking:-Testing)  
 [Code Quality](https://github.com/BNU-CO452/BlueJ-Apps/wiki/4.-Marking:-Quality)   
@@ -25,11 +25,6 @@
 [Naming Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Quality:-Naming-Issues)   
 [Layout Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Quality:-Layout-Issues)   
 [Structure Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Quality:-Structure-Issues)  
-## CO452 Weekly
-[Week 1 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Tutor's-Review-of-Week-1)    
-[Week 2 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-2---Review)   
-[Week 3 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-3---Review)   
-[Week 4 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Week-4---Review)    
-[Week 7 - Review](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Tutor-Review-Week-7)
+
  
  
