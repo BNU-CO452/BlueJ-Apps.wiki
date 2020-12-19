@@ -17,6 +17,7 @@ Comments that do not add any further information should not be added, for exampl
         return name;
     }
 ~~~
+Coders will waste valuable seconds reading the comment when the comment does not add to understanding.
 ### Block Comments
 Block comments must be added to every class, and to every method that has 3 or more lines of code.  These comments can be extracted to produce API documentation which can be used by other people who wish to use that code.
 
