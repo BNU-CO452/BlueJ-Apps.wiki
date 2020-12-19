@@ -4,6 +4,8 @@ The quality of any code written in the real world is crucial to being able to re
 ## Common Quality Issues
 We have identified 34 common code quality issues (see xxx), and your tutor will record any issues found, awarding 1 issue mark for less serious issues and 2 issue marks for serious issues.  If for example there are 5 methods without a block comment (2 issue marks) that would be 8 marks against out of 34 giving the student 76% for code quality.  The maximum mark for any one issue will be limited to 8 marks.
 ## Commenting Issues
+![Naming](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Commenting.jpg)
+
 There are two forms of commenting, in Java and C#, single line comments and block comments.
 ### Single Line Comments
 These are not normally required, and you will not normally lose marks if you have no single line comments.  There are two possible exceptions where single line comments are required, and marks will be lost if those single line comments are not there
@@ -27,9 +29,10 @@ Block comments must be added to every class, and to every method that has 3 or m
 
 See [How to Create Java API Documentation](https://www.developer.com/java/data/how-to-create-java-api-documentation.html)
 
-![Naming](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Commenting.jpg)
-
 ## Naming Issues
+
+![Naming](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Naming.jpg)
+
 Selecting the right name for variables, methods and classes is the most important part of making a program readable, understandable and easy to maintain.  However Java is a case sensitive language, using case correctly is very important.  To summarise the Java naming convention:-
 
 1. Class names always start with a capital letter, and must contain a noun.
@@ -40,9 +43,6 @@ Selecting the right name for variables, methods and classes is the most importan
 Oracle own Java and have an 11 page document specifying [The Java Coding Conventions.](https://www.oracle.com/java/technologies/javase/codeconventions-introduction.html)  
 Page 9 Documents [Java Naming Conventions.](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html)
 What follows is how Naming issues will be marked.
-
-![Naming](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Naming.jpg)
-
 ## Layout Issues
 
 ![Layout](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Layout.jpg)
@@ -67,8 +67,6 @@ function foo()
     finalise();
 }
 ~~~
-## Layout Issues
-[Layout Issues](g)
 ## Structural Issues
 ![Naming](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Structure.jpg)
 
