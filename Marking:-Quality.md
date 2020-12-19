@@ -12,8 +12,6 @@ These are not normally required, and you will not normally lose marks if you hav
     // Distance measured in whole metres
     private int distance
 ~~~
-### Complex algorithms
-It is always best to use the simplest approach to solving a problem, when that cannot be avoided then single line comments can be added to help make the code more readable to **coders** who have to maintain the code.
 ### Unnecessary Comments
 Comments that do not add any further information should not be added, for example:-
 ~~~java
@@ -31,14 +29,15 @@ See [How to Create Java API Documentation](https://www.developer.com/java/data/h
 
 ![Naming](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Commenting.jpg)
 
-## Java Naming Convention
-Selecting the right name for variables, methods and classes is the most important part of making a program readable, understandable and easy to maintain.  However Java is a case sensitive language, using case correctly is very important.  To summarise the convention:-
+## Naming Issues
+Selecting the right name for variables, methods and classes is the most important part of making a program readable, understandable and easy to maintain.  However Java is a case sensitive language, using case correctly is very important.  To summarise the Java naming convention:-
+
 1. Class names always start with a capital letter, and must contain a noun.
 2. Method names always start with a lower case letter and must start with a verb.
 3. Every other word in a name with multiple words must start with a capital letter.
 4. Field/Attribute/variable/parameter names always start with a lower case letter.
 
-Oracle own Java and have an [11 page document specifying the coding conventions.](https://www.oracle.com/java/technologies/javase/codeconventions-introduction.html)  
+Oracle own Java and have an 11 page document specifying [The Java Coding Conventions.](https://www.oracle.com/java/technologies/javase/codeconventions-introduction.html)  
 Page 9 Documents [Java Naming Conventions.](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html)
 What follows is how Naming issues will be marked.
 
