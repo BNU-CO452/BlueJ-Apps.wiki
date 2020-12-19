@@ -70,8 +70,17 @@ function foo()
 ## Layout Issues
 [Layout Issues](g)
 ## Structural Issues
-[Structural Issues]()
-## Marking
+![Naming](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Structure.jpg)
+
+see [Object Oriented Design Principles in Java](https://stackabuse.com/object-oriented-design-principles-in-java/)
+
+we do not want **WET Solutions** where WET stands for:-
+
+* We enjoy typing
+* Waste everyone's time
+* Write everything twice
+
+## Quality Marking
 
 If you have 34 or more points for issues then the mark will be zero, if you have no issues the mark is 100%.  Issues can be corrected up to the final deadline for the module.  Your tutor will point out any issues they see when you show your code.
 
