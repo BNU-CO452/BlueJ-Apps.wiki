@@ -17,6 +17,6 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 | 10 | 30 Nov | [Marking App05, App06 Teams](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Git-and-GitHub) |App06: ZuulGame |  **App05: StockApp** |
 | 11 | 07 Dec | [Chapter 8 Designing Classes](https://www.youtube.com/watch?v=TO79Bm1sEbw&ab_channel=NicholasDay) | App06: ZuulGame | |
 | 12 | 14 Dec | Workshop | App06: ZuulGame | |
-| 3 Weeks | **CHRISTMAS VACATION** | |
+| 3  | Weeks | **CHRISTMAS VACATION** | | |
 | 13 | 11 Jan | Workshop | App06: ZuulGame | |
 | 14 | 18 Jan | Game Demonstration |   | **App06: ZuulGame** |
