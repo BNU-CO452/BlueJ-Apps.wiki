@@ -18,7 +18,7 @@
 [Wiki Documentation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Wiki-Documentation)    
 [Example Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Student-Home-Page)   
 ## Module Marking
-[Agile Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Marking:-Weekly)   
+[Agile Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/1.-Agile-Markingy)   
 [Functionality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/2.-Marking:-Function)   
 [Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/3.-Marking:-Testing)  
 [Code Quality](https://github.com/BNU-CO452/BlueJ-Apps/wiki/4.-Marking:-Quality)   
