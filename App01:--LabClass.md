@@ -1,4 +1,4 @@
-## App01 LabClass (Due Week 3)
+## App01 LabClass
 ### Description
 The LabClass class represents an enrolment list for one lab class. It stores the time, room and participants of the lab, as well as the instructor's name.  Code already exists for most of the features. but the code has not been tested.
 ### Requirements 1: Testing
