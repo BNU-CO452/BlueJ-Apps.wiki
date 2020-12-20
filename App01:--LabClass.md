@@ -21,8 +21,8 @@ The LabClass class represents an enrolment list for one lab class. It stores the
 [Requirements Testing Part 2]()   
 
 *These links should go the the testing files in the repository code*
-## Evaluation
-*To be completed by the student*
+## Example Evaluation
+*Usually completed by the student*
 1. LabClass can access multiple students, but a Student can not access LabClass
 2. Student can access a single Course, but the Course cannot access multiple students
 3. There is no user interface and the program can only be used in BlueJ
