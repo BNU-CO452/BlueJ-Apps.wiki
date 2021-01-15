@@ -60,7 +60,9 @@ If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no is
 [Week 10: App05/App06 Fri Lesson](https://youtu.be/cz0FXWMYR5Q)
 
 [Week 11: App06 Map/Player Tue 13:30 Lesson](https://youtu.be/t4ndd1CZNjQ)            
-[Week 11: App06 Map/Player/Items Fri Lesson](https://youtu.be/hLIZ1S0TPfI)      
+[Week 11: App06 Map/Player/Items Fri Lesson](https://youtu.be/hLIZ1S0TPfI)     
+
+[Week 13: App06 Player Update Status](https://youtu.be/igDDzDpgpPU) 
 ## Recorded Help (1:1)
 [App01 LabClass Help](https://web.microsoftstream.com/video/c633c646-9736-486b-b0d0-825aee929668)   
 [App02 TicketMachine and App03 Student Grades Help](https://youtu.be/89blzb9vvf4)
