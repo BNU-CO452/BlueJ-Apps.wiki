@@ -19,4 +19,6 @@ Each week is based on a chapter in the following text book - Barnes, D. and Koll
 | 12 | 14 Dec | Workshop | App06: ZuulGame | |
 | 3  | Weeks | **CHRISTMAS VACATION** | | |
 | 13 | 11 Jan | Workshop | App06: ZuulGame | |
-| 14 | 18 Jan | Game Demonstration |   | **App06: ZuulGame** |
+| 14 | 18 Jan | Game Demonstration |   | **App06: ZuulGame** |     
+
+[BlueJApps January Starters](https://github.com/NicholasDay1992/BNU-CO452-S2-BlueJ-Apps)
