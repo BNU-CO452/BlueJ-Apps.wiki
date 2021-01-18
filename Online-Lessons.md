@@ -71,6 +71,7 @@ If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no is
 | Lesson | Student |
 | ---- | ---- |
 | Tue 13:30 | Karolina |
+| Tue 13:30 | Yousef |
 | Fri 10:30  | Galamir |
 | Fri 10:30 | Edrick |
 | Fri 10:30 | Kate G |
