@@ -1,6 +1,7 @@
 # CO452 Module Scheme
 
-[CO453 Wiki](https://github.com/BNU-CO453/ConsoleApps15)    
+[Link to CO453 Repository Semester 2 20201](https://github.com/BNU-CO453/ConsoleApps15)    
+[Link to CO452 Final Survey Responses 2021](https://docs.google.com/forms/d/1wwX9fzWKZk0oJRyH2qxlOrWnTc8Th502XVr-9KgvpZs/viewanalytics)
 
 Each week is based on a chapter in the following text book - Barnes, D. and Kolling, M. (2017).    
 *Objects-first in BlueJ: A Practical Introduction to Java*, 6th ed. Pearson 
