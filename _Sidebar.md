@@ -1,12 +1,12 @@
 ### CO452 Module Index
 [Module Scheme](https://github.com/BNU-CO452/BlueJ-Apps/wiki)   
 ## Apps Requirements
-[App01: Lab Class](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01:--LabClass)   
-[App02: Ticket Machine](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App02:---TicketMachine)   
-[App03: Student Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App03:-StudentGrades)   
-[App04: Product Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04:-Products)   
-[App05: Product Stock App](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App05:-Stock-App)  
-[App06: Zuul Game](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App06:-Zuul-Game)  
+[App01: Lab Class](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01--LabClass)   
+[App02: Ticket Machine](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App02---TicketMachine)   
+[App03: Student Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App03-StudentGrades)   
+[App04: Product Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04-Products)   
+[App05: Product Stock App](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App05-Stock-App)  
+[App06: Zuul Game](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App06-Zuul-Game)  
 ### Resources
 [Survey Evaluation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Evaluation)     
 [BlueJ Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Issues)     
