@@ -8,7 +8,7 @@
 [App05: Product Stock App](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App05-Stock-App)  
 [App06: Zuul Game](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App06-Zuul-Game)  
 ### Resources
-[Java SDK]()      
+[Java SDK](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Java-SDK)      
 [Survey Evaluation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Evaluation)     
 [BlueJ Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Issues)     
 [Git and GitHub](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Git-and-GitHub)    
