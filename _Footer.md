@@ -1,3 +1,3 @@
 ---
-| Bucks New University | Nicholas Day & Derek Peacock | CO452 2020-2021 |
+| Bucks New University | Nicholas Day & Derek Peacock | CO452 2021-2022 |
 | :--- | :---: | ---: |
