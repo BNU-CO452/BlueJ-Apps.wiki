@@ -29,6 +29,10 @@ Marks are always whole numbers and they can be converted into grades using the f
 ## Design
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App03-classes.jpg)
 ## Testing
-<em>To be replaced by the student</em>
+The tests can be completed using the BlueJ object-bench and recorded in the terminal window as a text file.
+The text file should be stored in the repository, and a link to that file added here.
+<em>To be added by the student</em>
+[Link to the Terminal Window Printout of all Tests]()
 ## Evaluation
-<em>To be replaced by the student</em>
+A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
+<em>To be Added by the student</em>
