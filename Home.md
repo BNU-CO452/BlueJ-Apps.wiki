@@ -14,13 +14,13 @@ The core text book for module CO452 is - Barnes, D. and Kolling, M. (2017).
 | 04 | 18 Oct | Workshop | app212-tickets | |
 | 05 | 25 Oct | Iteration | app213-grades | **app212-tickets** 
 | 06 | 01 Nov | Workshop  | app213-grades | |
-| 07 | 08 Nov | Collections | app214-stock | **app213-grades** |
-| 08 | 15 Nov | Workshop | app214-stock  | |
-| 09 | 22 Nov | Main, User Interfaces and Input | app215- |**app214-stock** |
-| 10 | 29 Nov | Workshop | app215- |  |
-| 11 | 06 Dec | Introduction to Zuul Game | app216-zuul | |
+| 07 | 08 Nov | Collections | app214-products | **app213-grades** |
+| 08 | 15 Nov | Workshop | app214-products  | |
+| 09 | 22 Nov | Main, User Interfaces and Input | app215-stock |**app214-products** |
+| 10 | 29 Nov | Workshop | app215-stock |  |
+| 11 | 06 Dec | Introduction to Zuul Game | app216-zuul |**app215-stock** |
 | 12 | 13 Dec | Workshop | app216-zuul | |
 | 3  | Weeks | **CHRISTMAS VACATION** | | |
 | 13 | 10 Jan | Workshop | app216-zuul | |
-| 14 | 17 Jan | Game Demonstration |   | **App06: ZuulGame** | 
-| 15 | 24 Jan | Game Demonstration |   | **App06: ZuulGame** |      
+| 14 | 17 Jan | Game Demonstration |   | **app216-zuul** | 
+| 15 | 24 Jan | Game Demonstration |   | **app216-zuul** |      
