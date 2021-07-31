@@ -8,19 +8,19 @@ The core text book for module CO452 is - Barnes, D. and Kolling, M. (2017).
 
 | Week | Begin | Subject | App Start | Deadline |
 | :---: | :---: | ---- | ---- | ---- |
-| 01 | 27 Sep | Objects and Classes | app211-enrollments | |
+| 01 | 27 Sep | Objects, Classes, Fields and Methods | app211-enrollments | |
 | 02 | 04 Oct | Workshop | app211-enrollments | |
 | 03 | 11 Oct | Selection | app212-tickets | **app211-enrollments** |
 | 04 | 18 Oct | Workshop | app212-tickets | |
-| 05 | 25 Oct | Iteration | app213-grades | **app213-grades** 
-| 06 | 01 Nov | [Chapter 4: Grouping Objects 2](https://www.youtube.com/watch?v=XkJD80HmpdI&ab_channel=NicholasDay)  | App04: StockManager | |
-| 07 | 08 Nov | [Chapter 6 Sophisticated Behaviour 1](https://www.youtube.com/watch?v=NY33-ErTvjw&ab_channel=NicholasDay) | App05: StockApp | **App04: StockManager** |
-| 08 | 15 Nov | [Chapter 6 Sophisticated Behaviour 2](https://www.youtube.com/watch?v=NY33-ErTvjw&ab_channel=NicholasDay) | App05: Stock App  | |
-| 09 | 22 Nov | [Chapter 7 Arrays](https://youtu.be/xs9HnwBAg14) | App05: StockApp |
-| 10 | 29 Nov | [Marking App05, App06 Teams](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Git-and-GitHub) |App06: ZuulGame |  **App05: StockApp** |
-| 11 | 06 Dec | [Chapter 8 Designing Classes](https://www.youtube.com/watch?v=TO79Bm1sEbw&ab_channel=NicholasDay) | App06: ZuulGame | |
-| 12 | 13 Dec | Workshop | App06: ZuulGame | |
+| 05 | 25 Oct | Iteration | app213-grades | **app212-tickets** 
+| 06 | 01 Nov | Workshop  | app213-grades | |
+| 07 | 08 Nov | Collections | app214-stock | **app213-grades** |
+| 08 | 15 Nov | Workshop | app214-stock  | |
+| 09 | 22 Nov | Main, User Interfaces and Input | app215- |**app214-stock** |
+| 10 | 29 Nov | Workshop | app215- |  |
+| 11 | 06 Dec | Introduction to Zuul Game | app216-zuul | |
+| 12 | 13 Dec | Workshop | app216-zuul | |
 | 3  | Weeks | **CHRISTMAS VACATION** | | |
-| 13 | 10 Jan | Workshop | App06: ZuulGame | |
+| 13 | 10 Jan | Workshop | app216-zuul | |
 | 14 | 17 Jan | Game Demonstration |   | **App06: ZuulGame** | 
 | 15 | 24 Jan | Game Demonstration |   | **App06: ZuulGame** |      
