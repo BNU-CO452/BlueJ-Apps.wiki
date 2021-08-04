@@ -12,16 +12,17 @@ The application must have the following features
 2. It can create a Course object.
 3. A student can be enrolled on a course.
 4. It can create a Module with a title, a module code and a percentage mark.
-5. A percentage mark can be awarded to a module
-5. A course must contain four modules.
+5. A percentage mark can be awarded to a student for each module
+5. A course must consist of four modules.
 6. Module details can be printed.
 7. Four modules can be added to a course.
-8. The details of the course and its modules can be printed
-9. A final grade can be calculated for a course consisting of 4 modules.
-10. The final grade and the marks for the four modules can be printed out for a student
+8. The details of the course and its four modules can be printed
+9. A final grade can be calculated for a student having completed a course consisting of 4 modules.
+10. The final course grade and the marks for the four modules can be printed out for a student
 
 Marks are always whole numbers and they can be converted into grades using the following conversion table:-
-* Marks 0 - 39   = F
+* Mark  0        = NS (Not submitted)
+* Marks 1 - 39   = F
 * Marks 40 - 49  = D
 * Marks 50 - 59  = C
 * Marks 60 - 69  = B
@@ -29,7 +30,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 ## Design
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App03-classes.jpg)
 ## Testing
-The tests can be completed using the BlueJ object-bench and recorded in the terminal window as a text file.
+The tests can be completed using the BlueJ object-bench or code and recorded in the terminal window as a text file.
 The text file should be stored in the repository, and a link to that file added here.
 
 <em>To be added by the student</em>
