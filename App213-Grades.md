@@ -28,7 +28,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 * Marks 60 - 69  = B
 * Marks 70 - 100 = A
 ## Design
-![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App03-classes.jpg)
+![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-03.jpg)
 ## Testing
 The tests can be completed using the BlueJ object-bench or code and recorded in the terminal window as a text file.
 The text file should be stored in the repository, and a link to that file added here.
