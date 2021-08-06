@@ -8,8 +8,8 @@ The core text book for module CO452 is - Barnes, D. and Kolling, M. (2017).
 
 | Week | Begin | Subject | App Start | Deadline |
 | :---: | :---: | ---- | ---- | ---- |
-| 01 | 27 Sep | Classes and Objects part 1: Fields, Constants | app211-enrollments | |
-| 02 | 04 Oct | Classes and Objects part 2: Methods, Constructors and 'this' | app211-enrollments | |
+| 01 | 27 Sep | Classes and Objects part 1: Fields, Constants, Methods, Output | app211-enrollments | |
+| 02 | 04 Oct | Classes and Objects part 2: ???? | app211-enrollments | |
 | 03 | 11 Oct | Selection: if and switch | app212-tickets | **app211-enrollments** |
 | 04 | 18 Oct | Enumerations | app212-tickets | |
 | 05 | 25 Oct | Iteration: for, for-each, while | app213-grades | **app212-tickets** 
