@@ -17,7 +17,7 @@ The core text book for module CO452 is - Barnes, D. and Kolling, M. (2017).
 | 07 | 08 Nov | Collections: Another list? | app213-products | **app212-grades** |
 | 08 | 15 Nov | Workshop | | |
 | 09 | 22 Nov | Main, User Interfaces and Input | app214-stock | **app213-products** |
-| 10 | 29 Nov | Arrays? Helpers? | app214-stock |  |
+| 10 | 29 Nov | Arrays? Helpers? | |  |
 | 11 | 06 Dec | Introduction to Zuul Game | app215-zuul |**app214-stock** |
 | 12 | 13 Dec | Workshop | | |
 | 3  | Weeks | **CHRISTMAS VACATION** | | |
