@@ -10,17 +10,17 @@ The core text book for module CO452 is - Barnes, D. and Kolling, M. (2017).
 | :---: | :---: | ---- | ---- | ---- |
 | 01 | 27 Sep | Classes and Objects part 1: Variables, Constants, Methods, Output | basic exercise? | |
 | 02 | 04 Oct | Classes and Objects part 2: Extending last week with more methods? | app211-enrollments | |
-| 03 | 11 Oct | Workshop |  |  |
+| 03 | 11 Oct | app211 Workshop |  |  |
 | 04 | 18 Oct | Selection: if and switch + Enumerations| app212-grades | **app211-enrollments** |
 | 05 | 25 Oct | Iteration: for, for-each, while + ArrayLists |  | 
-| 06 | 01 Nov | Workshop  |  | |
+| 06 | 01 Nov | app212 Workshop  |  | |
 | 07 | 08 Nov | Collections: Another list? | app213-products | **app212-grades** |
-| 08 | 15 Nov | Workshop | | |
+| 08 | 15 Nov | app213 Workshop | | |
 | 09 | 22 Nov | Main, User Interfaces and Input | app214-stock | **app213-products** |
-| 10 | 29 Nov | Arrays? Helpers? | |  |
+| 10 | 29 Nov | Arrays? Helpers? + app214 Workshop | |  |
 | 11 | 06 Dec | Introduction to Zuul Game | app215-zuul |**app214-stock** |
-| 12 | 13 Dec | Workshop | | |
+| 12 | 13 Dec | app215 Workshop | | |
 | 3  | Weeks | **CHRISTMAS VACATION** | | |
-| 13 | 10 Jan | Workshop | | |
+| 13 | 10 Jan | app215 Workshop | | |
 | 14 | 17 Jan | Game Demonstration |   | **app215-zuul** | 
 | 15 | 24 Jan | Game Demonstration |   | **app215-zuul** |      
