@@ -40,6 +40,11 @@ Your app should be able to:-
 2. Create a StockDemo with ProductList
 3. Add 10 unique products
 4. List 10 Products
+5. Deliver different quantities (1-10) of 10 products
+6. Sell different quantities (1-10) of 10 products
+7. Remove a product
+8. List all products that start with a phrase (e.g. "Samsung")
+9. List all products whose stock levels are below a set level
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
