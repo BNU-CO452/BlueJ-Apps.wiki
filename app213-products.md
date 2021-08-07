@@ -42,3 +42,6 @@ Your app should be able to:-
 4. List 10 Products
 
 ## Evaluation
+A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
+
+<em>To be Added by the student</em>
