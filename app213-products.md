@@ -17,7 +17,7 @@ The program must use an **ArrayList<Product>** so that there is no limit to how 
 There must also be a class (StockDemo) whose sole purpose is to demonstrate that the application can meet these requirements.  
 For testing purposes at add 10 products, deliver 10 products and sell least 10 products in the stock list.  Make sure that errors messages will be displayed if a user tries to sell more of a product than is in stock or if they try to find a product that does not exists.
 ## Testing
-### Testing Product
+### Stage 1: Testing Product
 Your app should be able to:-
 1. Create a new product
 2. Deliver an quantity of that product
@@ -26,7 +26,12 @@ Your app should be able to:-
 
 ![Product Tests](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app214-products/tests/product%20tests.jpg)
 You must create a StockManager object that can be called stock, or manager.  Then create a StockDemo object called demo and pass it the stock object as shown below
-### Passing stock to the demo object
+### Stage 2: Testing Product List
+Your app should be able to:-
+1. Create a Product List
+2. Add 2 Products
+3. Print list of 2 products
+
 ![Passing stock to the demo](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/StockDemo.jpg)
 ### Printing all the stock
 ![Printing All Projects](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/StockDemoTests.jpg)
