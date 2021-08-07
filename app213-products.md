@@ -33,13 +33,10 @@ Your app should be able to:-
 3. Print list of 2 products
 
 ### Stage 3: Testing StockDemo
-
-![Printing All Projects](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/StockDemoTests.jpg)
-## Design
-![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App04-classes.jpg)
-## UML Design
-
-## Testing
+Your app should be able to:-
+1. Create a ProductList
+2. Create a StockDemo with ProductList
+3. Add 10 unique products
+4. List 10 Products
 
 ## Evaluation
->
