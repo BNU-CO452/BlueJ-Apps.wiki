@@ -25,15 +25,15 @@ Your app should be able to:-
 4. Print details of the product
 
 ![Product Tests](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app214-products/tests/product%20tests.jpg)
-You must create a StockManager object that can be called stock, or manager.  Then create a StockDemo object called demo and pass it the stock object as shown below
+
 ### Stage 2: Testing Product List
 Your app should be able to:-
 1. Create a Product List
 2. Add 2 Products
 3. Print list of 2 products
 
-![Passing stock to the demo](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/StockDemo.jpg)
-### Printing all the stock
+### Stage 3: Testing StockDemo
+
 ![Printing All Projects](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/StockDemoTests.jpg)
 ## Design
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App04-classes.jpg)
