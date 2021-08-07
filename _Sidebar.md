@@ -26,6 +26,6 @@
 [Quality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Marking-Quality)   
 ## Alternative Apps
 [App-211 Enrolments](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-211)     
-[App-212 Tickets](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-212)     
-[App213 Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App213-Grades)
+[App-212 Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App213-Grades)
+[App-21X Tickets](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-21X)     
  
