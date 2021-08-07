@@ -11,14 +11,14 @@ The application must have the following features
 1. It can create a Student object.
 2. It can create a Course object.
 3. A student can be enrolled on a course.
-4. It can create a Module with a title, a module code and a percentage mark.
-5. A percentage mark can be awarded to a student for each module
+4. It can create a Module with a title, a module code and credit.
+5. Module details can be printed.
 5. A course must consist of four modules.
-6. Module details can be printed.
 7. Four modules can be added to a course.
+6. A percentage mark can be awarded to a student for each module
 8. The details of the course and its four modules can be printed
 9. A final grade can be calculated for a student having completed a course consisting of 4 modules.
-10. The final course grade and the marks for the four modules can be printed out for a student
+10. The final course grade and the marks and grades for the four modules can be printed out for a student.
 
 Marks are always whole numbers and they can be converted into grades using the following conversion table:-
 * Mark  0        = NS (Not submitted)
