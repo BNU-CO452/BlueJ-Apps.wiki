@@ -18,7 +18,8 @@
 [Coding Principals](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Programming-Principles)    
 [BlueJ Extensions](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Extensions)  
 [Wiki Documentation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Wiki-Documentation)    
-[Example Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Student-Home-Page)   
+[Example Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Student-Home-Page)     
+[BSc Awards](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BSc-Awards)
 ## Module Marking
 [Agile Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Agile-Marking)   
 [Functionality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/2.-Marking-Function)   
