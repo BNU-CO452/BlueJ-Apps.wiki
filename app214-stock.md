@@ -30,8 +30,9 @@ public class Program
 Most methods accesses by the user should include good, clear messages to the user (System.out.println), and any method should print out messages to the user that cover most of the simple mistakes a user could make.  Marks will be deducted for unclear or incomplete messages to the user.
 ### Features Stage 2 - User Menu
 The first feature that is required by the user is to be offered a menu of choices.  The user will enter their choice as a word, and in the first instance the menu can just offer the following choices:-
-1. **Add** a new Product to stock list
-2. **Print** all the products in stock
+1. **Add** Product to Product List
+2. **Remove** Product by ID
+2. **Print** all the products 
 3. **Quit** the application
 ### Features Stage 3 - Additional Features
 Once the basic menu is working then extend the menu to offer the following additional features.  You may want to use the **StockDemo** class to add more products to the stock to make testing easier.
