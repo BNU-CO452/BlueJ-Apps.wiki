@@ -49,6 +49,10 @@ Test stage 3 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
+<em>To be added by the student</em>
+
+[A Link to the Terminal Window Printout of all Tests]()
+
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
