@@ -8,7 +8,7 @@ The core text book for module CO452 is - Barnes, D. and Kolling, M. (2017).
 
 | Week | Begin | Subject | App Start | Deadline |
 | :---: | :---: | ---- | ---- | ---- |
-| 01 | 27 Sep | Classes and Objects part 1: Variables, Constants, Methods, Output | basic exercise? | |
+| 01 | 27 Sep | Classes and Objects part 1: Variables, Constants, Methods, Output | Drawing a House? | |
 | 02 | 04 Oct | Classes and Objects part 2: Extending last week with more methods? | app211-enrollments | |
 | 03 | 11 Oct | app211 Workshop |  |  |
 | 04 | 18 Oct | Selection: if and switch + Enumerations| app212-grades | **app211-enrollments** |
