@@ -67,9 +67,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 01 | Print products | "print" | 10 Products printed |  | |
 | 02 | Quit App | "quit" | Application ends |  | |
 | 03 | Add Product | "add", new ID and name | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
+| 04 | Add Product | "add", existing ID | Error Message |  | |
+| 05 | Remove Product | "remove", existing ID | Product Removed |  | |
+| 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 113| Product removed |  | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
