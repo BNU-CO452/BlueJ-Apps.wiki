@@ -64,9 +64,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product name and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | Product Added | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
+| 01 | Print products | "print" | 10 Products printed |  | |
+| 02 | Quit App | "quit" | Application ends |  | |
+| 03 | Add Product | "add", new ID and name | Product added |  | |
 | 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
 | 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
 | 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
