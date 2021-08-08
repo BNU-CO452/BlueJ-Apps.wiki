@@ -30,6 +30,7 @@ Test your app by:-
 
 ![Product Tests](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app214-products/tests/product%20tests.jpg)
 
+* this image should be replaced by a screen shot taken by the student *
 ### Stage 2: Testing Product List
 Test stage 2 of your app by:-
 1. Creating a Product List
