@@ -20,28 +20,30 @@ There must also be a class (StockDemo) whose sole purpose is to demonstrate that
 For testing purposes at add 10 products, deliver 10 products and sell least 10 products in the stock list.  Make sure that errors messages will be displayed if a user tries to sell more of a product than is in stock or if they try to find a product that does not exists.
 ## Testing
 ### Stage 1: Testing Product
-Your app should be able to:-
-1. Create a new product
-2. Deliver an quantity of that product
-3. Sell a quantity of that product depending on the stock level
+Test your app by:-
+1. Creating a new product.
+2. Printing that product
+3. Trying to sell that product
+2. Deliver a quantity of that product
+3. Sell a quantity of that product less than the stock level
 4. Print details of the product
 
 ![Product Tests](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app214-products/tests/product%20tests.jpg)
 
 ### Stage 2: Testing Product List
-Your app should be able to:-
-1. Create a Product List
-2. Add 2 Products
+Test stage 2 of your app by:-
+1. Creating a Product List
+2. Add 2 new Products
 3. Print list of 2 products
 
 ### Stage 3: Testing StockDemo
-Your app should be able to:-
+Test stage 3 of your app by:-
 1. Create a ProductList
-2. Create a StockDemo with ProductList
-3. Add 10 unique products
-4. List 10 Products
-5. Deliver different quantities (1-10) of 10 products
-6. Sell different quantities (1-10) of 10 products
+2. Create a StockDemo with a ProductList
+3. Adding 10 unique products
+4. Listing 10 Products
+5. Delivering different quantities (1-10) of 10 products
+6. Selling different quantities (1-10) of 10 products
 7. Remove a product
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
