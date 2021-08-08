@@ -13,7 +13,18 @@ The **InputReader** class is there to assist simple user input in the terminal w
 ### Feature Stage 1 - User Output   
 The application should be a standard Java Application with a **Program** class and a main() method which can be used without creating a Program object.
 The main() method in the Program class should create a **StockApp** which can print out a simple heading with the name of the application and the author name (you).  It should look something like what is shown below   
-
+~~~java
+public class Program
+{
+    private static StockApp app;
+    
+    public static void main(String[] args)
+    {
+        app = new StockApp();
+        app.run();
+    }
+}
+~~~
 ![Program Heading](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/ProgramHeading.jpg)   
 Most methods accesses by the user should include good, clear messages to the user (System.out.println), and any method should print out messages to the user that cover most of the simple mistakes a user could make.  Marks will be deducted for unclear or incomplete messages to the user.
 ### Features Stage 2 - User Menu
