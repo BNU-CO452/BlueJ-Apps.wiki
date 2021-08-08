@@ -2,9 +2,9 @@
 ## Description
 The applications is used to calculate the final mark and grade for a student who has completed four modules as part of their course.  To complete a module the students must be awarded a mark of 40% or more.
 
-In this first version of the App you can assume that their will only ever be four modules, and no final grade can calculated unless the student has completed four modules.  
+In this first version of the App you can assume that there will only ever be four modules in a course, and no final grade can calculated unless the student has completed four modules (passed with a mark of 40% or more).  
 
-You can use an ArrayList to store 4 modules if you understand that concept, or you can simple have four attributes in a Course, one for each of the modules.
+You can use an ArrayList to store 4 modules, or you can simply have four attributes in a Course, one for each of the modules.
 
 ## Requirements
 The application must have the following features
@@ -15,9 +15,9 @@ The application must have the following features
 5. Module details can be printed.
 5. A course must consist of four modules.
 7. Four modules can be added to a course.
-6. A percentage mark can be awarded to a student for each module
+6. A percentage mark and grade can be awarded to a student for each module
 8. The details of the course and its four modules can be printed
-9. A final grade can be calculated for a student having completed a course consisting of 4 modules.
+9. A final average grade can be calculated for a student having completed a course consisting of 4 modules.
 10. The final course grade and the marks and grades for the four modules can be printed out for a student.
 
 Marks are always whole numbers and they can be converted into grades using the following conversion table:-
