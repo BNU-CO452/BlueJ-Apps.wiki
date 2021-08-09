@@ -78,13 +78,12 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 08 | Sell Product | "sell", amount = 4 | Stock decreased by 4 |  | |
 | 09 | Search Products | "search", product = "xxx" | Products that match "xxx" |  | |
 | 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
-| 10 | Re-stock Products | "re-stock", quantity = 1 | Products re-stocked |  | |
-*Rename should have been added, and rename with a blank name*
+| 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Tests 1 to 6.txt]()   
+[Tests 7 to 11.txt]()   
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
