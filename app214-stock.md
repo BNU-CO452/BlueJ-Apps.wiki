@@ -38,10 +38,11 @@ The first feature that is required by the user is to be offered a menu of choice
 2. **Print** all the products 
 3. **Quit** the application
 ### Features Stage 3 - Additional Features
-Once the basic menu is working then extend the menu to offer the following additional features.  You may want to use the **StockDemo** class to add more products to the stock to make testing easier.
+Once the basic menu is working then extend the menu to offer the following additional features.  
+You may want to use the **StockDemo** class to add more products to the stock to make testing easier.
 1. **Remove** a product from stock list
-2. **Deliver** a quantity of product (between 1 and 100)
-3. **Sell** a quantity of product (between 1 and 100)
+2. **Deliver** a quantity of product (between 1 and 10)
+3. **Sell** a quantity of product (between 1 and 10)
 4. **Print** all the products in stock
 5. **Search** and print a list of products based on part of the product name
 6. **Low Stock** print a list of products whose stock levels are low (between 1 and 5)
@@ -73,18 +74,11 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 04 | Add Product | "add", existing ID | Error Message |  | |
 | 05 | Remove Product | "remove", existing ID | Product Removed |  | |
 | 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
-
+| 07 | Deliver Product | "deliver", amount = 4 | Stock increased by 4 |  | |
+| 08 | Sell Product | "sell", amount = 4 | Stock decreased by 4 |  | |
+| 09 | Search Products | "search", product = "xxx" | Products that match "xxx" |  | |
+| 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
+| 10 | Re-stock Products | "re-stock", quantity = 1 | Products re-stocked |  | |
 *Rename should have been added, and rename with a blank name*
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
