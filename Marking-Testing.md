@@ -4,7 +4,7 @@ BlueJ is unique in offering the Object-Bench where objects can be created intera
 
 To start with the Object-Bench will be used as the main form of testing, but students must record their tests in the Terminal window and add the resulting file to their repository in the appropriate project folder in a file called **Tests01.txt** for example.
 
-![Marking Tests](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Testing-1.jpg)
+![Marking Tests](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App211-Tests.jpg)
 
 Testing will be marked by your tutor after the deadline for that App.  In the real world, you cannot release a product without testing so the testing must be completed on schedule.  Students can complete tests late, but will then only receive half the maximum marks.
 
