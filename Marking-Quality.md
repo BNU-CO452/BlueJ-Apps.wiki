@@ -31,7 +31,7 @@ See [How to Create Java API Documentation](https://www.developer.com/java/data/h
 
 ## Naming Issues
 
-![Naming](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Naming.jpg)
+![Naming](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/naming issues.jpg)
 
 Selecting the right name for variables, methods and classes is the most important part of making a program readable, understandable and easy to maintain.  However Java is a case sensitive language, using case correctly is very important.  To summarise the Java naming convention:-
 
