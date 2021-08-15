@@ -2,32 +2,32 @@
 ## Agile Principles
 The basic idea behind the marking is to simulate the principles of how software development is practiced in the workplace.  It will largely follow the principles of agile development ([The 12 Principles Behind Agile](https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/)) where a set of new features of value to the user are scheduled to be completed in a short time span.
 ## Sprint-Planning
-The timespan for a [sprint](https://www.agilealliance.org/glossary/sprint-planning/) in the case of CO452 will vary for each of the Apps, and is documented in the Module Scheme (usually between 1and 3 weeks).  Each week developer (student) must attend the provided training by:-
-1. Reading the appropriate chapter in the book (Objects First With Java v6)
-2. Watch the appropriate video on Blackboard
-3. Work through the class exercises
+The timespan for a [sprint](https://www.agilealliance.org/glossary/sprint-planning/) in the case of CO452 will vary for each of the Apps, and is documented in the Module Scheme (usually between 1and 3 weeks).  Each week developer (the student) must attend the provided training by:-
 
-Each week in the lesson there will be an opportunity for students to show their work so far and get feedback, either face-to-face/online in the timetabled lesson, or by arranging a short online session with their tutor. 
+1. Watching the appropriate pre-lesson video.
+2. Joining or watching the live demonstration.
+3. Completing the scheduled work on the current application in class/home.
+
+Each week in the lesson there will be an opportunity for students to get help, show their work so far and get feedback (either face-to-face/online in the timetabled lesson) or by arranging a short online session with their tutor. 
 ## Assignment Work
-For each App students will be required to implement and test a set of features for the application that must be completed by the deadline specified for that App (Sprint).  That work must be committed and pushed part by part to a GitHub repository where the tutor can check and see progress so far and also the way in which the student has developed the application.  A suitable point at which to push would be:-
+For each App students will be required to implement and test a set of required features for the application that must be completed by the deadline specified for that App (Sprint).  That work must be committed and pushed part by part to a GitHub repository where the tutor can check and see progress so far and also the way in which the student has developed the application.  A suitable point at which to push would be:-
 
 1.  Added an empty class
-2.  Added a few attributes (fields)
+2.  Added a few attributes/fields
 3.  Added a method
-4.  Added a block comment
+4.  Added some block comments
 
-This is how development is monitored in the workplace as almost all software development is done in teams and all teams share their work in an online repository so that each member of the team can see how much work other team members have completed.  Git and GitHub are just one of several **Version Control Systems** in use.  Microsoft now own GitHub.
+This is how development is monitored in the workplace as almost all software development is done in teams and all teams share their work in an online repository so that each member of the team can see how much work other team members have completed.  Git and GitHub are the main **Version Control Systems** in use.  Microsoft now own GitHub.
      
-IF THERE IS NO RECORD OF BIT-BY-BIT AND WEEK TO WEEK DEVELOPMENT THEN THERE WILL BE NO MARKS.  
+IF THERE IS NO RECORD OF BIT-BY-BIT AND WEEK TO WEEK DEVELOPMENT THEN THERE WILL BE NO MARKS (see the wiki page on plagiarism).  
 
-If you cannot complete the weeks assignments in the scheduled week for an acceptable reason (e.g. illness) you must email or contact your tutor and inform them and ask for an extension.
+If you cannot complete the application by the scheduled week for an acceptable reason (e.g. illness) you must email or contact your tutor and inform them and ask for an extension.
 # App Marking
 ## Marking Criteria
 For each of the Apps students will be awarded by their tutor marks for each of the following developmental areas
-1. **Functionality:** which of the features work?
-2. **Testing:** how well have the features been tested?
-3. **Coding:** The quality of the code written.
-4. **Documentation:** requirements, analysis, design, testing and evaluation
+1. **Testing:** to show all the features that work for the given application?
+2. **Quality:** listing any quality issues with of the code written for the application.
+3. **Documentation:** the requirements, analysis, design, testing and evaluation of the application
 
 ![Marks Summary](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/CW1A-2.jpg)
 
