@@ -22,7 +22,7 @@
 [BSc Awards](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BSc-Awards)
 ## Module Marking
 [Agile Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Agile-Marking)   
-[Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/3.-Marking-Testing)  
+[Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Marking-Testing)  
 [Quality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Marking-Quality)   
 ## Alternative Apps
 [App211-Enrolments](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-211)     
