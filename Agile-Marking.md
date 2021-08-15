@@ -29,12 +29,12 @@ For each of the Apps students will be awarded by their tutor marks for each of t
 2. **Quality:** listing any quality issues with of the code written for the application.
 3. **Documentation:** the requirements, analysis, design, testing and evaluation of the application
 
-![Marks Summary](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/CW1A-2.jpg)
+The mark for testing is the most important in line with the Agile Principles.  The software must work!  If only half of the features for that week work, then the maximum mark for that week will be limited to 50%.  
 
-The mark for functionality is the most important in line with the Agile Principles.  The software must work!  If only half of the features for that week work, then the maximum mark for that week will be limited to 50%.  
 In App01 the testing will be worth 60% and the Code quality worth 40% as there is very little coding.
 
-As an example the fictitious student Abdol Diaz only got 50% of the features to work, made a couple of quality mistakes (the marking of quality starts generous but gets more rigorous later), and did well in testing.  The overall mark is 43%.
+As an example if the fictitious student Abdol Diaz only got 60% of the features to work, made a couple of quality mistakes (awarded 90%, the marking of quality starts generous but gets more rigorous later), and did well in documentation (100%).  The overall mark would be 54
+%.
 
 Students must raise any issues over marking with their tutor during the weekly lessons.  Tutors can make mistakes, but usually the tutor will be able to explain why your marks are not as high as you would like.
 
@@ -42,7 +42,7 @@ Students must raise any issues over marking with their tutor during the weekly l
 ### Improving your Work
 Your tutor (in the role of Project Lead, or Manager) will assess your work (mark it) and give you feedback within 2 weeks of the deadline for that App.  You will then have one further week from the day you get feedback to make any additions or corrections to you work in order to improve your marks.    
 
-If you commit/submit work after the App deadline, you will still get feedback on that work and providing it is not more than 2 weeks late, you will get full marks for that work.  However after tutor feedback any further work committed within one week of the feedback will only receive half marks.
+If you commit/submit work after the App deadline, you will still get feedback on that work and providing it is not more than 2 weeks late, you will get full marks for that work.  
 ### Late Work
-Any work committed/submitted later than mentioned above will only receive half marks, with no opportunity for improvement.  All work must be submitted before 2 weeks after the end of the Module.
+Any work committed/submitted later than mentioned above will only receive a maximum of 40%, with no opportunity for improvement.  All work must be submitted before 2 weeks after the end of the Module.
 
