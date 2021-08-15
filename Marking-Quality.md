@@ -81,15 +81,13 @@ we do not want **WET Solutions** where WET stands for:-
 
 ## Quality Marking
 
-If you have 34 or more points for issues then the mark will be zero, if you have no issues the mark is 100%.  Issues can be corrected up to the final deadline for the module.  Your tutor will point out any issues they see when you show your code.
-
-![Final mark](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Quality-2.jpg)
+If you have 46 or more points for issues then the quality mark will be zero, if you have no issues the quality mark is 100%.  Issues can be corrected up to the final deadline for the application.  Your tutor will point out any issues they see when you show your code.
 
 You can request your tutor to mark your work in a lesson or by email, then your tutor will record that your code quality has been reviewed, and if you make any changes you must inform your tutor to adjust the mark.  
 
 As you are just starting to program and will not understand all these issues, they will be phased in gradually.  So in App01, only the Naming issues will be applied as shown below:-
 
-1. App01: Commenting only
-2. App02: Commenting and Naming
-3. App03: Commenting, Naming and Layout
-4. App04 - App06: All Issues
+1. App211: Commenting only
+2. App212: Commenting and Naming
+3. App213: Commenting, Naming and Layout
+4. App214 - App215: All Issues
