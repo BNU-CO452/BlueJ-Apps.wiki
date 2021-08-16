@@ -2,7 +2,7 @@ Why do you need a Ticket and a TicketMachine.  You need to follow the Single Res
 
 [The Single Responsibility Principle](https://medium.com/@severinperez/writing-flexible-code-with-the-single-responsibility-principle-b71c4f3f883f)
 
-Yes you could do everything inside the TicketMachine class.  But the **purpose ** of a Ticket machine is to accept money and return a Ticket.
+Yes you could do everything inside the TicketMachine class.  But the **purpose** of a Ticket machine is to accept money and return a Ticket.
 
 A train or bus ticket is from a departure location to a destination location.  So the purpose of the Ticket is to provide a receipt to the user of the machine that they have purchased a ticket for a particular journey.  So the Ticket class is responsible for storing and printing the information for a journey.  A single ticket is for one journey.
 
