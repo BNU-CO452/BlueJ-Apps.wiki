@@ -1,10 +1,10 @@
-# Wiki Home Page: Student Name ID: 21900000
+# <Student Name> Home Page ID: <21900000>
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
-## Course: BSc Cyber Security
+## Course: <BSc (Hons) Cyber Security>
 A paragraph of your interests in computing and why you enrolled in your course
-## CO452 Lesson : Fri 10:30 Nick
-1. [App01: Lab Class]()   
-2. [App02: Ticket Machine]()   
-3. [App03: Student Grades]()   
-4. [App04: Stock Manager]()
-5. [App05: Stock Application]()
+## CO452 Lesson : Fri 9:00 Nick
+1. [App211-Enrollments]()   
+2. [App212-Grades]()   
+3. [App213-Products]()
+4. [App214-Stock]()
+5. [App-215-Zuul]()
