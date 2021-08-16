@@ -1,4 +1,4 @@
-# <Student Name> Home Page ID: <21900000>
+# <Student Name> Home Page ID <21900000>
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: <BSc (Hons) Cyber Security>
 A paragraph of your interests in computing and why you enrolled in your course
