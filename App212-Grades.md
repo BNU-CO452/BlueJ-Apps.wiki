@@ -1,5 +1,8 @@
 # App212: Grades
 ## Description
+This application is modelled on the real situation of completing a BSc (Hons) Degree at Bucks New University, if 
+you are unfamiliar with that please read [The BSc Awards wiki page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BSc-Awards).
+
 The applications is used to calculate the final mark and grade for a student who has completed four modules as part of their course.  To complete a module the students must be awarded a mark of 40% or more.
 
 In this first version of the App you can assume that there will only ever be four modules in a course, and no final grade can calculated unless the student has completed four modules (passed with a mark of 40% or more).  
