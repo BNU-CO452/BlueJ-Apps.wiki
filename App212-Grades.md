@@ -22,7 +22,6 @@ The application must have the following features
 8. The details of the course and its four modules can be printed
 9. A average grade can be calculated for a student having completed a course consisting of 4 modules.
 10. Print a student transcript of the course grade and the marks/grades for the four modules.
-11.
 
 Marks are always whole numbers and they can be converted into grades using the following conversion table:-
 
@@ -32,6 +31,9 @@ Marks are always whole numbers and they can be converted into grades using the f
 * Marks 50 - 59  = C
 * Marks 60 - 69  = B
 * Marks 70 - 100 = A
+## Advanced Requirements
+1. Add a list of students to the course class.
+2. Print out an enrolment list for a course.
 ## Design
 ![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-03.jpg)
 ## Testing Stage 1
