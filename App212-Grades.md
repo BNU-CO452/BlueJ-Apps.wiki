@@ -47,6 +47,7 @@ The following tests should be carried out first without any coding:-
 8. Add a ModuleMark to a student
 9. Print out the Transcript.
 
+## Testing Stage 2
 You will see that there are no grades, and no module details or marks are printed.  Code needs to be added to:-
 
 1. Add four modules to a course.
@@ -60,7 +61,6 @@ You will see that there are no grades, and no module details or marks are printe
 
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
-
 
 <em>To be added by the student</em>
 
