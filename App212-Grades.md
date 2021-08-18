@@ -36,9 +36,10 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 The following tests should be carried out first without any coding:-
 
-1. Create a student with your name
+1. Create and print a student with your name
 2. Create a course with your course details
 3. Enrol the student on the course
+4. Print the student's course
 4. Create a module (co452 Programming Concepts)
 5. Add the module to the course.
 6. Create a ModuleMark
