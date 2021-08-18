@@ -32,13 +32,40 @@ Marks are always whole numbers and they can be converted into grades using the f
 * Marks 70 - 100 = A
 ## Design
 ![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-03.jpg)
-## Testing
-The tests can be completed using the BlueJ object-bench or code and recorded in the terminal window as a text file.
+## Testing Stage 1
+
+The following tests should be carried out first without any coding:-
+
+1. Create a student with your name
+2. Create a course with your course details
+3. Enrol the student on the course
+4. Create a module (co452 Programming Concepts)
+5. Add the module to the course.
+6. Create a ModuleMark
+7. Set a value for the ModuleMark
+8. Add a ModuleMark to a student
+9. Print out the Transcript.
+
+You will see that there are no grades, and no module details or marks are printed.  Code needs to be added to:-
+
+1. Add four modules to a course.
+2. Print out the course with four modules
+3. Award test marks for all four modules
+4. Print out the Student Transcript with four module marks
+5. Convert a mark into a grade (in the course class)
+6. Print out the Student Transcript with four grades.
+7. Calculate an average mark and grade for the course.
+8. Print out the average mark and grade in the transcript.
+
+The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
+
 
 <em>To be added by the student</em>
 
-[Link to the Terminal Window Printout of all Tests]()
+[Link to the Terminal Window Tests Stage 1]()     
+[Link to the Terminal Window Tests Stage 2]()
+
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
