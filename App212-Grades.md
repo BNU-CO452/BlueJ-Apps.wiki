@@ -20,10 +20,12 @@ The application must have the following features
 7. Four modules can be added to a course.
 6. A percentage mark and grade can be awarded to a student for each module
 8. The details of the course and its four modules can be printed
-9. A final average grade can be calculated for a student having completed a course consisting of 4 modules.
-10. The final course grade and the marks and grades for the four modules can be printed out for a student.
+9. A average grade can be calculated for a student having completed a course consisting of 4 modules.
+10. Print a student transcript of the course grade and the marks/grades for the four modules.
+11.
 
 Marks are always whole numbers and they can be converted into grades using the following conversion table:-
+
 * Mark  0        = NS (Not submitted)
 * Marks 1 - 39   = F
 * Marks 40 - 49  = D
