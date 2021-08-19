@@ -17,8 +17,8 @@ The application must simulate the following features
 1. **Remove** a product from the stock list based on ID
 2. **Print** a list of products based on part of the product name
 3. **Print** a list of products whose stock levels are low
-4. Demonstrate buying different quantities of 10 products
-5. Demonstrate selling different quantities of 10 products
+4. **Demo** buying different quantities of 10 products
+5. **Demo** selling different quantities of 10 products
 
 The program must use an **ArrayList<Product>** so that there is no limit to how many products can be added to stock.
 There must also be a class (StockDemo) whose sole purpose is to demonstrate that the application can meet these requirements.  
