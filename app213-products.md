@@ -5,8 +5,8 @@ Each product must contain a name, and id and the quantity currently in stock.
 ## Requirements
 The application must simulate the following features
 1. **Add** any number of new products to a stock list
-2. **Deliver** various quantities of existing products
-3. **Sell** quantities of products from stock
+2. **Buy** various quantities of stock products
+3. **Sell** various quantities of products from stock
 5. **Remove** a product from the stock list based on ID
 6. **Print** a list of all products and their stock levels   
 7. **Print** a list of products based on part of the product name
@@ -17,15 +17,15 @@ The application must simulate the following features
 
 The program must use an **ArrayList<Product>** so that there is no limit to how many products can be added to stock.
 There must also be a class (StockDemo) whose sole purpose is to demonstrate that the application can meet these requirements.  
-For testing purposes at add 10 products, deliver 10 products and sell least 10 products in the stock list.  Make sure that errors messages will be displayed if a user tries to sell more of a product than is in stock or if they try to find a product that does not exists.
+For testing purposes add 10 products, buy 10 products and sell least 10 products from the stock list.  Make sure that errors messages will be displayed if a user tries to sell more of a product than is in stock or if they try to find a product that does not exists.
 ## Testing
 ### Stage 1: Testing Product
 Test your app by:-
 1. Creating a new product.
 2. Printing that product
-3. Trying to sell that product
-2. Deliver a quantity of that product
-3. Sell a quantity of that product less than the stock level
+3. Sell a quantity of that product
+2. Buy a quantity of that product
+3. Sell a quantity of that product (less than the stock level)
 4. Print details of the product
 
 ![Product Tests](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app214-products/tests/product%20tests.jpg)
@@ -43,7 +43,7 @@ Test stage 3 of your app by:-
 2. Create a StockDemo with a ProductList
 3. Adding 10 unique products
 4. Listing 10 Products
-5. Delivering different quantities (1-10) of 10 products
+5. Buying different quantities (1-10) of 10 products
 6. Selling different quantities (1-10) of 10 products
 7. Remove a product
 8. List all products that start with a phrase (e.g. "Samsung")
