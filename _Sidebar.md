@@ -25,9 +25,9 @@
 [Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Marking-Testing)  
 [Quality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Marking-Quality)   
 ## Alternative Apps
-[App211-Enrolments](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-211)     
-[App212-Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App212-Grades)     
-[App213-Products](https://github.com/BNU-CO452/BlueJ-Apps/wiki/app213-products)     
-[App214-Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/app214-stock)      
-[App-21X Tickets](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-21X)     
+[App21-01-Enrolments](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-211)     
+[App21-02-Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App212-Grades)     
+[App21-03-Products](https://github.com/BNU-CO452/BlueJ-Apps/wiki/app213-products)     
+[App21-04-Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/app214-stock)      
+[App-21-X Tickets](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-21X)     
  
