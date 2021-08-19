@@ -37,7 +37,7 @@ Test your app by:-
 3. Sell a quantity of that product (less than the stock level)
 4. Print details of the product
 
-![Product Tests](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app214-products/tests/product%20tests.jpg)
+![Product Tests](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/app213-tests.jpg)
 
 *this image should be replaced by a screen shot taken by the student*
 ### Stage 2: Testing Product List
