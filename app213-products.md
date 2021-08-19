@@ -2,25 +2,30 @@
 ## Description
 The applications is used to keep track of the quantity of a set of products that are bought and sold.  
 Each product must contain a name, and id and the quantity currently in stock.
+
 ## Basic Requirements
+
 The application must simulate the following features
 1. **Add** any number of new products to a stock list
 2. **Buy** various quantities of stock products
 3. **Sell** various quantities of products from stock
-5. **Remove** a product from the stock list based on ID
-6. **Print** a list of all products and their stock levels   
-7. **Print** a list of products based on part of the product name
-8. **Print** a list of products whose stock levels are low
-9. Demonstrate Adding 10 new products.
-10. Demonstrate delivering different quantities of 10 products
-11. Demonstrate selling different quantities of 10 products
+4. **Print** a list of all products and their stock levels   
+5. Demonstrate Adding 10 new products.
+
+## Main Requirements
+
+1. **Remove** a product from the stock list based on ID
+2. **Print** a list of products based on part of the product name
+3. **Print** a list of products whose stock levels are low
+4. Demonstrate buying different quantities of 10 products
+5. Demonstrate selling different quantities of 10 products
 
 The program must use an **ArrayList<Product>** so that there is no limit to how many products can be added to stock.
 There must also be a class (StockDemo) whose sole purpose is to demonstrate that the application can meet these requirements.  
 For testing purposes add 10 products, buy 10 products and sell least 10 products from the stock list.  Make sure that errors messages will be displayed if a user tries to sell more of a product than is in stock or if they try to find a product that does not exists.
 
 ## Advanced Requirements
-Add the purchase price to the product so that it will be possible to calculate the profit/loss on each sale.
+Add the purchase price and selling price to the product so that it will be possible to calculate the profit/loss on each sale.
 
 ## Testing
 ### Stage 1: Testing Product
