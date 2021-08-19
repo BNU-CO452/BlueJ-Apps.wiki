@@ -2,7 +2,7 @@
 ## Description
 The applications is used to keep track of the quantity of a set of products that are bought and sold.  
 Each product must contain a name, and id and the quantity currently in stock.
-## Requirements
+## Basic Requirements
 The application must simulate the following features
 1. **Add** any number of new products to a stock list
 2. **Buy** various quantities of stock products
