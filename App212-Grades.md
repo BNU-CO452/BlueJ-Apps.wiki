@@ -18,10 +18,14 @@ The application must have the following features
 5. Module details can be printed.
 5. A course must consist of four modules.
 7. Four modules can be added to a course.
-6. A percentage mark and grade can be awarded to a student for each module
-8. The details of the course and its four modules can be printed
-9. A average grade can be calculated for a student having completed a course consisting of 4 modules.
-10. Print a student transcript of the course grade and the marks/grades for the four modules.
+8. The student's course and four modules can be printed
+
+## Main Features
+1. A percentage mark and grade can be awarded to a student for each module
+2. The course and its four modules and the marks can be printed.
+3. A grade can be calculated and printed for each mark
+4. An average grade can be calculated for a student having completed 4 modules in a course.
+5. Print a student transcript of the course grade and the marks/grades for the four modules.
 
 Marks are always whole numbers and they can be converted into grades using the following conversion table:-
 
@@ -31,6 +35,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 * Marks 50 - 59  = C
 * Marks 60 - 69  = B
 * Marks 70 - 100 = A
+
 ## Advanced Requirements
 1. Add a list of students to the course class.
 2. Print out an enrolment list for a course.
