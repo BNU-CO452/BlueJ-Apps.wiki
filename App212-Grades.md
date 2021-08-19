@@ -9,7 +9,7 @@ In this first version of the App you can assume that there will only ever be fou
 
 You can use an ArrayList to store 4 modules, or you can simply have four attributes in a Course, one for each of the modules.
 
-## Requirements
+## Basic Requirements
 The application must have the following features
 1. It can create a Student object.
 2. It can create a Course object.
