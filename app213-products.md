@@ -25,7 +25,7 @@ There must also be a class (StockDemo) whose sole purpose is to demonstrate that
 For testing purposes add 10 products, buy 10 products and sell least 10 products from the stock list.  Make sure that errors messages will be displayed if a user tries to sell more of a product than is in stock or if they try to find a product that does not exists.
 
 ## Advanced Requirements
-Add the purchase price and selling price to the product so that it will be possible to calculate the profit/loss on each sale.
+Add a feature so that it possible to automatically re-stock all those products that have fallen below a fixed minimum stock level.  
 
 ## Testing
 ### Stage 1: Testing Product
