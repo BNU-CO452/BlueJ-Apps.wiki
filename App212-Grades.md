@@ -20,7 +20,8 @@ The application must have the following features
 7. Four modules can be added to a course.
 8. The student's course and four modules can be printed
 
-## Main Features
+## Main Requirements
+
 1. A percentage mark and grade can be awarded to a student for each module
 2. The course and its four modules and the marks can be printed.
 3. A grade can be calculated and printed for each mark
