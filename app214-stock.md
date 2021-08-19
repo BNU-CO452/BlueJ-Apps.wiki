@@ -30,18 +30,22 @@ public class Program
 ~~~
 ![Program Heading](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app215-stock/menu.jpg) 
   
-Most methods accesses by the user should include good, clear messages to the user (System.out.println), and any method should print out messages to the user that cover most of the simple mistakes a user could make.  Marks will be deducted for unclear or incomplete messages to the user.
+Most methods accessed by the user should include good, clear messages to the user (System.out.println), and any method should print out messages to the user that cover most of the simple mistakes a user could make.  Marks will be deducted for unclear or incomplete messages to the user.
+
 ### Features Stage 2 - User Menu
+
 The first feature that is required by the user is to be offered a menu of choices.  The user will enter their choice as a word, and in the first instance the menu can just offer the following choices:-
 1. **Add** Product to Product List
 2. **Remove** Product by ID
 2. **Print** all the products 
 3. **Quit** the application
+
 ### Features Stage 3 - Additional Features
+
 Once the basic menu is working then extend the menu to offer the following additional features.  
 You may want to use the **StockDemo** class to add more products to the stock to make testing easier.
 1. **Remove** a product from stock list
-2. **Deliver** a quantity of product (between 1 and 10)
+2. **Buy** a quantity of product (between 1 and 10)
 3. **Sell** a quantity of product (between 1 and 10)
 4. **Print** all the products in stock
 5. **Search** and print a list of products based on part of the product name
@@ -54,6 +58,7 @@ You may want to use the **StockDemo** class to add more products to the stock to
 ![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
 
 ### UML: Class Diagram (10 marks)
+
 #### Visual Paradigm
 Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that can generate code from diagrams and diagrams from code.  Only the Standard Edition and above can create a class diagram from java code.  So you can use that by downloading and installing the 1 month free trial edition or use the Enterprise Edition from BucksAnywhere.   
 
@@ -65,7 +70,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 ## Testing
 
 ### Black Box Testing (10 marks)
+
 *The student must complete the following black box tests.  The actual product name and id can be changed*
+
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Print products | "print" | 10 Products printed |  | |
@@ -74,7 +81,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 04 | Add Product | "add", existing ID | Error Message |  | |
 | 05 | Remove Product | "remove", existing ID | Product Removed |  | |
 | 06 | Remove Product | "remove", non-existing ID | Error Message |  | |
-| 07 | Deliver Product | "deliver", amount = 4 | Stock increased by 4 |  | |
+| 07 | Buy Product | "buy", amount = 4 | Stock increased by 4 |  | |
 | 08 | Sell Product | "sell", amount = 4 | Stock decreased by 4 |  | |
 | 09 | Search Products | "search", product = "xxx" | Products that match "xxx" |  | |
 | 10 | Low stock Products | "low stock", quantity = 1 | List of low stock products |  | |
