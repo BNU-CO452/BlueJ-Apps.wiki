@@ -32,7 +32,7 @@ public class Program
   
 Most methods accessed by the user should include good, clear messages to the user (System.out.println), and any method should print out messages to the user that cover most of the simple mistakes a user could make.  Marks will be deducted for unclear or incomplete messages to the user.
 
-### Features Stage 2 - User Menu
+### Basic Requirements - User Menu
 
 The first feature that is required by the user is to be offered a menu of choices.  The user will enter their choice as a word, and in the first instance the menu can just offer the following choices:-
 1. **Add** Product to Product List
@@ -40,7 +40,7 @@ The first feature that is required by the user is to be offered a menu of choice
 2. **Print** all the products 
 3. **Quit** the application
 
-### Features Stage 3 - Additional Features
+### Main Requirements
 
 Once the basic menu is working then extend the menu to offer the following additional features.  
 You may want to use the **StockDemo** class to add more products to the stock to make testing easier.
@@ -50,8 +50,10 @@ You may want to use the **StockDemo** class to add more products to the stock to
 4. **Print** all the products in stock
 5. **Search** and print a list of products based on part of the product name
 6. **Low Stock** print a list of products whose stock levels are low (between 1 and 5)
-7. **Re-Stock** Re-stock all the low stock items up to a set minimum level (between 1 and 10)
 8. **Quit** the application     
+
+### Advanced Requirements
+1. **Re-Stock** Re-stock all the low stock items up to a set minimum level
 
 ## Program Design
 ### UML: Use Case Diagram
