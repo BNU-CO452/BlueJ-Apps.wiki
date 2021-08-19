@@ -10,7 +10,7 @@ The application must simulate the following features
 2. **Buy** various quantities of stock products
 3. **Sell** various quantities of products from stock
 4. **Print** a list of all products and their stock levels   
-5. Demonstrate Adding 10 new products.
+5. **Demonstrate** Adding and printing 10 new products.
 
 ## Main Requirements
 
