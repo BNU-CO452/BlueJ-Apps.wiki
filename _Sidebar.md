@@ -1,12 +1,12 @@
 ### CO452 Module Index
 [Module Scheme](https://github.com/BNU-CO452/BlueJ-Apps/wiki)   
-## Apps Requirements
-[App01: Lab Class](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01-LabClass)   
-[App02: Ticket Machine](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App02-TicketMachine)   
-[App03: Student Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App03-StudentGrades)   
-[App04: Product Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04-Products)   
-[App05: Product Stock App](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App05-Stock-App)  
-[App06: Zuul Game](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App06-Zuul-Game)  
+## 2021 Apps Requirements
+[App21-01-Enrolments](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-211)     
+[App21-02-Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App212-Grades)     
+[App21-03-Products](https://github.com/BNU-CO452/BlueJ-Apps/wiki/app213-products)     
+[App21-04-Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/app214-stock)    
+[App21-05-Songs]()      
+[App21-06-Zuul](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App21-06-Zuul)  
 ### Resources
 [MTA Exams](https://github.com/BNU-CO452/BlueJ-Apps/wiki/MTA-Exams)     
 [Java SDK](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Java-SDK)      
@@ -24,12 +24,12 @@
 [Agile Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Agile-Marking)   
 [Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Marking-Testing)  
 [Quality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Marking-Quality)   
-## Alternative Apps
-[App21-01-Enrolments](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-211)     
-[App21-02-Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App212-Grades)     
-[App21-03-Products](https://github.com/BNU-CO452/BlueJ-Apps/wiki/app213-products)     
-[App21-04-Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/app214-stock)    
-[App21-05-Songs]()      
-[App21-06-Zuul](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App21-06-Zuul)  
-[App-21-X Tickets](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-21X)     
+## 2020-2021 Apps
+[App01: Lab Class](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01-LabClass)   
+[App02: Ticket Machine](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App02-TicketMachine)   
+[App03: Student Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App03-StudentGrades)   
+[App04: Product Stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App04-Products)   
+[App05: Product Stock App](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App05-Stock-App)  
+[App06: Zuul Game](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App06-Zuul-Game)  
+[App20-02 Tickets](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-21X)     
  
