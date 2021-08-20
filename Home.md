@@ -14,7 +14,7 @@ The core text book for module CO452 is - Barnes, D. and Kolling, M. (2017).
 | 04 | 18 Oct | Iteration: for, for-each, while + ArrayLists |  |  |
 | 05 | 25 Oct | app21-02 Workshop | | |
 | 06 | 01 Nov | Collections: Another list? | app21-03-products | **app21-02-grades** |
-| 07 | 08 Nov | app21-03 Workshop | | |
+| 07 | 08 Nov | app21-03-products Workshop | | |
 | 08 | 15 Nov | Main, User Interfaces and Input | app21-04-stock | **app21-03-products** |
 | 09 | 22 Nov | Arrays? Helpers? + app21-04 Workshop | |  |
 | 10 | 29 Nov | app21-05-songs | | **app21-04-stock** |
