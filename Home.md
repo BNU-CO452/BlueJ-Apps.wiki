@@ -8,19 +8,19 @@ The core text book for module CO452 is - Barnes, D. and Kolling, M. (2017).
 
 | Week | Begin | Subject | App Start | Deadline |
 | :---: | :---: | ---- | ---- | ---- |
-| 01 | 27 Sep | Classes and Objects part 1: Variables, Constants, Methods, Parameters, Output | app211-enrollments | |
+| 01 | 27 Sep | Classes and Objects part 1: Variables, Constants, Methods, Parameters, Output | app21-01-enrollments | |
 | 02 | 04 Oct | Classes and Objects part 2: Extending last week with more methods? |  | |
-| 03 | 11 Oct | Selection: if and switch, Enumerations | app212-grades | **app211-enrollments** |
+| 03 | 11 Oct | Selection: if and switch, Enumerations | app21-02-grades | **app21-01-enrollments** |
 | 04 | 18 Oct | Iteration: for, for-each, while + ArrayLists |  |  |
-| 05 | 25 Oct | app212 Workshop | | |
-| 06 | 01 Nov | Collections: Another list? | app213-products | **app212-grades** |
-| 07 | 08 Nov | app213 Workshop | | |
-| 08 | 15 Nov | Main, User Interfaces and Input | app214-stock | **app213-products** |
-| 09 | 22 Nov | Arrays? Helpers? + app214 Workshop | |  |
-| 10 | 29 Nov | app91-songs? | | **app214-stock** |
-| 11 | 06 Dec | Introduction to Zuul Game | app215-zuul | |
-| 12 | 13 Dec | app215 Workshop | | |
+| 05 | 25 Oct | app21-02 Workshop | | |
+| 06 | 01 Nov | Collections: Another list? | app21-03-products | **app21-02-grades** |
+| 07 | 08 Nov | app21-03 Workshop | | |
+| 08 | 15 Nov | Main, User Interfaces and Input | app21-04-stock | **app21-03-products** |
+| 09 | 22 Nov | Arrays? Helpers? + app21-04 Workshop | |  |
+| 10 | 29 Nov | app21-05-songs | | **app21-04-stock** |
+| 11 | 06 Dec | Introduction to Zuul Game | app21-06-zuul | |
+| 12 | 13 Dec | app21-06 Workshop | | |
 | 3  | Weeks | **CHRISTMAS VACATION** | | |
-| 13 | 10 Jan | app215 Workshop | | |
-| 14 | 17 Jan | Game Demonstration |   | **app215-zuul** | 
-| 15 | 24 Jan | Game Demonstration |   | **app215-zuul** |      
+| 13 | 10 Jan | app21-06 Workshop | | |
+| 14 | 17 Jan | Game Demonstration |   | **app21-06-zuul** | 
+| 15 | 24 Jan | Game Demonstration |   | **app21-06-zuul** |      
