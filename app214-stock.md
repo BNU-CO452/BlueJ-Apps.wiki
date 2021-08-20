@@ -47,7 +47,8 @@ The first feature that is required by the user is to be offered a menu of choice
 
 Once the basic menu is working then extend the menu to offer the following additional features.  
 You may want to use the **StockDemo** class to add more products to the stock to make testing easier.
-1. **Remove** a product from stock list
+
+1. **Remove** find a product by id and remove it from stock list.
 2. **Buy** a quantity of product (between 1 and 10)
 3. **Sell** a quantity of product (between 1 and 10)
 4. **Print** all the products in stock
