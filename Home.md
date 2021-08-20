@@ -1,7 +1,4 @@
 # CO452 Module Scheme 2021
-[Link to CO452 Final Survey 2020](https://docs.google.com/forms/d/e/1FAIpQLSfr0Jv9XHoohBihFW8lFeGGy-zPwosr5LtoM2ZYTU0Na-DKJw/viewform)    
-[Link to CO453 Repository Semester 2 2021](https://github.com/BNU-CO453/ConsoleApps15)    
-[Link to CO452 Final Survey Responses 2020](https://docs.google.com/forms/d/1wwX9fzWKZk0oJRyH2qxlOrWnTc8Th502XVr-9KgvpZs/viewanalytics)    
 
 The core text book for module CO452 is - Barnes, D. and Kolling, M. (2017).    
 *Objects-first in BlueJ: A Practical Introduction to Java*, 6th ed. Pearson 
