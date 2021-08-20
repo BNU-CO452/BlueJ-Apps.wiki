@@ -10,7 +10,6 @@
 ### Resources
 [MTA Exams](https://github.com/BNU-CO452/BlueJ-Apps/wiki/MTA-Exams)     
 [Java SDK](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Java-SDK)      
-[Survey Evaluation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Evaluation)     
 [BlueJ Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Issues)     
 [Git and GitHub](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Git-and-GitHub)    
 [Online Lessons](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Online-Lessons)   
@@ -24,6 +23,9 @@
 [Agile Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Agile-Marking)   
 [Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Marking-Testing)  
 [Quality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Marking-Quality)   
+## Surveys 2020
+[Survey Results](https://docs.google.com/forms/d/1wwX9fzWKZk0oJRyH2qxlOrWnTc8Th502XVr-9KgvpZs/viewanalytics)    
+[Survey Evaluation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Evaluation)       
 ## 2020-2021 Apps
 [App01: Lab Class](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App01-LabClass)   
 [App02: Ticket Machine](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App02-TicketMachine)   
