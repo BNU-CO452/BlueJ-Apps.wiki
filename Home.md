@@ -1,6 +1,6 @@
 # CO452 Module Scheme 2021
 
-The core text book for module CO452 is - Barnes, D. and Kolling, M. (2017).    
+The core text book for module CO452 is - Barnes, D. and Kolling, M. (2017),    
 *Objects-first in BlueJ: A Practical Introduction to Java*, 6th ed. Pearson 
 
 | Week | Begin | Subject | App Start | Deadline |
