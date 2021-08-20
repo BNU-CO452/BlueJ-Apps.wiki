@@ -87,7 +87,7 @@ You can request your tutor to mark your work in a lesson or by email, then your 
 
 As you are just starting to program and will not understand all these issues, they will be phased in gradually.  So in App01, only the Naming issues will be applied as shown below:-
 
-1. App211: Commenting only
-2. App212: Commenting and Naming
-3. App213: Commenting, Naming and Layout
-4. App214 - App215: All Issues
+1. App21-01: Commenting only
+2. App21-02: Commenting and Naming
+3. App21-03: Commenting, Naming and Layout
+4. App21-04 & App21-05: All Issues
