@@ -8,13 +8,13 @@
 [App21-05-Songs]()      
 [App21-06-Zuul](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App21-06-Zuul)  
 ## Videos
-[Pre-lesson Videos]()
-[Online Lessons](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Online-Lessons)   
+[Pre-lesson Videos]()     
+[Recorded Lessons](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Online-Lessons)   
 ## Resources
 [Git and GitHub](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Git-and-GitHub)    
 [Example Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Student-Home-Page)     
 [Wiki Documentation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Wiki-Documentation)    
-[BSc Awards](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BSc-Awards)
+[BSc Awards](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BSc-Awards)     
 [BlueJ Extensions](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Extensions)  
 [BlueJ Issues](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Issues)     
 [Java SDK](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Java-SDK)      
