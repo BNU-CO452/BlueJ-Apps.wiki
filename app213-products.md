@@ -24,7 +24,11 @@ The application must simulate the following features
 
 The program must use an **ArrayList<Product>** so that there is no limit to how many products can be added to stock.
 There must also be a class (StockDemo) whose sole purpose is to demonstrate that the application can meet these requirements.  
-For testing purposes add 10 products, buy 10 products and sell least 10 products from the stock list.  Make sure that errors messages will be displayed if a user tries to sell more of a product than is in stock or if they try to find a product that does not exists.
+
+For testing purposes add 10 products, buy 10 products and sell least 10 products from the stock list.  
+Personalise the products the product list so that it is unique to you, and change the stock list heading so it has your name in it.
+
+Make sure that errors messages will be displayed if a user tries to sell more of a product than is in stock or if they try to find a product that does not exists.
 
 ## Advanced Requirements
 Add a feature so that it possible to automatically re-stock all those products that have fallen below a fixed minimum stock level.  
