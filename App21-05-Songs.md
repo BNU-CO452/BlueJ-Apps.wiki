@@ -1,5 +1,6 @@
 # App21-05-Songs Time-Constrained
 ## Conditions
-You may use any books or any internet resource you like to assist you in completing the following application.  You must not however talk to anyone other than the tutor until you have completed the application.  
+You have 3 hours to complete this application.  You may use any books or any internet resource you like to assist you in completing the application.  You may copy code from any other application that you think is similar (App21-4-Stock).  You must not however talk to anyone other than the tutor until you have completed the application.  
+
 If you get stuck, you may ask the tutor for no more than 5 minutes help which will cost you a 5% reduction in your final mark.
 
