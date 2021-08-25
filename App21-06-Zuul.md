@@ -34,7 +34,10 @@ The game prototype must include the following new features:-
 
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a class diagram of their completed game* 
-The design must be an extension of this basic design.   
+
+The design must be an extension of this basic design which is based on the [Command Design Pattern](https://refactoring.guru/design-patterns/command).
+Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) and is responsible for executing that command.
+
 ![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App21-06%20Classes.jpg)
 
 *The student should include a more detailed Class Diagram *
