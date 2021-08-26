@@ -1,4 +1,7 @@
 # Gaining a BSc Award
+[Course Structure and Regulations](https://www.bucks.ac.uk/current-students/registry-helpdesk-and-academic-advice/course-structure-and-regulations)     
+[Academic Assessment Regulations](https://www.bucks.ac.uk/sites/default/files/2021-07/academic-assessment-regulations.pdf)
+
 ## Course Length
 It normally takes 3 or 4 years full time to complete a course and be awarded a BSc qualification.  Each year is at a higher level, normally starting at Level 4 in the first year and finishing at level 6 in the final year.
 ## Modules
