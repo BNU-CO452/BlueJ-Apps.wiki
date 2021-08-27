@@ -11,6 +11,7 @@ Any mark awarded by a tutor, must be confirmed at the end of the year by an Exam
 
 Each module completed awards credits to the student for that course, typically most modules are worth 15 credits, and a student needs 360 credits in total to be awarded a BSc (Hons) degree.  Some modules are worth 30 credits, in particular a third year project.
 
+![Computing Modules](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/ComputingModules.jpg)
 ## Marks and Grades
 ![Marks](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/marks%20and%20grades.jpg)
 
