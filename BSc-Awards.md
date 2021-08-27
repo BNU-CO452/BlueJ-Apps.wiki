@@ -10,3 +10,11 @@ Each course (or Programme) consists of a set of defined modules that can be comp
 Any mark awarded by a tutor, must be confirmed at the end of the year by an Exam Board.
 
 Each module completed awards credits to the student for that course, typically most modules are worth 15 credits, and a student needs 360 credits in total to be awarded a BSc (Hons) degree.  Some modules are worth 30 credits, in particular a third year project.
+
+## Marks and Grades
+![Marks](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/marks%20and%20grades.jpg)
+
+In App02, marks will be integer values, and a 0 mark will indicate that the student has not submitted any work yet.
+The Grades enumeration is used to link a maximum mark with the appropriate grade
+![Grades Enum]()
+
