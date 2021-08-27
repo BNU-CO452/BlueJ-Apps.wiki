@@ -14,7 +14,8 @@ Each module completed awards credits to the student for that course, typically m
 ## Marks and Grades
 ![Marks](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/marks%20and%20grades.jpg)
 
-In App02, marks will be integer values, and a 0 mark will indicate that the student has not submitted any work yet.
-The Grades enumeration is used to link a maximum mark with the appropriate grade
+In App02, marks will be integer values, and a zero (0) mark will indicate that the student has not submitted any work yet.
+The Grades enumeration is used to link a maximum mark with the appropriate grade.
+
 ![Grades Enum](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/GradesEnum.jpg)
 
