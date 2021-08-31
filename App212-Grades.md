@@ -40,8 +40,11 @@ Marks are always whole numbers and they can be converted into grades using the f
 ## Advanced Requirements
 1. Add a list of students to the course class.
 2. Print out an enrolment list for a course.
+
 ## Design
+* To be replaced by the student *
 ![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-03.jpg)
+
 ## Testing Stage 1
 
 The following tests should be carried out first without any coding:-
@@ -58,16 +61,18 @@ The following tests should be carried out first without any coding:-
 9. Print out the Transcript.
 
 ## Testing Stage 2
-You will see that there are no grades, and no module details or marks are printed.  Code needs to be added to:-
+You will see that the Student class cannot print out grades, module details or marks.  
+
+Code needs to be added to:-
 
 1. Add four modules to a course.
 2. Print out the course with four modules
-3. Award test marks for all four modules
+3. Award test marks for all four modules in the Student class
 4. Print out the Student Transcript with four module marks
 5. Convert a mark into a grade (in the course class)
 6. Print out the Student Transcript with four grades.
-7. Calculate an average mark and grade for the course.
-8. Print out the average mark and grade in the transcript.
+7. Calculate an average mark and grade for the Student's course.
+8. Print out the average mark and grade in the Student transcript.
 
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
