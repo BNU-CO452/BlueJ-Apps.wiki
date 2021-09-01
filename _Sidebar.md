@@ -22,7 +22,7 @@
 [Coding Principals](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Programming-Principles)    
 [MTA Exams](https://github.com/BNU-CO452/BlueJ-Apps/wiki/MTA-Exams)     
 ### Module Marking
-[Plagiarism](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Plagiarism)
+[Plagiarism](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Plagiarism)      
 [Agile Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Agile-Marking)   
 [Testing Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Marking-Testing)  
 [Quality Marking](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Marking-Quality)   
