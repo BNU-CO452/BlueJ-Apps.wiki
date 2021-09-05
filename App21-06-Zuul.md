@@ -23,6 +23,7 @@ The game prototype must include the following new features:-
 5. A clear single objective with a way of winning the game, and losing the game.
 
 ## Example Zuul Locations
+*Replaced by a simple diagram showing how all the locations connect*
 ![Zuul Starting Locations](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
 
 ## Software Design
