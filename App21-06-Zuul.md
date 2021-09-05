@@ -14,13 +14,15 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 
 ## User Requirements
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
-For this purpose you game should contain a minimum of 8 locations for individual programmers,  12 locations for a team of two and 16 locations for a team of 3.  
+For this purpose you game should contain a minimum of 8 locations.  
 The game prototype must include the following new features:-
-1. Add a Player object with status such as energy level and a score.
-2. A set of Items that the player can pick up and use (minimum of 3 individually, 5 teams of 2, 7 teams of 3)
-3. A Map object that contains a set of interconnected locations
-4. An increased set of recognised commands (minimum of 2 individually, 4 teams of 2/3.)
+1. Add a Player object with status including 2 attributes such as energy level and a score.
+2. A set of Items that the player can pick up and use (minimum of 4)
+3. A Map object that contains a set of at least 8 interconnected locations
+4. An increased set of recognised commands (minimum of 2 additional commands)
 5. A clear single objective with a way of winning the game, and losing the game.
+
+Students can work in teams of 2 for this application.
 
 ## Example Zuul Locations
 *Replaced by a simple diagram showing how all the locations connect*
@@ -51,8 +53,10 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 | 02 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 ## Game Walkthroughs (Testing 40% of total)
-*To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
+
+*To test the game the student must produce one example walkthrough of playing the game such as the one shown below, and demonstrate a walkthrough live.
 These walkthroughs should include*
+
 1. Going into each of the rooms
 2. Winning the game
 3. Loosing the game
