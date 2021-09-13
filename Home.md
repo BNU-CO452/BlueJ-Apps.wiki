@@ -3,7 +3,7 @@
 The core text book for module CO452 is - Barnes, D. and Kolling, M. (2017),    
 *Objects-first in BlueJ: A Practical Introduction to Java*, 6th ed. Pearson 
 
-Please see specific assessment criteria in [BNU Code Marking System](http://www.valerianweb.com/bnucms)
+Please see [CO452 Introduction](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/docs/Week1-Introduction.pdf) and specific Assessment Criteria in [BNU Code Marking System](http://www.valerianweb.com/bnucms)
 
 | Week | Begin | Subject | App Start | Deadline |
 | :---: | :---: | ---- | ---- | ---- |
