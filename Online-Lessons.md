@@ -67,6 +67,22 @@ If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no is
 [App01 LabClass Help](https://web.microsoftstream.com/video/c633c646-9736-486b-b0d0-825aee929668)   
 [App02 TicketMachine and App03 Student Grades Help](https://youtu.be/89blzb9vvf4)    
 
+## Recorded Lessons from January 2021
+[Week 1: Introduction to the module and App01 LabClass - Fri 15th Jan Online Lesson](https://www.youtube.com/watch?v=EuhmIacZsdA&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=1).  
+  [Week 2: Quiz on Chapter 1 and Workshop on App01 LabClass - Fri 22nd Jan Online Lesson](https://www.youtube.com/watch?v=iQ5pdFNM6HE&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=2).  
+[Week 3: Marking App01 and Quiz on Chapter 2 - Fri 29th Jan Online Lesson](https://www.youtube.com/watch?v=ybtq_yYAneU&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=3).  
+  [Week 4: Quiz on Chapter 1 & 2 and Workshop - Fri 5th Feb Online Lesson](https://www.youtube.com/watch?v=o_YOgOPouE8&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=4).  
+  [Week 5: Marking App02 and Introduction to App03 - Fri 12th Feb Online Lessson](https://www.youtube.com/watch?v=GxcvblnbBog&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=5).  
+  [Week 6: Workshop on App03 StudentGrades - Fri 19th Feb Online Lesson](https://www.youtube.com/watch?v=ful1e2a_SDE&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=6).    
+  [Week 7: Marking App03 and Introduction to App04 - Fri 26th Feb Online Lesson](https://www.youtube.com/watch?v=eEuG8kVZUS8&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=7).  
+  [Week 8: Workshop on App04 StockControl - Fri 5th Mar Online Lesson](https://www.youtube.com/watch?v=x3xivo0DzJY&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=8).  
+  [Week 9: Marking App04 - Fri 12th Mar Online Lesson](https://www.youtube.com/watch?v=zI9hAolxy5Q&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=9).  
+  [Week 10: Introduction to App05 and Wiki page documentation](https://www.youtube.com/watch?v=IDhZOgXWv-A&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=10).  
+  [Week 11: Quiz/Revision on main concepts and reminder of how to get started with App05](https://www.youtube.com/watch?v=j5s3T0EtoEw&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=11)  
+      
+  [YouTube playlist of Nick's Jan 2021 online sessions](https://www.youtube.com/playlist?list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud)
+
+
 ## Week 15 Game Walkthroughs
 | Lesson | Student |
 | ---- | ---- |
