@@ -1,7 +1,6 @@
 # Pre-Lesson Videos
 [BlueJ Chapter 1: Classes & Objects](https://www.youtube.com/watch?v=VXsKhXKbfcw&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=3&ab_channel=NicholasDay).
 
-
   [Lecture 1: Classes, Objects, Methods, Variables, Output](https://www.youtube.com/watch?v=rIJyB7AJRAE&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=1)
 
 How to create objects, and use their methods with and without parameters of differing data types.
