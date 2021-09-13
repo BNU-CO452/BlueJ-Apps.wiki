@@ -7,9 +7,9 @@ Please see [CO452 Introduction](https://github.com/BNU-CO452/BlueJ-Apps/blob/mas
 
 | Week | Begin | Lecture Subject | Slides | App Start | Deadline |
 | :---: | :---: | ---- | ---- | ---- | ---- |
-| 01 | 27 Sep | [Classes, Objects, Variables, Methods and Output](https://www.youtube.com/watch?v=rIJyB7AJRAE&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y)| [Slides 01](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/docs/Lecture%201%20Slides.pdf)| [app21-01-enrollments](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-211) |  |
+| 01 | 27 Sep | [Classes, Objects, Variables, Methods and Output](https://www.youtube.com/watch?v=rIJyB7AJRAE&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y)| [Slides 01](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/docs/Lecture%201%20Slides.pdf)| [app21-01 Enrollments](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-211) |  |
 | 02 | 04 Oct | How to analyse requirements? |  | | |
-| 03 | 11 Oct | Selection: if and switch, Enumerations |  | app21-02-grades | **app21-01-enrollments** |
+| 03 | 11 Oct | Selection: if and switch, Enumerations |  | app21-02 Grades | **app21-01 Enrollments** |
 | 04 | 18 Oct | Iteration: for, for-each, while + ArrayLists |  |  |
 | 05 | 25 Oct | app21-02-grades Workshop | | |
 | 06 | 01 Nov | Collections: Another list? | app21-03-products | **app21-02-grades** |
