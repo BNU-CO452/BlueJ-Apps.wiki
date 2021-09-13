@@ -7,4 +7,4 @@ How to create objects, and use their methods with and without parameters of diff
 
 | Week | Lecture Subject | Slides |
 | :---: | ---- | ---- |
-| 01 | [Lecture 1: Classes, Objects, Methods, Variables, Output](https://www.youtube.com/watch?|[Slides 01](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/docs/Lecture%201%20Slides.pdf)|  
+| 01 | [Lecture 1: Classes, Objects, Methods, Variables, Output](https://www.youtube.com/watch?)|[Slides 01](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/docs/Lecture%201%20Slides.pdf)|  
