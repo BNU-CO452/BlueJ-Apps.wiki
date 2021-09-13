@@ -5,7 +5,7 @@ The core text book for module CO452 is - Barnes, D. and Kolling, M. (2017),
 
 | Week | Begin | Subject | App Start | Deadline |
 | :---: | :---: | ---- | ---- | ---- |
-| 01 | 27 Sep | [Classes and Objects, Variables and Methods](https://www.youtube.com/watch?v=rIJyB7AJRAE&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y) | app21-01-enrollments | |
+| 01 | 27 Sep | [Classes, Objects, Variables, Methods and Output](https://www.youtube.com/watch?v=rIJyB7AJRAE&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y) | app21-01-enrollments | |
 | 02 | 04 Oct | How to analyse requirements? |  | |
 | 03 | 11 Oct | Selection: if and switch, Enumerations | app21-02-grades | **app21-01-enrollments** |
 | 04 | 18 Oct | Iteration: for, for-each, while + ArrayLists |  |  |
