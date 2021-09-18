@@ -8,7 +8,7 @@ Please see [CO452 Introduction](https://github.com/BNU-CO452/BlueJ-Apps/blob/mas
 | Week | Begin | Lecture Subject | App Start | Deadline |
 | :---: | :---: | ---- | ---- | ---- |
 | 01 | 27 Sep | [Classes, Objects, Variables, Methods and Output](https://www.youtube.com/watch?v=rIJyB7AJRAE&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y)|  [app21-01 Enrollments](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-211) |  |
-| 02 | 04 Oct | How to analyse requirements? | | |
+| 02 | 04 Oct | [Problem Solving and Requirements Analysis](https://www.youtube.com/watch?v=hTEyLy3bK3g&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=3) | | |
 | 03 | 11 Oct | Selection: if and switch, Enumerations | app21-02 Grades | **app21-01 Enrollments** |
 | 04 | 18 Oct | Iteration: for, for-each, while + ArrayLists |  |  |
 | 05 | 25 Oct | app21-02-grades Workshop | | |
