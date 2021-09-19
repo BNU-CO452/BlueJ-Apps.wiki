@@ -8,4 +8,4 @@ How to create objects, and use their methods with and without parameters of diff
 | Week | Lecture Subject | Slides |
 | :---: | ---- | ---- |
 | 01 | [Lecture 1: Classes, Objects, Methods, Variables, Output](https://www.youtube.com/watch?v=rIJyB7AJRAE&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y)|[Slides 01](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/docs/Lecture%201%20Slides.pdf)| 
-| 02 | [How to analyse user requirements](https://www.youtube.com/watch?v=L3ixpO6yxG0&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=5) | Slides 02 | 
+| 02 | [Lecture 2: How to analyse user requirements](https://www.youtube.com/watch?v=L3ixpO6yxG0&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=5) | Slides 02 | 
