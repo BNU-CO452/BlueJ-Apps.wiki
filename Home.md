@@ -13,9 +13,9 @@ Please see [CO452 Introduction](https://github.com/BNU-CO452/BlueJ-Apps/blob/mas
 | 02 | 04 Oct | [How to analyse user requirements](https://www.youtube.com/watch?v=L3ixpO6yxG0&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=4) | | |
 | 03 | 11 Oct | Selection: if and switch, Enumerations | app21-02 Grades | **app21-01 Enrollments** |
 | 04 | 18 Oct | Iteration: for, for-each, while, do while |  |  |
-| 05 | 25 Oct | Collections: ArrayList and Generics + app21-02-grades Workshop | | |
+| 05 | 25 Oct | Collections: ArrayList and Generics | | |
 | 06 | 01 Nov | Strings and Arrays | app21-03-products | **app21-02-grades** |
-| 07 | 08 Nov | UML Diagrams + app21-03-grades | | |
+| 07 | 08 Nov | UML Diagrams | | |
 | 08 | 15 Nov | Main, User Interfaces and Input | app21-04-stock | **app21-03-products** |
 | 09 | 22 Nov | app21-04 Workshop | |  |
 | 10 | 29 Nov | app21-05-songs | | **app21-04-stock** |
