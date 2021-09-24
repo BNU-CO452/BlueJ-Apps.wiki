@@ -12,14 +12,14 @@ Please see [CO452 Introduction](https://github.com/BNU-CO452/BlueJ-Apps/blob/mas
 | 01 | 27 Sep | [Classes, Objects, Variables, Methods and Output](https://www.youtube.com/watch?v=rIJyB7AJRAE&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y)|  [app21-01 Enrollments](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-211) |  |
 | 02 | 04 Oct | [How to analyse user requirements](https://www.youtube.com/watch?v=L3ixpO6yxG0&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=4) | | |
 | 03 | 11 Oct | Selection: if and switch, Enumerations | app21-02 Grades | **app21-01 Enrollments** |
-| 04 | 18 Oct | Iteration: for, for-each, while + ArrayLists |  |  |
-| 05 | 25 Oct | app21-02-grades Workshop | | |
-| 06 | 01 Nov | Collections: Another list? | app21-03-products | **app21-02-grades** |
-| 07 | 08 Nov | String lecture + app21-03-grades | | |
+| 04 | 18 Oct | Iteration: for, for-each, while, ArrayLists |  |  |
+| 05 | 25 Oct | Collections: HashMap and Generics + app21-02-grades | | |
+| 06 | 01 Nov | Strings and Arrays | app21-03-products | **app21-02-grades** |
+| 07 | 08 Nov | UML Diagrams + app21-03-grades | | |
 | 08 | 15 Nov | Main, User Interfaces and Input | app21-04-stock | **app21-03-products** |
-| 09 | 22 Nov | Arrays? Helpers? + app21-04 Workshop | |  |
+| 09 | 22 Nov | app21-04 Workshop | |  |
 | 10 | 29 Nov | app21-05-songs | | **app21-04-stock** |
-| 11 | 06 Dec | Introduction to Zuul Game | app21-06-zuul | |
+| 11 | 06 Dec | Introduction to Zuul Game and Design Patterns | app21-06-zuul | |
 | 12 | 13 Dec | app21-06 Workshop | | |
 | 3  | Weeks | **CHRISTMAS VACATION** | | |
 | 13 | 10 Jan | app21-06 Workshop | | |
