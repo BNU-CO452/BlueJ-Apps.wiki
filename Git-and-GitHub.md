@@ -1,4 +1,7 @@
 # How to Use Git and GitHub
+## GitHub Desktop
+GitHub Desktop is the recommended way of using Git without having to use the command line.  There are however many other ways of using Git, including using it directly with command line actions.    
+[Short Video on using GitHub Desktop](https://www.youtube.com/watch?v=77W2JSL7-r8&ab_channel=CodeInsights)
 ## Git and GitHub for Poets (10 minute videos)
 The following 4 short videos (10 mins each) explain the basic concepts of creating branches and pull requests, which is something you may want to do as part of a team editing App06 Zuul Game.    
 
