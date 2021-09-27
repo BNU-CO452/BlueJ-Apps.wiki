@@ -5,7 +5,7 @@
 | :---: | ---- | ---- |
 | 01 | [Lecture 1: Classes, Objects, Methods, Variables, Output](https://www.youtube.com/watch?v=rIJyB7AJRAE&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y).   |[Slides 01](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/docs/Lecture%201%20Slides.pdf)| 
 | 02 | [Lecture 2: How to analyse user requirements](https://www.youtube.com/watch?v=L3ixpO6yxG0&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=5) | [Slides 02](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/docs/Lecture%202%20Slides.pdf) | 
-| 03 | [Lecture 3: Selection and Enumerate types](https://www.youtube.com/watch?v=IM-gCnZkark&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=4) | [Slides 03](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/docs/Lecture%203%20Slides.pdf) |
+| 03 | [Lecture 3: Selection and Enumerate types]() | [Slides 03](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/docs/Lecture%203%20Slides.pdf) |
 | 04 | Lecture 4: Iteration | Slides 04 |
 
 [BlueJ Chapter 1: Classes & Objects](https://www.youtube.com/watch?v=VXsKhXKbfcw&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=3&ab_channel=NicholasDay) 
