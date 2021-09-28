@@ -1,5 +1,5 @@
 # How to Use Git and GitHub
-##
+## GitHub
 [Video: What is GitHub](https://www.youtube.com/watch?v=w3jLJU7DT5E&ab_channel=GitHub)
 
 ## GitHub Desktop
