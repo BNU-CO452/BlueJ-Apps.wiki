@@ -1,6 +1,7 @@
 # CO452 Module Scheme 2021
 
-[GitHub Classroom](https://classroom.github.com/a/N_w1kaz0)    
+[GitHub Classroom Fundamentals](https://classroom.github.com/a/N_w1kaz0)   
+[GitHub Classroom BlueJApps](https://classroom.github.com/a/NXVfbIGM) 
 
 [Sep 2021 - Survey on Face-to-Face teaching versus Online](https://forms.gle/RRugMMjdpzazEYXA9)
 
