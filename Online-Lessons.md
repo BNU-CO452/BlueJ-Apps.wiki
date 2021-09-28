@@ -1,9 +1,9 @@
 # CO452 Recordings Archive
 
 ## Recordings from September 2021 
-[Week 1: Introduction to the Module](https://www.youtube.com/watch?v=msXj_SXRajI&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=1)
-[Week 1: Introduction to GitHub](https://www.youtube.com/watch?v=w3jLJU7DT5E&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=2)
-[Week 1: BlueJ Practical - Shapes](https://www.youtube.com/watch?v=oRbObS2iFmA&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=3)
+[Week 1: Introduction to the Module](https://www.youtube.com/watch?v=msXj_SXRajI&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=1).
+  [Week 1: Introduction to GitHub](https://www.youtube.com/watch?v=w3jLJU7DT5E&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=2).  
+  [Week 1: BlueJ Practical - Shapes](https://www.youtube.com/watch?v=oRbObS2iFmA&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=3)
 
 ## Recorded Lessons from January 2021 (Nick)
 [Week 1: Introduction to the module and App01 LabClass - Fri 15th Jan Online Lesson](https://www.youtube.com/watch?v=EuhmIacZsdA&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=1).  
