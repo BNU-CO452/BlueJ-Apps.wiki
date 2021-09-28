@@ -1,9 +1,9 @@
 # CO452 Recordings Archive
 
 ## Recordings from September 2021 
-[Week 1: Introduction to the Module](https://www.youtube.com/watch?v=msXj_SXRajI&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=1).
+[Week 1: Introduction to the Module](https://www.youtube.com/watch?v=msXj_SXRajI&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=1).  
   [Week 1: Introduction to GitHub](https://www.youtube.com/watch?v=w3jLJU7DT5E&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=2).  
-  [Week 1: BlueJ Practical - Shapes](https://www.youtube.com/watch?v=oRbObS2iFmA&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=3)
+  [Week 1: BlueJ Practical - Shapes](https://www.youtube.com/watch?v=oRbObS2iFmA&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=3).
 
 ## Recorded Lessons from January 2021 (Nick)
 [Week 1: Introduction to the module and App01 LabClass - Fri 15th Jan Online Lesson](https://www.youtube.com/watch?v=EuhmIacZsdA&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=1).  
@@ -58,15 +58,6 @@
 [Week 11: App06 Map/Player/Items Fri Lesson](https://youtu.be/hLIZ1S0TPfI)     
 
 [Week 13: App06 Player Update Status](https://youtu.be/igDDzDpgpPU) 
-## Recorded Help (1:1)
+## Recorded Help (1:1) September 2020 Derek
 [App01 LabClass Help](https://web.microsoftstream.com/video/c633c646-9736-486b-b0d0-825aee929668)   
 [App02 TicketMachine and App03 Student Grades Help](https://youtu.be/89blzb9vvf4)    
-
-## Week 15 Game Walkthroughs
-| Lesson | Student |
-| ---- | ---- |
-| Tue 13:30 | Karolina |
-| Tue 13:30 | Yousef |
-| Fri 10:30  | Galamir |
-| Fri 10:30 | Edrick |
-| Fri 10:30 | Kate G |
