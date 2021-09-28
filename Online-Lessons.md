@@ -1,34 +1,29 @@
-# CO452 Online Lesson with Derek
-You all have different timetables based on your course choice.  So we have divided 76 students into 8 groups so that in class there should by no more than 10 students/class room who can keep 2 metres apart.  Because I (Derek) am at a much higher risk due to my age all my lessons will be online from Oct 6th.  My sessions are currently timetables as follows and for each a room in the university has been reserved so that student can use that room to join the online meeting .  You may want to bring headphones.
+# CO452 Recordings Archive
 
-**THESE ARE THE TEAMS MEETING LINKS** 
+## Recordings from September 2021 
+[Week 1: Introduction to the Module](https://www.youtube.com/watch?v=msXj_SXRajI&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=1)
+[Week 1: Introduction to GitHub](https://www.youtube.com/watch?v=w3jLJU7DT5E&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=2)
+[Week 1: BlueJ Practical - Shapes](https://www.youtube.com/watch?v=oRbObS2iFmA&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=3)
 
-* [Tue 13:30 - 15:00 Online Lesson with Derek (Room G3.02)](https://teams.microsoft.com/l/meetup-join/19%3a6fcafe3136de4156b9a1d0c952c42222%40thread.tacv2/1601407253095?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d) 
-    - [BlueJ App01 - App05 Tues Repo](https://github.com/BNU-CO452/BlueJ-Tue)  
-    - [App06 Zuul Tue Repo](https://github.com/BNU-CO452/Tue-ZuulGame)
-* [Wed 13:45 - 15:15 Online Lesson with Derek (Room G3.01)](https://teams.microsoft.com/l/meetup-join/19%3a877f1098f2864e47a763b88e05cb7669%40thread.tacv2/1601824879905?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d)    
-    - [BlueJ App01 to App05 Wed Repo 1](https://github.com/BNU-CO452/BlueJ-Wed14)
-    - App06 Zuul Wed 1 Repo
-* [Wed 15:30 - 17:00 Online Lesson with Derek (Room G3.03)](https://teams.microsoft.com/l/meetup-join/19%3ab604933c921a47f88951b233f5947dd5%40thread.tacv2/1601825894468?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d)  
-    - [BlueJ Wed Repo 2](https://github.com/BNU-CO452/BlueJ-Wed15)
-    - [App06 Zuul Wed 2 Repo](https://github.com/BNU-CO452/Wed15-App06)   
-* [Fri 10:30 - 12:00 Online Lesson with Derek (Room G3.03)](https://teams.microsoft.com/l/meetup-join/19%3a45be6b8271a74386ae1d76c5ae0dda68%40thread.tacv2/1601556540076?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d)    
-    - [BlueJ App01 to App0 Fri Repo](https://github.com/BNU-CO452/BlueJ-Fri)    
-    - [App06 Zuul Fri Repo ]()
+## Recorded Lessons from January 2021 (Nick)
+[Week 1: Introduction to the module and App01 LabClass - Fri 15th Jan Online Lesson](https://www.youtube.com/watch?v=EuhmIacZsdA&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=1).  
+  [Week 2: Quiz on Chapter 1 and Workshop on App01 LabClass - Fri 22nd Jan Online Lesson](https://www.youtube.com/watch?v=iQ5pdFNM6HE&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=2).  
+[Week 3: Marking App01 and Quiz on Chapter 2 - Fri 29th Jan Online Lesson](https://www.youtube.com/watch?v=ybtq_yYAneU&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=3).  
+  [Week 4: Quiz on Chapter 1 & 2 and Workshop - Fri 5th Feb Online Lesson](https://www.youtube.com/watch?v=o_YOgOPouE8&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=4).  
+  [Week 5: Marking App02 and Introduction to App03 - Fri 12th Feb Online Lessson](https://www.youtube.com/watch?v=GxcvblnbBog&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=5).  
+  [Week 6: Workshop on App03 StudentGrades - Fri 19th Feb Online Lesson](https://www.youtube.com/watch?v=ful1e2a_SDE&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=6).    
+  [Week 7: Marking App03 and Introduction to App04 - Fri 26th Feb Online Lesson](https://www.youtube.com/watch?v=eEuG8kVZUS8&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=7).  
+  [Week 8: Workshop on App04 StockControl - Fri 5th Mar Online Lesson](https://www.youtube.com/watch?v=x3xivo0DzJY&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=8).  
+  [Week 9: Marking App04 - Fri 12th Mar Online Lesson](https://www.youtube.com/watch?v=zI9hAolxy5Q&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=9).  
+  [Week 10: Introduction to App05 and Wiki page documentation](https://www.youtube.com/watch?v=IDhZOgXWv-A&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=10).  
+  [Week 11: Quiz/Revision on main concepts and reminder of how to get started with App05](https://www.youtube.com/watch?v=j5s3T0EtoEw&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=11)  
+      
+  [YouTube playlist of Nick's Jan 2021 online sessions](https://www.youtube.com/playlist?list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud)
 
-For various reasons students who have missed a session, or are self-isolating there are currently 16 students wanting to attend a lesson on Friday 10:30.  For that reason Nick is currently offering to duplicate the Friday lesson in Room G3.03 at the same time as the online lesson.
-
-We cannot allow students to switch face-to-face sessions unless we know in advance that there will be less than 10 students attending, there is more flexibility with the online lessons.  So for example you might:-
-
-Want to attend online rather than face-face (if you are self isolation you have to)
-Want to attend online as you missed a face-to-face
-Want a different online class as you missed your scheduled class
-Can't make the scheduled face-to-face session
-If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no issues.  I believe that all online students should have received a Teams meeting invitation, if you have not please email me.
-## Short Videos
+## Short Videos from 2020
 [Installing BlueJ Extensions](https://www.youtube.com/watch?v=x3p01Eh-kTY&ab_channel=DerekPeacock)    
 [Creating UML Diagrams Using Visual-Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&ab_channel=DerekPeacock)
-## Recorded Lessons
+## Recorded Lessons September 2020 (Derek)
 [Week 1: LabClass Fri Oct 02 Online Lesson](https://youtu.be/yDF5ZMVpmAg) - very poor resolution 
   
 [Week 2: TicketMachine Fri Oct 09 Online Lesson](https://youtu.be/yDF5ZMVpmAg) - very poor resolution  
@@ -66,22 +61,6 @@ If so please email me (derek.peacock@bucks.ac.uk) to check that will cause no is
 ## Recorded Help (1:1)
 [App01 LabClass Help](https://web.microsoftstream.com/video/c633c646-9736-486b-b0d0-825aee929668)   
 [App02 TicketMachine and App03 Student Grades Help](https://youtu.be/89blzb9vvf4)    
-
-## Recorded Lessons from January 2021
-[Week 1: Introduction to the module and App01 LabClass - Fri 15th Jan Online Lesson](https://www.youtube.com/watch?v=EuhmIacZsdA&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=1).  
-  [Week 2: Quiz on Chapter 1 and Workshop on App01 LabClass - Fri 22nd Jan Online Lesson](https://www.youtube.com/watch?v=iQ5pdFNM6HE&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=2).  
-[Week 3: Marking App01 and Quiz on Chapter 2 - Fri 29th Jan Online Lesson](https://www.youtube.com/watch?v=ybtq_yYAneU&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=3).  
-  [Week 4: Quiz on Chapter 1 & 2 and Workshop - Fri 5th Feb Online Lesson](https://www.youtube.com/watch?v=o_YOgOPouE8&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=4).  
-  [Week 5: Marking App02 and Introduction to App03 - Fri 12th Feb Online Lessson](https://www.youtube.com/watch?v=GxcvblnbBog&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=5).  
-  [Week 6: Workshop on App03 StudentGrades - Fri 19th Feb Online Lesson](https://www.youtube.com/watch?v=ful1e2a_SDE&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=6).    
-  [Week 7: Marking App03 and Introduction to App04 - Fri 26th Feb Online Lesson](https://www.youtube.com/watch?v=eEuG8kVZUS8&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=7).  
-  [Week 8: Workshop on App04 StockControl - Fri 5th Mar Online Lesson](https://www.youtube.com/watch?v=x3xivo0DzJY&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=8).  
-  [Week 9: Marking App04 - Fri 12th Mar Online Lesson](https://www.youtube.com/watch?v=zI9hAolxy5Q&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=9).  
-  [Week 10: Introduction to App05 and Wiki page documentation](https://www.youtube.com/watch?v=IDhZOgXWv-A&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=10).  
-  [Week 11: Quiz/Revision on main concepts and reminder of how to get started with App05](https://www.youtube.com/watch?v=j5s3T0EtoEw&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=11)  
-      
-  [YouTube playlist of Nick's Jan 2021 online sessions](https://www.youtube.com/playlist?list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud)
-
 
 ## Week 15 Game Walkthroughs
 | Lesson | Student |
