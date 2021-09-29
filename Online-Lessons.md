@@ -3,7 +3,8 @@
 ## Recordings from September 2021 
 [Week 1: Introduction to the Module](https://www.youtube.com/watch?v=msXj_SXRajI&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=1).  
   [Week 1: Introduction to GitHub](https://www.youtube.com/watch?v=w3jLJU7DT5E&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=2).  
-  [Week 1: Cloning a GitHub Repo, Committing and Pushing Changes, and creating a wiki page](https://www.youtube.com/watch?v=Fmm0upXlbFw&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=3)  
+  [Week 1: Cloning a GitHub Repo, Committing and Pushing Changes](https://www.youtube.com/watch?v=Fmm0upXlbFw&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=3).  
+  [Week 1: Creating GitHub wiki pages](https://www.youtube.com/watch?v=aeWbC9c3x4Y&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=4)
   [Week 1: BlueJ Practical - Shapes](https://www.youtube.com/watch?v=IEgDUhjQrh0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=5).
 
 ## Recorded Lessons from January 2021 (Nick)
