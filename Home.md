@@ -20,7 +20,7 @@ Please see [CO452 Introduction](https://github.com/BNU-CO452/BlueJ-Apps/blob/mas
 | 06 | 01 Nov | Strings and Arrays | app21-03-products | **app21-02-grades** |
 | 07 | 08 Nov | UML Diagrams | | |
 | 08 | 15 Nov | Main, User Interfaces and Input | app21-04-stock | **app21-03-products** |
-| 09 | 22 Nov | app21-04 Workshop | |  |
+| 09 | 22 Nov | Revision Lecture? | |  |
 | 10 | 29 Nov | app21-05-songs | | **app21-04-stock** |
 | 11 | 06 Dec | Introduction to Zuul Game and Design Patterns | app21-06-zuul | |
 | 12 | 13 Dec | app21-06 Workshop | | |
