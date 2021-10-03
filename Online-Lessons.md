@@ -5,7 +5,10 @@
   [Week 1: Introduction to GitHub](https://www.youtube.com/watch?v=w3jLJU7DT5E&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=2).  
   [Week 1: Cloning a GitHub Repo, Committing and Pushing Changes](https://www.youtube.com/watch?v=Fmm0upXlbFw&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=3).  
   [Week 1: Creating GitHub wiki pages](https://www.youtube.com/watch?v=aeWbC9c3x4Y&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=4).  
-  [Week 1: BlueJ Practical - Shapes](https://www.youtube.com/watch?v=IEgDUhjQrh0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=5).
+  [Week 1: BlueJ Practical - Shapes](https://www.youtube.com/watch?v=IEgDUhjQrh0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=5).  
+  [Week 1: Sunday Catch Up Session - Getting Started](https://www.youtube.com/watch?v=6Ki72Srhnw8&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=6).  
+  
+  [Week 2: App01 Demonstration]().
 
 ## Recorded Lessons from January 2021 (Nick)
 [Week 1: Introduction to the module and App01 LabClass - Fri 15th Jan Online Lesson](https://www.youtube.com/watch?v=EuhmIacZsdA&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=1).  
