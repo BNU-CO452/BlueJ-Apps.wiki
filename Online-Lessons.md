@@ -6,7 +6,7 @@
   [Week 1: Cloning a GitHub Repo, Committing and Pushing Changes](https://www.youtube.com/watch?v=Fmm0upXlbFw&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=3).  
   [Week 1: Creating GitHub wiki pages](https://www.youtube.com/watch?v=aeWbC9c3x4Y&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=4).  
   [Week 1: BlueJ Practical - Shapes](https://www.youtube.com/watch?v=IEgDUhjQrh0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=5).  
-  [Week 1: Sunday 10am Catch Up Session - Getting Started](https://youtu.be/loM2hNZofTs).  
+  [Week 1: Sunday 10am Catch Up Session - Getting Started](https://www.youtube.com/watch?v=loM2hNZofTs&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=7&t=14s).  
   
   Week 2: App01 Demonstration
 
