@@ -8,7 +8,7 @@
   [Week 1: BlueJ Practical - Shapes](https://www.youtube.com/watch?v=IEgDUhjQrh0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=5).  
   [Week 1: Sunday 10am Catch Up Session - Getting Started](https://www.youtube.com/watch?v=loM2hNZofTs&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=7&t=14s).  
   
-  Week 2: App01 Demonstration
+  [Week 2: App01 Demonstration](https://www.youtube.com/watch?v=0z7dmnQJxKE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=7)
 
 ## Recorded Lessons from January 2021 (Nick)
 [Week 1: Introduction to the module and App01 LabClass - Fri 15th Jan Online Lesson](https://www.youtube.com/watch?v=EuhmIacZsdA&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=1).  
