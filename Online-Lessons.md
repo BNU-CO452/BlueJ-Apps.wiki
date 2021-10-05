@@ -9,8 +9,8 @@
   [Week 1: Sunday 10am Catch Up Session - Getting Started](https://www.youtube.com/watch?v=loM2hNZofTs&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=7&t=14s).  
   
   [Week 2: Monday 7pm App21-1 Demonstration](https://www.youtube.com/watch?v=0z7dmnQJxKE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=7).  
-  Week 2: Quiz and revision on Classes, Objects, Variables and Methods.  
-  Week 2: App21-1 Demonstration - enrolling a Student on a Course.  
+  [Week 2: Quiz and revision on Classes, Objects, Variables and Methods](https://www.youtube.com/watch?v=g2tGS77o3Zg&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=9).  
+  [Week 2: App21-1 Demonstration - Enrolling a Student on a Course and GitHub page](https://www.youtube.com/watch?v=uInxFl96wz8&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=9).  
   Week 2: App21-1 Demonstration - starting the Module class.  
 
 ## Recorded Lessons from January 2021 (Nick)
