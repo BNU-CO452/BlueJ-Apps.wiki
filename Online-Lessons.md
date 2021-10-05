@@ -10,7 +10,8 @@
   
   [Week 2: Monday 7pm App21-1 Demonstration](https://www.youtube.com/watch?v=0z7dmnQJxKE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=7).  
   Week 2: Quiz and revision on Classes, Objects, Variables and Methods.  
-  Week 2: App21-1 Demonstration - starting the Module class
+  Week 2: App21-1 Demonstration - enrolling a Student on a Course.  
+  Week 2: App21-1 Demonstration - starting the Module class.  
 
 ## Recorded Lessons from January 2021 (Nick)
 [Week 1: Introduction to the module and App01 LabClass - Fri 15th Jan Online Lesson](https://www.youtube.com/watch?v=EuhmIacZsdA&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=1).  
