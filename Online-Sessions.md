@@ -1,5 +1,5 @@
 ## CO452 Additional Online Sessions
-Derek Mon 19:00 Online only()
+Derek Mon 19:00 Online only(https://teams.microsoft.com/l/meetup-join/19%3ameeting_MTNhMDJjNDQtYzdkYy00OTk2LTk0ZGYtMDMzYTEwOGMxYTM3%40thread.v2/0?context=%7b%22Tid%22%3a%228fca115b-60cd-4375-a972-ef2b948c0fa5%22%2c%22Oid%22%3a%2285b2ffab-7112-48e6-92de-d2da18eedfeb%22%7d)
 
 ## CO452 Derek Timetabled Sessions
 Please make every effort to attend your timetabled sessions Face-to-Face.
