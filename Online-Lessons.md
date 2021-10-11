@@ -6,12 +6,14 @@
   [Week 1: Cloning a GitHub Repo, Committing and Pushing Changes](https://www.youtube.com/watch?v=Fmm0upXlbFw&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=3).  
   [Week 1: Creating GitHub wiki pages](https://www.youtube.com/watch?v=aeWbC9c3x4Y&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=4).  
   [Week 1: BlueJ Practical - Shapes](https://www.youtube.com/watch?v=IEgDUhjQrh0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=5).  
-  [Week 1: Sunday 10am Catch Up Session - Getting Started](https://www.youtube.com/watch?v=loM2hNZofTs&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=7&t=14s).  
+  [Week 1: Sunday 10am Catch Up Session - Getting Started](https://www.youtube.com/watch?v=loM2hNZofTs&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=7).  
   
   [Week 2: Monday 7pm App21-1 Demonstration](https://www.youtube.com/watch?v=0z7dmnQJxKE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=7).  
   [Week 2: Quiz and revision on Classes, Objects, Variables and Methods](https://www.youtube.com/watch?v=39SyC76yDr0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=8).  
   [Week 2: App21-1 Demonstration - Enrolling a Student on a Course and documenting tests and screenshots on wiki](https://www.youtube.com/watch?v=uInxFl96wz8&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=9).  
   [Week 2: App21-1 Demonstration - Creating the Module class](https://www.youtube.com/watch?v=uSjh6ZfuGPA&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=10).  
+  
+  Week 3: Monday 7pm App21-1 Demonstration Part 2()
 
 ## Recorded Lessons from January 2021 (Nick)
 [Week 1: Introduction to the module and App01 LabClass - Fri 15th Jan Online Lesson](https://www.youtube.com/watch?v=EuhmIacZsdA&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=1).  
