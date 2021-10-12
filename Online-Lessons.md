@@ -14,6 +14,7 @@
   [Week 2: App21-1 Demonstration - Creating the Module class](https://www.youtube.com/watch?v=uSjh6ZfuGPA&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=10).  
   
 [Week 3: Monday 7pm App21-1 Demonstration Part 2](https://www.youtube.com/watch?v=M2kICtylHVM&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=11).  
+  Week 3: App21-1 Stage 2().  
 
 ## Recorded Lessons from January 2021 (Nick)
 [Week 1: Introduction to the module and App01 LabClass - Fri 15th Jan Online Lesson](https://www.youtube.com/watch?v=EuhmIacZsdA&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=1).  
