@@ -18,7 +18,7 @@
 
 [Week 4: Marking App211](https://www.youtube.com/watch?v=NGrjmqFVELw&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=13).  
   [Week 4: Getting started with App212 + Introduction to Selection and Iteration](https://www.youtube.com/watch?v=R1QAdaCsbLA&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=13).  
-  [Week 4: App212 Testing Stage 1 - Displaying module code and name].
+  [Week 4: App212 Testing Stage 1 - Displaying module code and name]().
   [Week 4: App212 Testing Stage 1 - Displaying module credits and mark](https://www.youtube.com/watch?v=ZYvDAwINcKk&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=14).
 
 ## Recorded Lessons from January 2021 (Nick)
