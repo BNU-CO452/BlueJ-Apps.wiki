@@ -16,6 +16,11 @@
 [Week 3: Monday 7pm App21-1 Demonstration Part 2](https://www.youtube.com/watch?v=M2kICtylHVM&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=11).  
   [Week 3: App21-1 Demonstration - Finishing the Module class and testing](https://www.youtube.com/watch?v=oNBgcx4AIyg&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=12).  
 
+[Week 4: Marking App211]()
+[Week 4: Getting started with App212 + Introduction to Selection and Iteration]()
+[Week 4: App212 Testing Stage 1 - Displaying module code and name]()
+[Week 4: App212 Testing Stage 1 - Displaying module credits and mark]()
+
 ## Recorded Lessons from January 2021 (Nick)
 [Week 1: Introduction to the module and App01 LabClass - Fri 15th Jan Online Lesson](https://www.youtube.com/watch?v=EuhmIacZsdA&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=1).  
   [Week 2: Quiz on Chapter 1 and Workshop on App01 LabClass - Fri 22nd Jan Online Lesson](https://www.youtube.com/watch?v=iQ5pdFNM6HE&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=2).  
