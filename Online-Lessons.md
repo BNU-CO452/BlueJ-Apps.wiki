@@ -17,7 +17,7 @@
   [Week 3: App21-1 Demonstration - Finishing the Module class and testing](https://www.youtube.com/watch?v=oNBgcx4AIyg&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=12).  
 
 [Week 4: App211 Marking and Feedback](https://www.youtube.com/watch?v=NGrjmqFVELw&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=13).  
-  [Week 4: Getting started with App212 + Introduction to Selection and Iteration](https://www.youtube.com/watch?v=R1QAdaCsbLA&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=13).  
+  [Week 4: Introduction to Selection, Iteration and ArrayLists](https://www.youtube.com/watch?v=8bhrYdlV-54&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=14).  
   [Week 4: App212 Testing Stage 1 - Displaying module code and name](https://www.youtube.com/watch?v=9hcCFwNoLfw&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=16).  
   [Week 4: App212 Testing Stage 1 - Displaying module credits and mark](https://www.youtube.com/watch?v=ZYvDAwINcKk&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=14).
 
