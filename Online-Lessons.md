@@ -20,8 +20,9 @@
   [Week 4: Introduction to Selection, Iteration and ArrayLists](https://www.youtube.com/watch?v=8bhrYdlV-54&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=14).  
   [Week 4: App212 Testing Stage 1 - Displaying module code and name](https://www.youtube.com/watch?v=9hcCFwNoLfw&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=16).  
   [Week 4: App212 Testing Stage 1 - Displaying module credits and mark](https://www.youtube.com/watch?v=ZYvDAwINcKk&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=14).
-
+[Week 4 Late Arrivals Catchup](https://web.microsoftstream.com/video/57b4eaa4-495e-41ab-8b1f-c2f115d9b7c0)
 ## Recorded Lessons from January 2021 (Nick)
+
 [Week 1: Introduction to the module and App01 LabClass - Fri 15th Jan Online Lesson](https://www.youtube.com/watch?v=EuhmIacZsdA&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=1).  
   [Week 2: Quiz on Chapter 1 and Workshop on App01 LabClass - Fri 22nd Jan Online Lesson](https://www.youtube.com/watch?v=iQ5pdFNM6HE&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=2).  
 [Week 3: Marking App01 and Quiz on Chapter 2 - Fri 29th Jan Online Lesson](https://www.youtube.com/watch?v=ybtq_yYAneU&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=3).  
