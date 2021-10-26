@@ -8,5 +8,7 @@
 | 03 | [Lecture 3: Selection (if and switch) and Enumerations](https://www.youtube.com/watch?v=1rPHRBT9pVI&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=4) | [Slides 03](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/docs/Lecture%203%20Slides.pdf) |
 | 04 | [Lecture 4: Iteration (while, do while, for, for each)](https://www.youtube.com/watch?v=-zoGm6IdTLE&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=5) | [Slides 04](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/docs/Lecture%204%20Slides.pdf) |
 | 05 | Lecture 5: Collections (ArrayList) and Generics | [Slides 05](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/docs/Lecture%205%20Slides.pdf) |
+| 06 | Lecture 6: Strings and Arrays | [Slides 06] |
+| 07 | Lecture 7: UML | [Slides 07] | 
 
 [BlueJ Chapter 1: Classes & Objects](https://www.youtube.com/watch?v=VXsKhXKbfcw&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=3&ab_channel=NicholasDay) 
