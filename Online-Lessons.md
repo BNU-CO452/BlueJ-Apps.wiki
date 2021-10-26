@@ -20,7 +20,7 @@
   [Week 4: Introduction to Selection, Iteration and ArrayLists](https://www.youtube.com/watch?v=8bhrYdlV-54&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=14).  
   [Week 4: App212 Testing Stage 1 - Displaying module code and name](https://www.youtube.com/watch?v=9hcCFwNoLfw&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=16).  
   [Week 4: App212 Testing Stage 1 - Displaying module credits and mark](https://www.youtube.com/watch?v=ZYvDAwINcKk&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=14).     
-  [Week 4 Late Arrivals Catchup](https://web.microsoftstream.com/video/57b4eaa4-495e-41ab-8b1f-c2f115d9b7c0).
+  [Week 4 Late Arrivals Catchup](https://youtu.be/MvYQbokfq60).
 
 ## Recorded Lessons from January 2021 (Nick)
 
