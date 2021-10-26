@@ -20,7 +20,10 @@
   [Week 4: Introduction to Selection, Iteration and ArrayLists](https://www.youtube.com/watch?v=8bhrYdlV-54&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=14).  
   [Week 4: App212 Testing Stage 1 - Displaying module code and name](https://www.youtube.com/watch?v=9hcCFwNoLfw&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=16).  
   [Week 4: App212 Testing Stage 1 - Displaying module credits and mark](https://www.youtube.com/watch?v=ZYvDAwINcKk&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=14).     
-  [Week 4 Late Arrivals Catchup](https://www.youtube.com/watch?v=MvYQbokfq60&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=18).
+  [Week 4: Late Arrivals Catchup](https://www.youtube.com/watch?v=MvYQbokfq60&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=18).
+
+[Week 5: App212 Testing Stage 2 - Calculating the Final Grade].  
+  [Week 5: App212 Testing Stage 2 - CreateModules and AwardTestMarks].  
 
 ## Recorded Lessons from January 2021 (Nick)
 
