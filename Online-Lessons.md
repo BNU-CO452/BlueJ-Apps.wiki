@@ -24,6 +24,7 @@
 
 [Week 5: App212 Testing Stage 2 - Calculating the Final Grade](https://www.youtube.com/watch?v=BctjA8ZKEuU&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=19).  
   [Week 5: App212 Testing Stage 2 - CreateModules and AwardTestMarks](https://www.youtube.com/watch?v=ENrC5nyqAGs&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=20).  
+  [Week 5: App212 Extension - Creating Random ModuleMarks](https://www.youtube.com/watch?v=eBddD75a3PQ&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=21).    
 
 ## Recorded Lessons from January 2021 (Nick)
 
