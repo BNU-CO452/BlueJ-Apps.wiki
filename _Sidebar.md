@@ -1,5 +1,6 @@
 ### CO452 Module Index
 [Module Scheme](https://github.com/BNU-CO452/BlueJ-Apps/wiki)   
+[Late Catchup](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Catchup)
 ### 2021 Apps Requirements
 [App21-01-Enrolments](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-211)     
 [App21-02-Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App212-Grades)     
