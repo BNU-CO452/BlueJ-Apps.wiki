@@ -38,6 +38,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 * Marks 70 - 100 = A
 
 ## Advanced Requirements
+
 1. Add a list of students to the course class.
 2. Print out an enrolment list for a course.
 
@@ -80,10 +81,6 @@ Code needs to be added to:-
 1. Test that a mark of less than 40 results in a Fail grade and no overall course grade.
 2. Test what happens if a mark is set over 100 and less than zero.
 3. Test what happens if a 5th module is added.
-
-## Advanced Extensions
-1. Modify Course so that it can contain an array list of students.
-2. Modify Course so it can print out a list of students.
 
 The tests can be completed using the BlueJ object-bench and some test code.  The results recorded in the terminal window and saved as a text file.
 The text file should be stored in the repository, and a link to that file added here.
