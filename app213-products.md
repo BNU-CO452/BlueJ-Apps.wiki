@@ -54,7 +54,7 @@ Test your app by:-
 *this image should be replaced by a screen shot taken by the student*
 
 ### Stage 2: Testing StockDemo
-Test stage 3 of your app by:-
+Test stage 2 of your app by:-
 1. Create a StockList
 2. Create a StockDemo with a StockList
 3. Adding 10 unique products
