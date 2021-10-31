@@ -52,13 +52,8 @@ Test your app by:-
 ![Product Tests](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/app213-tests.jpg)
 
 *this image should be replaced by a screen shot taken by the student*
-### Stage 2: Testing Stock List
-Test stage 2 of your app by:-
-1. Creating a Stock List
-2. Add 2 new Products
-3. Print list of 2 products
 
-### Stage 3: Testing StockDemo
+### Stage 2: Testing StockDemo
 Test stage 3 of your app by:-
 1. Create a StockList
 2. Create a StockDemo with a StockList
