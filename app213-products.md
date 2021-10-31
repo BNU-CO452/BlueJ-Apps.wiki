@@ -8,19 +8,19 @@ Each product must contain a name, and id and the quantity currently in stock.
 The application must simulate the following features
 1. Create a new product
 2. Print a product
-3. Add any number of new products to a stock list
 4. Buy various quantities of stock products
 5. Sell various quantities of stock products
+3. Add any number of new products to a stock list
 6. Print a list of all products and their stock levels   
 
 ## Main Requirements
 
 1. **Demo** Adding 10 new products to the stock list.
+5. **Demo** buying different quantities of 10 products
+6. **Demo** selling different quantities of 10 products
 2. **Remove** a product from the stock list based on ID
 3. **Print** a list of products based on part of the product name
 4. **Print** a list of products whose stock levels are low
-5. **Demo** buying different quantities of 10 products
-6. **Demo** selling different quantities of 10 products
 
 The program must use an **ArrayList<Product>** so that there is no limit to how many products can be added to stock.
 There must also be a class (StockDemo) whose sole purpose is to demonstrate that the application can meet these requirements.  
