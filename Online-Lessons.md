@@ -27,8 +27,9 @@
   [Week 5: App212 Extension - Creating Random ModuleMarks](https://www.youtube.com/watch?v=eBddD75a3PQ&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=21).    
   [Week 5: App212 Stage 2 - Creating Modules, ModuleMarks and converting marks to grades](https://youtu.be/oWOuzJ0ejlg)   
 
-  [Week 6: App212 Marking].  
-  [Week 6: App213 Introduction + Stage 1 Requirements].
+  [Week 6: App212 Marking](https://www.youtube.com/watch?v=lraV4JxVX_w&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=23).  
+  [Week 6: App213 Introduction]().  
+  [Week 6: App213 Stage 1 Requirements](https://www.youtube.com/watch?v=3LgMVp04WrQ&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=29).
   
 ## Recorded Lessons from January 2021 (Nick)
 
