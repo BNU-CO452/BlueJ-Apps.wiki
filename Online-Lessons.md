@@ -28,7 +28,7 @@
   [Week 5: App212 Stage 2 - Creating Modules, ModuleMarks and converting marks to grades](https://youtu.be/oWOuzJ0ejlg)   
 
   [Week 6: App212 Marking].  
-  [Week 6: App213 Introduction + Stage 1 Requirements]
+  [Week 6: App213 Introduction + Stage 1 Requirements].
   
 ## Recorded Lessons from January 2021 (Nick)
 
