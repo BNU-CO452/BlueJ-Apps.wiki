@@ -16,7 +16,7 @@ Please see [CO452 Introduction](https://github.com/BNU-CO452/BlueJ-Apps/blob/mas
 | 03 | 11 Oct | [Selection (if and switch) and Enumerations](https://www.youtube.com/watch?v=1rPHRBT9pVI&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=4) | | |
 | 04 | 18 Oct | [Iteration (while, do while, for, for each)](https://www.youtube.com/watch?v=-zoGm6IdTLE&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=5) | [app21-02 Grades](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App212-Grades) | **app21-01 Enrollments**  |
 | 05 | 25 Oct | [Collections (ArrayList) and Generics](https://www.youtube.com/watch?v=JlhKkSWvjjg&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=8) | | |
-| 06 | 01 Nov | [Strings and Arrays](https://www.youtube.com/watch?v=d1ajDCpvCtE&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=7) | app21-03-products | **app21-02-grades** |
+| 06 | 01 Nov | [Strings and Arrays](https://www.youtube.com/watch?v=d1ajDCpvCtE&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=7) | [app21-03-products](https://github.com/BNU-CO452/BlueJ-Apps/wiki/app213-products) | **app21-02-grades** |
 | 07 | 08 Nov | UML Diagrams | | |
 | 08 | 15 Nov | Main, User Interfaces and Input | app21-04-stock | **app21-03-products** |
 | 09 | 22 Nov | *Revision Lecture?* | |  |
