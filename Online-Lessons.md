@@ -31,8 +31,8 @@
   [Week 6: App213 Introduction](https://www.youtube.com/watch?v=Pjju8Zg43k0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=25).  
   [Week 6: App213 Stage 1 Requirements](https://www.youtube.com/watch?v=3LgMVp04WrQ&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=29).
 
-  [Week 7: Revision Quiz on Selection, Iteration and ArrayLists].  
-  [Week 7: Using the Random Class to assign create values for Products].  
+  [Week 7: Revision Quiz on Selection, Iteration and ArrayLists](https://www.youtube.com/watch?v=nUwUmJp1c8o&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=27).  
+  [Week 7: Using the Random Class to assign create values for Products](https://www.youtube.com/watch?v=JWDfNplyN14&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=28).  
   
   
 ## Recorded Lessons from January 2021 (Nick)
