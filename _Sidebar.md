@@ -11,6 +11,7 @@
 ### Videos/Online
 [Pre-lesson Videos](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Pre-Lesson-Videos)     
 [Recorded Lessons](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Online-Lessons)   
+[App03-Products Code](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App03-Code)    
 [Online Sessions](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Online-Sessions)
 ### Resources
 [Git and GitHub](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Git-and-GitHub)    
