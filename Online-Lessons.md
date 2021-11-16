@@ -35,8 +35,11 @@
   [Week 7: Using the Random Class to assign create values for Products](https://www.youtube.com/watch?v=JWDfNplyN14&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=28).  
   [Week 7: Derek Buying & Selling Products](https://www.youtube.com/watch?v=0QMMP6DPr4s&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=29).  
 
-  [Week 8: Marking].      
-  [Week 8: Introduction to App214].    
+  [Week 8: App213 Marking].  
+  [Week 8: Introduction to Use Case, Class Diagrams and BlackBox Testing].  
+  [Week 8: Introduction to App214].  
+  [Week 8: Adding a Product by data entry from keyboard].   
+   
   
 ## Recorded Lessons from January 2021 (Nick)
 
