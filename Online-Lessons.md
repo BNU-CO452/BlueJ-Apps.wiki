@@ -44,7 +44,7 @@
 ### Week 8 Derek
   [Week 8: Review of Remaining Assessment Deadlines](https://youtu.be/N085m27RC0w)      
   [Week 8: Starting App21-04-Stocks](https://youtu.be/Z5Ga4H1zaAU)     
-  [Week 8: UML and IntelliJ]()     
+  [Week 8: UML and IntelliJ](https://youtu.be/QVUCyz3mkH0)     
 
 ## Recorded Lessons from January 2021 (Nick)
 
