@@ -35,11 +35,14 @@
   [Week 7: Using the Random Class to assign create values for Products](https://www.youtube.com/watch?v=JWDfNplyN14&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=28).  
   [Week 7: Derek Buying & Selling Products](https://www.youtube.com/watch?v=0QMMP6DPr4s&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=29).  
 
+### Week 8 Nick
   [Week 8: App213 Marking](https://www.youtube.com/watch?v=eTTA6Y30hCo&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=30).  
   [Week 8: Introduction to Use Case, Class Diagrams and BlackBox Testing](https://www.youtube.com/watch?v=p6os4N_z0n0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=31).  
   [Week 8: Introduction to App214](https://www.youtube.com/watch?v=V_EaNM-VjWE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=32).  
   [Week 8: Adding a Product by data entry from keyboard](https://www.youtube.com/watch?v=rfKmF1EQx-E&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=33).   
-   
+
+### Week 8 Derek
+  [Week 8: Review of Remaining Assessment Deadlines](https://youtu.be/N085m27RC0w) 
   
 ## Recorded Lessons from January 2021 (Nick)
 
