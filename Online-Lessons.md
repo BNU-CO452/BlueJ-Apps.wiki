@@ -42,8 +42,10 @@
   [Week 8: Adding a Product by data entry from keyboard](https://www.youtube.com/watch?v=rfKmF1EQx-E&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=33).   
 
 ### Week 8 Derek
-  [Week 8: Review of Remaining Assessment Deadlines](https://youtu.be/N085m27RC0w) 
-  
+  [Week 8: Review of Remaining Assessment Deadlines](https://youtu.be/N085m27RC0w)      
+  [Week 8: Starting App21-04-Stocks]()     
+  [Week 8: UML and IntelliJ]()     
+
 ## Recorded Lessons from January 2021 (Nick)
 
 [Week 1: Introduction to the module and App01 LabClass - Fri 15th Jan Online Lesson](https://www.youtube.com/watch?v=EuhmIacZsdA&list=PL9HfA4ZKbzin0EB9s5aubdPgy13o4_-ud&index=1).  
