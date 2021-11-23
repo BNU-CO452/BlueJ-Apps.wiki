@@ -44,7 +44,11 @@
 ### Week 8 Derek
   [Week 8: Review of Remaining Assessment Deadlines](https://www.youtube.com/watch?v=N085m27RC0w&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=34)      
   [Week 8: Starting App21-04-Stocks](https://www.youtube.com/watch?v=Z5Ga4H1zaAU&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=35)     
-  [Week 8: UML and IntelliJ](https://www.youtube.com/watch?v=QVUCyz3mkH0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=36)     
+  [Week 8: UML and IntelliJ](https://www.youtube.com/watch?v=QVUCyz3mkH0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=36)   
+
+  [Week 9: Creating an IntelliJ Project]()
+  [Week 9: Refactoring]()
+  [Week 9: Generating a Class Diagram from IntelliJ Ultimate Edition]()  
 
 ## Recorded Lessons from January 2021 (Nick)
 
