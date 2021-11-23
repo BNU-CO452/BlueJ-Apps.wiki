@@ -47,7 +47,7 @@
   [Week 8: UML and IntelliJ](https://www.youtube.com/watch?v=QVUCyz3mkH0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=36)   
 
   [Week 9: Creating an IntelliJ Project](https://www.youtube.com/watch?v=FFRJrCf9rYc&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=37).  
-  [Week 9: Refactoring](https://www.youtube.com/watch?v=D4b7d_tzyYs&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=38).  
+  [Week 9: Refactoring - moving code from executeMenuChoice into methods](https://www.youtube.com/watch?v=D4b7d_tzyYs&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=38).  
   [Week 9: Generating a Class Diagram from IntelliJ Ultimate Edition](https://www.youtube.com/watch?v=t1KDeejj2Qo&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=39).    
 
 ## Recorded Lessons from January 2021 (Nick)
