@@ -49,7 +49,7 @@
   [Week 9: Creating an IntelliJ Project](https://www.youtube.com/watch?v=FFRJrCf9rYc&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=37).  
   [Week 9: Refactoring - moving code from executeMenuChoice into methods](https://www.youtube.com/watch?v=D4b7d_tzyYs&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=38).  
   [Week 9: Generating a Class Diagram from IntelliJ Ultimate Edition](https://www.youtube.com/watch?v=t1KDeejj2Qo&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=39).    
-  [Week 9: Derek-Installing and Using IntelliJ](https://youtu.be/Eu84RU13QAU)
+  [Week 9: Derek-Installing and Using IntelliJ](https://www.youtube.com/watch?v=Eu84RU13QAU&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=40)
 
 ## Recorded Lessons from January 2021 (Nick)
 
