@@ -18,7 +18,7 @@ Your application should have the following features:-
 4.	List all the songs over a given number of plays
 
 ## Testing
-Your application should be capable of adding the following test data
+Your application should be capable of adding the following test data.
 
 | Song Title	| Artist	| Plays  |
 |---------------|---------------|--------|
@@ -33,4 +33,6 @@ Your application should be capable of adding the following test data
 | Plastic Hearts | Miley Cyrus	| 78,086,810 |
 | Prisoner	| Miley Cyrus (feat. Dua Lipa) | 354,144,868 |
 
+* Please not Ed Sheeran's plays have been reduced so that they do not exceed
+the capacity of a Java int (2,147,483,647).
 
