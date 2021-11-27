@@ -25,7 +25,7 @@ The game prototype must include the following new features:-
 Students can work in teams of 2 for this application.
 
 ## Example Zuul Locations
-*Replaced by a simple diagram showing how all the locations connect*
+*The student should replace this simple diagram to show how all the locations in the new game connect*
 ![Zuul Starting Locations](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
 
 ## Software Design
