@@ -14,7 +14,7 @@
 [Online Sessions](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Online-Sessions)
 ### Resources
 [Git and GitHub](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Git-and-GitHub)    
-[IntelliJ Idea](https://github.com/BNU-CO452/BlueJ-Apps/wiki/IntelliJ-Idea)
+[IntelliJ Idea](https://github.com/BNU-CO452/BlueJ-Apps/wiki/IntelliJ-Idea)       
 [Visual Paradigm](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Visual-Paradigm)       
 [Example Home Page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Student-Home-Page)     
 [BSc Awards](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BSc-Awards)     
