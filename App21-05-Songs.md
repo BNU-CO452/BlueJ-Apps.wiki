@@ -34,7 +34,12 @@ Your application should be capable of adding the following test data.
 | Prisoner	| Miley Cyrus (feat. Dua Lipa) | 354,144,868 |
 
 * Please note Ed Sheeran's plays of "Shape of You" could not be used
-as they exceed the capacity of a Java integer (2,147,483,647) at
-2,978,978,907 plays, closely followed by "Blinding Lights" and
-"Dance Monkey" at 2.4 Billion plays.
+as it exceeds the capacity of a Java integer (2,147,483,647).  The highest
+plays are:-
+| Song Title	  | Artist	| Plays  |
+|-----------------|-------------|--------|
+| Shape of You    | Ed Sheeran	|  2.978 Billion |
+| Blinding Lights | Weekend      | 2.649 Billion |
+| Dance Monkey    | Tones and I | 2.414 Billion |
+
 
