@@ -18,7 +18,7 @@ BNU-CO452/BlueJ-Apps21 repository.
 ![New Project](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IJ-Zuul-Project.jpg)
 
 The resulting folder structure should look like:-
-![]()
+![Folder Structure](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IJ-Folders.jpg)
 
 ## Console Foreground & Background colours
 There are a set of ANSI escape codes that work in the IntelliJ console window to change
