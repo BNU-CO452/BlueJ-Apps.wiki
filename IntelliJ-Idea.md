@@ -15,4 +15,4 @@ of the next line.
 ### else on Next Line
 By default an else is placed on the same line as the close brace of the if.
 For this module the else needs to be on a separate line.
-![Else Style]()
+![Else Style](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IJ-CodeStyle2.jpg)
