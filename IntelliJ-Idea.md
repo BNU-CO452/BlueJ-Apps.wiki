@@ -13,8 +13,10 @@ the font colour and the background colour between a range of colours.  For examp
 ~~~java
   System.out.print(ConsoleColours.ANSI_CYAN);
 ~~~
+![](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IJ-ConsoleColours.jpg)    
 
 [Here is the ConsoleColours class]()
+
 ## General Appearance
 You can change themes between dark and light, and also alter the font used
 in the IDE (apart from the editor which has a separate font)
