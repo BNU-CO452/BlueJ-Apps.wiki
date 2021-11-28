@@ -2,7 +2,9 @@
 ## Educational Use
 JetBrains offers IntelliJ Ultimate edition for free to university students and teachers.  
      
-[Download and Install Ultimate Editions]()
+[Download and Install Ultimate Editions](https://www.jetbrains.com/idea/)    
+
+[Educational Offer](https://www.jetbrains.com/education/)
 
 ## Code Style Settings
 IntelliJ has a large range of settings that can be updated, including Code Style.     
