@@ -1,4 +1,18 @@
 # Using IntelliJ IDE
 ## Educational Use
-JetBrains offers IntelliJ Ultimate edition for free to university students and teachers.       
+JetBrains offers IntelliJ Ultimate edition for free to university students and teachers.  
+     
 [Download and Install Ultimate Editions]()
+
+## Code Style Settings
+IntelliJ has a large range of settings that can be updated, including Code Style.     
+The Java code style adopted by this module is based on maximum readability rather than
+being consise.  
+### Open Brace on Next Line
+Please update the settings for braces so that the open brace is on the start
+of the next line.
+![Braces Style](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IJ-CodeStyle.jpg)
+### else on Next Line
+By default an else is placed on the same line as the close brace of the if.
+For this module the else needs to be on a separate line.
+![Else Style]()
