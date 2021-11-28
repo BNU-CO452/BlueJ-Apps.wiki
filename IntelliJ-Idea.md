@@ -13,10 +13,10 @@ in the IDE (apart from the editor which has a separate font)
 ![Appearance](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IJ-Appearance.jpg)
 
 ## Editor Font
-You can enable the mouse wheel + ctrl key to Zoom in/out as well as change the default
-editor font size.
+In **Editor > General**, you can enable the mouse wheel + ctrl key to Zoom in/out as well as change the default
+**Editor Font** size.
 
-![Editor Font]()
+![Editor Font](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IJ-EditorFont.jpg)
 ## Code Style Settings
 IntelliJ has a large range of settings that can be updated, including Code Style.     
 The Java code style adopted by this module is based on maximum readability rather than
