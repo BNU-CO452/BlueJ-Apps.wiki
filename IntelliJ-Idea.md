@@ -1,4 +1,5 @@
 # Using IntelliJ IDE
+
 ## Educational Use
 JetBrains offers IntelliJ Ultimate edition for free to university students and teachers.  
      
@@ -9,7 +10,13 @@ JetBrains offers IntelliJ Ultimate edition for free to university students and t
 ## General Appearance
 You can change themes between dark and light, and also alter the font used
 in the IDE (apart from the editor which has a separate font)
-![Appearance]()
+![Appearance](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IJ-Appearance.jpg)
+
+## Editor Font
+You can enable the mouse wheel + ctrl key to Zoom in/out as well as change the default
+editor font size.
+
+![Editor Font]()
 ## Code Style Settings
 IntelliJ has a large range of settings that can be updated, including Code Style.     
 The Java code style adopted by this module is based on maximum readability rather than
