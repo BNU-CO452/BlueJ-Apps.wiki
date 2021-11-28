@@ -12,10 +12,10 @@ There are a set of ANSI escape codes that work in the IntelliJ console window to
 the font colour and the background colour between a range of colours.  For example
 ~~~java
     public void setColours()
-   {
-       System.out.print(ConsoleColours.ANSI_BG_YELLOW);
-       System.out.print(ConsoleColours.ANSI_BLUE);
-   }
+    {
+        System.out.print(ConsoleColours.ANSI_BG_YELLOW);
+        System.out.print(ConsoleColours.ANSI_BLUE);
+    }
 ~~~
 ![](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IJ-ConsoleColours.jpg)    
 
