@@ -20,7 +20,7 @@ Please see [CO452 Introduction](https://github.com/BNU-CO452/BlueJ-Apps/blob/mas
 | 07 | 08 Nov | [UML Diagrams](https://www.youtube.com/watch?v=HL79DFi-EJU&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=9) | | |
 | 08 | 15 Nov | [Main, User Interfaces and Input](https://www.youtube.com/watch?v=cSlCoWJ4CBc&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=9) | [app21-04-stock](https://github.com/BNU-CO452/BlueJ-Apps/wiki/app214-stock) | **app21-03-products** |
 | 09 | 22 Nov | [Introduction to the IDE IntelliJ](https://www.youtube.com/watch?v=Eu84RU13QAU&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=40) | |  |
-| 10 | 29 Nov | Introduction to Zuul, Inheritance and Design Patterns | | **app21-04-stock** |
+| 10 | 29 Nov | [Introduction to Zuul, Inheritance and Design Patterns](https://www.youtube.com/watch?v=Owxc8FuK29U&list=PL9HfA4ZKbzinxNUe72PIBmcID8qENbo3y&index=10) | | **app21-04-stock** |
 | 11 | 06 Dec | Revision and workshop | app21-06-zuul | |
 | 12 | 13 Dec | app21-06 Workshop | | |
 | 3  | Weeks | **CHRISTMAS VACATION** | | |
