@@ -15,7 +15,10 @@ to commit and push/pull your changes without GitHub Desktop.
 However the simplest and easiest way is to create a new IntelliJ project inside your 
 BNU-CO452/BlueJ-Apps21 repository.
 
-![New Project]()
+![New Project](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IJ-Zuul-Project.jpg)
+
+The resulting folder structure should look like:-
+![]()
 
 ## Console Foreground & Background colours
 There are a set of ANSI escape codes that work in the IntelliJ console window to change
