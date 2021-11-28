@@ -7,6 +7,16 @@ JetBrains offers IntelliJ Ultimate edition for free to university students and t
 
 [JetBrains for Education Students/Teachers](https://www.jetbrains.com/education/)
 
+## IntelliJ and Git/GitHub
+
+IntelliJ has Git built in, and you could create a new GitHub repository, and use IntelliJ
+to commit and push/pull your changes without GitHub Desktop.
+
+However the simplest and easiest way is to create a new IntelliJ project inside your 
+BNU-CO452/BlueJ-Apps21 repository.
+
+![New Project]()
+
 ## Console Foreground & Background colours
 There are a set of ANSI escape codes that work in the IntelliJ console window to change
 the font colour and the background colour between a range of colours.  For example
