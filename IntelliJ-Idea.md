@@ -11,11 +11,12 @@ JetBrains offers IntelliJ Ultimate edition for free to university students and t
 There are a set of ANSI escape codes that work in the IntelliJ console window to change
 the font colour and the background colour between a range of colours.  For example
 ~~~java
-  System.out.print(ConsoleColours.ANSI_CYAN);
+  System.out.print(ConsoleColours.ANSI_BG_YELLOW);
+  System.out.print(ConsoleColours.ANSI_BLUE);
 ~~~
 ![](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/IJ-ConsoleColours.jpg)    
 
-[Here is the ConsoleColours class]()
+[Here is the ConsoleColours class](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/ConsoleColours.java)
 
 ## General Appearance
 You can change themes between dark and light, and also alter the font used
