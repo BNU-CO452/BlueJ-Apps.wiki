@@ -1,7 +1,7 @@
 # CO452 Recordings Archive
 
 ## Recordings from September 2021 
-### Week 1 Introduction 
+### Week 1 Introduction to Module / GitHub / BlueJ
 [Week 1: Introduction to the Module](https://www.youtube.com/watch?v=msXj_SXRajI&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=1).  
   [Week 1: Introduction to GitHub](https://www.youtube.com/watch?v=w3jLJU7DT5E&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=2).  
   [Week 1: Cloning a GitHub Repo, Committing and Pushing Changes](https://www.youtube.com/watch?v=Fmm0upXlbFw&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=3).  
@@ -15,7 +15,7 @@
   [Week 2: App21-1 Demonstration - Enrolling a Student on a Course and documenting tests and screenshots on wiki](https://www.youtube.com/watch?v=uInxFl96wz8&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=9).  
   [Week 2: App21-1 Demonstration - Creating the Module class](https://www.youtube.com/watch?v=uSjh6ZfuGPA&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=10).  
 
-  ### Week 3 App211
+  ### Week 3 Testing App211
 [Week 3: Monday 7pm App21-1 Demonstration Part 2](https://www.youtube.com/watch?v=M2kICtylHVM&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=11).  
   [Week 3: App21-1 Demonstration - Finishing the Module class and testing](https://www.youtube.com/watch?v=oNBgcx4AIyg&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=12).  
 
@@ -26,29 +26,27 @@
   [Week 4: App212 Testing Stage 1 - Displaying module credits and mark](https://www.youtube.com/watch?v=ZYvDAwINcKk&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=14).     
   [Week 4: Late Arrivals Catchup](https://www.youtube.com/watch?v=MvYQbokfq60&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=18).
 
-### Week 5 App212
+### Week 5 Finishing App212
 [Week 5: App212 Testing Stage 2 - Calculating the Final Grade](https://www.youtube.com/watch?v=BctjA8ZKEuU&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=19).  
   [Week 5: App212 Testing Stage 2 - CreateModules and AwardTestMarks](https://www.youtube.com/watch?v=ENrC5nyqAGs&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=20).  
   [Week 5: App212 Extension - Creating Random ModuleMarks](https://www.youtube.com/watch?v=eBddD75a3PQ&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=21).    
   [Week 5: App212 Stage 2 - Creating Modules, ModuleMarks and converting marks to grades](https://youtu.be/oWOuzJ0ejlg)   
 
-### Week 6 App213
+### Week 6 Starting App213
   [Week 6: App212 Marking](https://www.youtube.com/watch?v=nQq5Mhaxxyg&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=24).  
   [Week 6: App213 Introduction](https://www.youtube.com/watch?v=Pjju8Zg43k0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=25).  
   [Week 6: App213 Stage 1 Requirements](https://www.youtube.com/watch?v=3LgMVp04WrQ&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=29).
 
-### Week 7 App213
+### Week 7 Extending App213
   [Week 7: Revision Quiz on Selection, Iteration and ArrayLists](https://www.youtube.com/watch?v=nUwUmJp1c8o&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=27).  
   [Week 7: Using the Random Class to assign create values for Products](https://www.youtube.com/watch?v=JWDfNplyN14&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=28).  
   [Week 7: Derek Buying & Selling Products](https://www.youtube.com/watch?v=0QMMP6DPr4s&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=29).  
 
-### Week 8 Nick
+### Week 8 UML Diagrams / Testing / Remaining assessments
   [Week 8: App213 Marking](https://www.youtube.com/watch?v=eTTA6Y30hCo&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=30).  
   [Week 8: Introduction to Use Case, Class Diagrams and BlackBox Testing](https://www.youtube.com/watch?v=p6os4N_z0n0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=31).  
   [Week 8: Introduction to App214](https://www.youtube.com/watch?v=V_EaNM-VjWE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=32).  
   [Week 8: Adding a Product by data entry from keyboard](https://www.youtube.com/watch?v=rfKmF1EQx-E&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=33).   
-
-### Week 8 Derek
   [Week 8: Review of Remaining Assessment Deadlines](https://www.youtube.com/watch?v=N085m27RC0w&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=34)      
   [Week 8: Starting App21-04-Stocks](https://www.youtube.com/watch?v=Z5Ga4H1zaAU&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=35)     
   [Week 8: UML and IntelliJ](https://www.youtube.com/watch?v=QVUCyz3mkH0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=36)   
@@ -59,7 +57,7 @@
   [Week 9: Generating a Class Diagram from IntelliJ Ultimate Edition](https://www.youtube.com/watch?v=t1KDeejj2Qo&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=39).    
   [Week 9: Derek-Installing and Using IntelliJ](https://www.youtube.com/watch?v=Eu84RU13QAU&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=40)
 
-### Week 10
+### Week 10 App216 Zuul
 
 ## Recorded Lessons from January 2021 (Nick)
 
