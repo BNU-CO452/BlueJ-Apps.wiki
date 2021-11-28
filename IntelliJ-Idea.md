@@ -7,6 +7,14 @@ JetBrains offers IntelliJ Ultimate edition for free to university students and t
 
 [JetBrains for Education Students/Teachers](https://www.jetbrains.com/education/)
 
+## Console Foreground & Background colours
+There are a set of ANSI escape codes that work in the IntelliJ console window to change
+the font colour and the background colour between a range of colours.  For example
+~~~java
+  System.out.print(ConsoleColours.ANSI_CYAN);
+~~~
+
+[Here is the ConsoleColours class]()
 ## General Appearance
 You can change themes between dark and light, and also alter the font used
 in the IDE (apart from the editor which has a separate font)
