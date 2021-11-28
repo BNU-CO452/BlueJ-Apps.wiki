@@ -6,6 +6,10 @@ JetBrains offers IntelliJ Ultimate edition for free to university students and t
 
 [JetBrains for Education Students/Teachers](https://www.jetbrains.com/education/)
 
+## General Appearance
+You can change themes between dark and light, and also alter the font used
+in the IDE (apart from the editor which has a separate font)
+![Appearance]()
 ## Code Style Settings
 IntelliJ has a large range of settings that can be updated, including Code Style.     
 The Java code style adopted by this module is based on maximum readability rather than
