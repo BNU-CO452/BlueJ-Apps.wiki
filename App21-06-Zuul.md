@@ -2,9 +2,8 @@
 *[IntelliJ Ultimate IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 
 ## Description (10 Marks)
-*The student should replace description below with a full description of their specific game, including how the game can be won or lost*     
-*The student should replace the general user requirements with a full set of specific user requirements of their specific game* 
-   
+*The student should write a description of their specific game, including how the game can be won or lost*     
+
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
 * [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)   
@@ -13,6 +12,8 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 * [Play the Game](https://www.amc.com/shows/halt-and-catch-fire/exclusives/colossal-cave-adventure)
 
 ## User Requirements
+*The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
+
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
 For this purpose you game should contain a minimum of 8 locations.  
 The game prototype must include the following new features:-
