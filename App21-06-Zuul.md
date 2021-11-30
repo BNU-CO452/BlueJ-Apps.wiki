@@ -46,7 +46,7 @@ Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) a
 
 *The student should include a more detailed Class Diagram *
 
-## Black Box Testing (40 marks for 20 Black Box Tests)
+## Black Box Testing (20 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
