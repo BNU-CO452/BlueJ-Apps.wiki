@@ -10,7 +10,7 @@ This game is based on the classic console based game  *Colossal Cave Adventure* 
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)      
 * [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)  
 * [GitHub Repository](https://github.com/tvall43/open-adventure)   
-* [Play the Game](https://www.amc.com/shows/halt-and-catch-fire/exclusives/colossal-cave-adventure)
+* [Play the Game](https://grack.com/demos/adventure/)
 
 ## User Requirements (10 Marks)
 *The student should replace the general user requirements below with a full set of specific user requirements of their chosen game* 
