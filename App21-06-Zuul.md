@@ -37,7 +37,7 @@ Students can work in teams of 2 for this application.
 ![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
 
 ### UML Class Diagram (20 marks for 10 classes)
-*The student should replace this class diagram with a class diagram of their completed game* 
+*The student should replace this class diagram with a full class diagram of their completed game showing attributes and methods* 
 
 The design must be an extension of this basic design which is based on the [Command Design Pattern](https://refactoring.guru/design-patterns/command).
 Using this pattern each **Command** is a kind of **ZuulCommand** (inheritance) and is responsible for executing that command.
