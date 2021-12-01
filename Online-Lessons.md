@@ -60,7 +60,7 @@
 ### Week 10 App216 Zuul
   [Week 10: App214 marking].  
   [Week 10: Playthrough of Colossal Cave Adventure](https://www.youtube.com/watch?v=sfGrPM5Bxeo&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=42).  
-  [Week 10: Introduction to the World of Zuul - IntelliJ and wiki, elements].  
+  [Week 10: Introduction to the World of Zuul - Wiki, source code, issues, IntelliJ style].  
 
 
 ## Recorded Lessons from January 2021 (Nick)
