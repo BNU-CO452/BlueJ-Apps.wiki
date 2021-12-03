@@ -62,7 +62,7 @@
   [Week 10: Playthrough of Colossal Cave Adventure](https://www.youtube.com/watch?v=sfGrPM5Bxeo&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=42).  
   [Week 10: Introduction to the World of Zuul - Wiki, original source code, issues, IntelliJ style](https://www.youtube.com/watch?v=ztWGjP3jOc0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=43).  
   [Week 10: Colossal Cave Adventure LONGPLAY](https://www.youtube.com/watch?v=O3etkSoHrR8&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=44).    
-
+  [Week 10: Derek's Input Summary](https://youtu.be/8C3or2Ucxw4)
 
 ## Recorded Lessons from January 2021 (Nick)
 
