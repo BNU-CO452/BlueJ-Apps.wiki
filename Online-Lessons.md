@@ -66,7 +66,7 @@
 
 ### Week 11 App216 Zuul
   [Week 11: Sharing Game Descriptions](https://www.youtube.com/watch?v=8jixsVK2DXY&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=55).  
-  [Week 11: Adding a Location Object to the Map](https://www.youtube.com/watch?v=diz0ois7XbE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=56).
+  [Week 11: Adding a Location Object to the Map](https://www.youtube.com/watch?v=diz0ois7XbE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=56).  
   [Week 11: Designing the Player and Item Classes](https://www.youtube.com/watch?v=bMo7N4EQjz0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=57).    
 
 ## Recorded Lessons from January 2021 (Nick)
