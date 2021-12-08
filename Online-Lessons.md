@@ -65,8 +65,9 @@
   [Week 10: Derek's Input Summary](https://www.youtube.com/watch?v=8C3or2Ucxw4&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=54)
 
 ### Week 11 App216 Zuul
-  [Week 11: App216 Sharing Game Descriptions](https://www.youtube.com/watch?v=8jixsVK2DXY&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=55).  
-  [Week 11: App216 Adding a Location Object to the Map](https://www.youtube.com/watch?v=Sq3X2EB4OkE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=57).  
+  [Week 11: App216 Sharing Game Descriptions](https://www.youtube.com/watch?v=8jixsVK2DXY&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=55).   
+  [Week 11: App216 Introduction to the Code](https://www.youtube.com/watch?v=Sq3X2EB4OkE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=56).  
+  [Week 11: App216 Adding a Location Object to the Map](https://www.youtube.com/watch?v=diz0ois7XbE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=57).  
   [Week 11: App216 Designing the Player and Item Classes](https://www.youtube.com/watch?v=bMo7N4EQjz0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=57).    
 
 ## Recorded Lessons from January 2021 (Nick)
