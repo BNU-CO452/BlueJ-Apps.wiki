@@ -1,6 +1,6 @@
 # CO452 Recordings Archive
 
-## Recordings from September 2021 
+## Recordings from September 2021 (Nick & Derek)
 ### Week 1 Introduction to Module / GitHub / BlueJ
 [Week 1: Introduction to the Module](https://www.youtube.com/watch?v=msXj_SXRajI&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=1).  
   [Week 1: Introduction to GitHub](https://www.youtube.com/watch?v=w3jLJU7DT5E&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=2).  
