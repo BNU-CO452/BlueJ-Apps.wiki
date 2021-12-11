@@ -64,7 +64,7 @@
   [Week 10: Colossal Cave Adventure LONGPLAY](https://www.youtube.com/watch?v=O3etkSoHrR8&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=44).    
   [Week 10: Derek's Input Summary](https://www.youtube.com/watch?v=8C3or2Ucxw4&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=54)
 
-### Week 11 App216 Designing the Story, Map, and Player and Item Classes
+### Week 11 App216 Storyline and Design stage
   [Week 11: App216 Sharing Game Descriptions](https://www.youtube.com/watch?v=8jixsVK2DXY&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=55).   
   [Week 11: App216 Introduction to the Code - HashMap and Set](https://www.youtube.com/watch?v=Sq3X2EB4OkE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=56).  
   [Week 11: App216 Creating a New Location Object and Setting Exits](https://www.youtube.com/watch?v=diz0ois7XbE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=57).  
