@@ -33,7 +33,8 @@ Students can work in teams of 2 for this application.
 ## Software Design (20 Marks)
 
 ### UML Use Case Diagram (20 Marks for 10 use cases)
-*The student should add a use case diagram summarising the functionality of the game* 
+*The student should add a use case diagram summarising the functionality of the game.  
+This can be reversed engineered or created from scratch before coding is completed.* 
 
 ![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
 
