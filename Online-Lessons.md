@@ -70,7 +70,7 @@
   [Week 11: App216 Creating a New Location Object and Setting Exits](https://www.youtube.com/watch?v=diz0ois7XbE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=57).  
   [Week 11: App216 Designing the Player and Item Classes](https://www.youtube.com/watch?v=bMo7N4EQjz0&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=57).    
 
-### Week 12 App216 
+### Week 12 App216 Revision, Inheritance, and Item Class
   [Week 12: Revision Quiz and Inheritance](https://www.youtube.com/watch?v=0I6Yh-gmM2c&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=59).  
   [Week 12: Implementing the Item Class](https://www.youtube.com/watch?v=F3PSYvpL-gY&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=60).    
 
