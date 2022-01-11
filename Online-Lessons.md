@@ -74,7 +74,12 @@
   [Week 12: Revision Quiz and Inheritance](https://www.youtube.com/watch?v=0I6Yh-gmM2c&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=59).  
   [Week 12: App216 Implementing the Item Class](https://www.youtube.com/watch?v=F3PSYvpL-gY&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=60).  
   [Week 12: App216 Marking Criteria](https://www.youtube.com/watch?v=t_BVbegqmrE&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=61)       
-  [Week 12: App06-Zuul Derek - Marking, Inheritance, Locations, Items](https://www.youtube.com/watch?v=ZVa8S9Q0QMQ&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=62)
+  [Week 12: App06-Zuul Derek - Marking, Inheritance, Locations, Items](https://www.youtube.com/watch?v=ZVa8S9Q0QMQ&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=62).  
+
+### Week 13 App216 Walkthroughs 
+  [Week 13: App216 walkthroughs](https://www.youtube.com/watch?v=iCyRhMhDVtQ&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=63).  
+
+
 
 
 
