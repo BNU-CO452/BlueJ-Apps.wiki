@@ -77,7 +77,7 @@
   [Week 12: App06-Zuul Derek - Marking, Inheritance, Locations, Items](https://www.youtube.com/watch?v=ZVa8S9Q0QMQ&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=62).  
 
 ### Week 13-15 App216 Walkthroughs 
-  [Week 13: App216 Walkthroughs](https://www.youtube.com/watch?v=iCyRhMhDVtQ&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=63).
+  [Week 13: App216 Walkthroughs](https://www.youtube.com/watch?v=iCyRhMhDVtQ&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=63).  
   [Week 14: App216 Walkthroughs].  
   [Week 15: App216 Walkthroughs].  
 
