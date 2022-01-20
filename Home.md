@@ -24,6 +24,6 @@ Please see [CO452 Introduction](https://github.com/BNU-CO452/BlueJ-Apps/blob/mas
 | 11 | 06 Dec | Revision and look at Zuul | [app21-06-zuul](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App21-06-Zuul) | |
 | 12 | 13 Dec | app21-06 Workshop | | |
 | 3  | Weeks | **CHRISTMAS VACATION** | | |
-| 13 | 10 Jan | app21-06 Workshop | | |
-| 14 | 17 Jan | Game Demonstration |   | **app21-06-zuul** | 
+| 13 | 10 Jan | [Game Demonstration](https://www.youtube.com/watch?v=iCyRhMhDVtQ&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=63) | | |
+| 14 | 17 Jan | [Game Demonstration](https://www.youtube.com/watch?v=HfQt0Jr_VpM&list=PL9HfA4ZKbzimdZe0Z7BhkQCFRv8fSvXKO&index=64) |   | **app21-06-zuul** | 
 | 15 | 24 Jan | Game Demonstration |   | **app21-06-zuul** |      
